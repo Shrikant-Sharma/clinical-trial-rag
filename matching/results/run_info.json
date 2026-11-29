@@ -1,0 +1,45 @@
+{
+ "seconds": {
+  "keyword": 6.3,
+  "dense": 4596.9,
+  "reranker": 419.5
+ },
+ "words_in_the_index": 75893,
+ "trial_vectors": {
+  "model": "pritamdeka/S-PubMedBert-MS-MARCO",
+  "max_tokens": 350,
+  "texts": 26162,
+  "cut_short_pct_of_first_2000": 44.6,
+  "seconds": 4584.0
+ },
+ "reranker": {
+  "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "max_tokens": 512,
+  "pairs": 7500,
+  "seconds": 419.4
+ },
+ "stages": "all",
+ "methods": [
+  "keyword",
+  "dense",
+  "hybrid",
+  "rule",
+  "reranked"
+ ],
+ "trials": 26162,
+ "patients": 75,
+ "minutes": 83.8,
+ "run_date": "2026-11-29",
+ "python": "3.13.13",
+ "machine": "Windows-11-10.0.26320-SP0",
+ "cpu_threads": 16,
+ "versions": {
+  "numpy": "2.1.0",
+  "pandas": "2.2.3",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.6",
+  "sentence_transformers": "3.2.1"
+ }
+}

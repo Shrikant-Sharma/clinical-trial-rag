@@ -1,0 +1,4 @@
+# For the evaluation scripts in eval/ and tests/test_offline.py.
+# The app needs none of these, and requirements.txt is unchanged.
+pyyaml>=6.0     # eval/gate.py reads its limits from eval/gate.yaml
+mlflow>=3.8     # only for --trace (src/tracing.py); the rest runs without it

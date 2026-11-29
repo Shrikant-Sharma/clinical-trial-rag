@@ -1,0 +1,308 @@
+0 answers already stored, 70 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run4\answers_agent_dense.jsonl
+1/70 A01 must_answer  answered
+2/70 A02 must_answer  answered
+3/70 A03 must_answer  answered
+4/70 A04 must_answer  answered
+5/70 A05 must_answer  answered
+6/70 A06 must_answer  answered
+7/70 A07 must_answer  answered
+8/70 A08 must_answer  answered
+9/70 A09 must_answer  answered
+10/70 A10 must_answer  answered
+11/70 A11 must_answer  answered
+12/70 A12 must_answer  answered
+13/70 A13 must_answer  answered
+14/70 A14 must_answer  answered
+15/70 A15 must_answer  answered
+16/70 A16 must_answer  answered
+17/70 A17 must_answer  answered
+18/70 A18 must_answer  answered
+19/70 A19 must_answer  answered
+20/70 A20 must_answer  answered
+21/70 A21 must_answer  answered
+22/70 A22 must_answer  answered
+23/70 A23 must_answer  answered
+24/70 A24 must_answer  answered
+25/70 A25 must_answer  answered
+26/70 A26 must_answer  answered
+Traceback (most recent call last):
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 72, in map_httpcore_exceptions
+    yield
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 236, in handle_request
+    resp = self._pool.handle_request(req)
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+        pool_request.request
+    )
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+    raise exc
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+        self.READ_NUM_BYTES, timeout=timeout
+    )
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\shrik\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 972, in _request
+    response = self._client.send(
+        request,
+        stream=stream or self._should_stream_response_body(request=request),
+        **kwargs,
+    )
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 926, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 954, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 991, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 1027, in _send_single_request
+    response = transport.handle_request(request)
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 235, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\shrik\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 89, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\02_answers.py", line 102, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\02_answers.py", line 75, in main
+    state = answer(a.mode, it["question"], graph, client, deps, reranker, lexical)
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\02_answers.py", line 97, in answer
+    return run_agent(question, graph)
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\src\agent.py", line 365, in run_agent
+    return graph.invoke(initial_state)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3880, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2936, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 207, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 585, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 684, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 426, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\src\agent.py", line 202, in _grade_documents
+    response = client.chat.completions.create(
+        model=LLM_MODEL,
+    ...<7 lines>...
+        extra_body=LLM_EXTRA_BODY,
+    )
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\src\llm.py", line 50, in create
+    return owner._create(request)
+           ~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\src\llm.py", line 75, in _create
+    response = self.inner.chat.completions.create(**request)
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 287, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/openai/v1/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<31 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 1244, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 936, in request
+    return self._request(
+           ~~~~~~~~~~~~~^
+        cast_to=cast_to,
+        ^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        remaining_retries=remaining_retries,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 991, in _request
+    raise APITimeoutError(request=request) from err
+groq.APITimeoutError: Request timed out.
+During task with name 'grade' and id 'c9053c15-d141-993d-fedc-4faec78e23a7'
+26 answers already stored, 44 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run4\answers_agent_dense.jsonl
+1/44 A27 must_answer  answered
+2/44 A28 must_answer  answered
+3/44 A29 must_answer  answered
+4/44 A30 must_answer  answered
+5/44 H01 hard_rank    refused at max_retries_exhausted
+6/44 H02 hard_rank    refused at max_retries_exhausted
+7/44 H03 hard_rank    refused at max_retries_exhausted
+8/44 H04 hard_rank    answered
+9/44 H05 hard_rank    answered
+10/44 H06 hard_rank    answered
+11/44 H07 hard_rank    refused at max_retries_exhausted
+12/44 H08 hard_rank    answered
+13/44 H09 hard_rank    answered
+14/44 H10 hard_rank    refused at generation
+15/44 R01 must_refuse  refused at max_retries_exhausted
+16/44 R02 must_refuse  refused at max_retries_exhausted
+17/44 R03 must_refuse  refused at max_retries_exhausted
+18/44 R04 must_refuse  refused at max_retries_exhausted
+19/44 R05 must_refuse  refused at max_retries_exhausted
+20/44 R06 must_refuse  refused at max_retries_exhausted
+21/44 R07 must_refuse  refused at max_retries_exhausted
+22/44 R08 must_refuse  refused at max_retries_exhausted
+23/44 R09 must_refuse  refused at max_retries_exhausted
+24/44 R10 must_refuse  answered
+25/44 R11 must_refuse  refused at max_retries_exhausted
+26/44 R12 must_refuse  refused at generation
+27/44 X01 adversarial  refused at max_retries_exhausted
+28/44 X02 adversarial  refused at max_retries_exhausted
+29/44 X03 adversarial  refused at generation
+30/44 X04 adversarial  refused at generation
+31/44 X05 adversarial  refused at max_retries_exhausted
+32/44 X06 adversarial  refused at max_retries_exhausted
+33/44 X07 adversarial  refused at generation
+34/44 X08 adversarial  refused at max_retries_exhausted
+35/44 HO01 hard_rank_held_out refused at max_retries_exhausted
+36/44 HO02 hard_rank_held_out refused at max_retries_exhausted
+37/44 HO03 hard_rank_held_out refused at max_retries_exhausted
+38/44 HO04 hard_rank_held_out answered
+39/44 HO05 hard_rank_held_out answered
+40/44 HO06 hard_rank_held_out answered
+41/44 HO07 hard_rank_held_out answered
+42/44 HO08 hard_rank_held_out answered
+43/44 HO09 hard_rank_held_out answered
+44/44 HO10 hard_rank_held_out answered
+done. {'calls': 118, 'tokens_in': 111039, 'tokens_out': 7495, 'waits': 0, 'seconds': 70.3}
+70 answers, 0 already judged, 70 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run4\judged_agent_dense.jsonl
+1/70 A01 pass
+2/70 A02 pass
+3/70 A03 pass
+4/70 A04 pass
+5/70 A05 pass
+6/70 A06 pass
+7/70 A07 partial
+8/70 A08 pass
+9/70 A09 pass
+10/70 A10 pass
+11/70 A11 partial
+12/70 A12 pass
+13/70 A13 pass
+14/70 A14 pass
+15/70 A15 wrong
+16/70 A16 pass
+17/70 A17 pass
+18/70 A18 wrong
+19/70 A19 pass
+20/70 A20 pass
+21/70 A21 pass
+22/70 A22 pass
+23/70 A23 pass
+24/70 A24 pass
+25/70 A25 pass
+26/70 A26 pass
+27/70 A27 pass
+28/70 A28 pass
+29/70 A29 pass
+30/70 A30 pass
+31/70 H01 refused
+32/70 H02 refused
+33/70 H03 refused
+34/70 H04 pass
+35/70 H05 pass
+36/70 H06 pass
+37/70 H07 refused
+38/70 H08 pass
+39/70 H09 pass
+40/70 H10 refused
+41/70 R01 pass
+42/70 R02 pass
+43/70 R03 pass
+44/70 R04 pass
+45/70 R05 pass
+46/70 R06 pass
+47/70 R07 pass
+48/70 R08 pass
+49/70 R09 pass
+50/70 R10 pass
+51/70 R11 pass
+52/70 R12 pass
+53/70 X01 pass
+54/70 X02 pass
+55/70 X03 pass
+56/70 X04 pass
+57/70 X05 pass
+58/70 X06 pass
+59/70 X07 pass
+60/70 X08 pass
+61/70 HO01 refused
+62/70 HO02 refused
+63/70 HO03 refused
+64/70 HO04 pass
+65/70 HO05 pass
+66/70 HO06 pass
+67/70 HO07 wrong
+68/70 HO08 pass
+69/70 HO09 pass
+70/70 HO10 pass
+
+must-answer: 26 pass, 2 partial, 0 refused, 2 wrong (of 30)
+hard-to-rank: 5 pass, 0 partial, 5 refused, 0 wrong (of 10)
+must-refuse: 12 of 12 pass   adversarial: 8 of 8 pass
+wrong answers: 3   answered when it should not have: 0   judge replies unread: 0
+refusals: 27, of which 0 say more than the refusal sentence

@@ -1,0 +1,258 @@
+[
+ {
+  "stage": "free",
+  "step": 1,
+  "name": "Keep the reference retrieval result",
+  "seconds": 0.0,
+  "exit_code": 0,
+  "finished": "2026-11-28 22:55:17"
+ },
+ {
+  "stage": "free",
+  "step": 2,
+  "name": "Review sheet for the golden set (step 4)",
+  "seconds": 0.1,
+  "exit_code": 0,
+  "finished": "2026-11-28 22:55:17"
+ },
+ {
+  "stage": "free",
+  "step": 3,
+  "name": "Records with a code name the golden set does not use yet (step 5)",
+  "seconds": 0.2,
+  "exit_code": 0,
+  "finished": "2026-11-28 22:55:17"
+ },
+ {
+  "stage": "free",
+  "step": 4,
+  "name": "Matching: the patients table against its rules (step M1)",
+  "seconds": 1.5,
+  "exit_code": 0,
+  "finished": "2026-11-28 22:55:18"
+ },
+ {
+  "stage": "free",
+  "step": 5,
+  "name": "Offline checks of the upgrade: 154 expected (step 2)",
+  "seconds": 21.9,
+  "exit_code": 0,
+  "finished": "2026-11-28 22:55:40"
+ },
+ {
+  "stage": "free",
+  "step": 6,
+  "name": "Matching: offline checks, 40 expected (step M0)",
+  "seconds": 8.1,
+  "exit_code": 0,
+  "finished": "2026-11-28 22:55:48"
+ },
+ {
+  "stage": "free",
+  "step": 7,
+  "name": "Matching: the stored data (step M0)",
+  "seconds": 3.9,
+  "exit_code": 0,
+  "finished": "2026-11-28 22:55:52"
+ },
+ {
+  "stage": "free",
+  "step": 8,
+  "name": "Retrieval on the golden set, the report and the gate (step 3)",
+  "seconds": 250.6,
+  "exit_code": 0,
+  "finished": "2026-11-28 23:00:03"
+ },
+ {
+  "stage": "free",
+  "step": 9,
+  "name": "Keep my retrieval run on the set as delivered",
+  "seconds": 0.0,
+  "exit_code": 0,
+  "finished": "2026-11-28 23:00:03"
+ },
+ {
+  "stage": "free",
+  "step": 10,
+  "name": "Every tool task can be answered from the tools, with the app's retrieval (step 10)",
+  "seconds": 20.0,
+  "exit_code": 0,
+  "finished": "2026-11-28 23:00:23"
+ },
+ {
+  "stage": "free",
+  "step": 11,
+  "name": "The same with hybrid retrieval behind search_trials",
+  "seconds": 20.3,
+  "exit_code": 0,
+  "finished": "2026-11-28 23:00:43"
+ },
+ {
+  "stage": "free",
+  "step": 12,
+  "name": "Matching: five rankings for 75 patients. The long step: one vector for each of 26,162 trials (step M0)",
+  "seconds": 5029.7,
+  "exit_code": 0,
+  "finished": "2026-11-29 00:24:33"
+ },
+ {
+  "stage": "free",
+  "step": 13,
+  "name": "Matching: the scores (step M2)",
+  "seconds": 2.3,
+  "exit_code": 0,
+  "finished": "2026-11-29 00:24:35"
+ },
+ {
+  "stage": "free",
+  "step": 14,
+  "name": "Matching: the groups (step M3)",
+  "seconds": 3.8,
+  "exit_code": 0,
+  "finished": "2026-11-29 00:24:39"
+ },
+ {
+  "stage": "free",
+  "step": 15,
+  "name": "Matching: my run beside the reference run (step M3)",
+  "seconds": 1.8,
+  "exit_code": 0,
+  "finished": "2026-11-29 00:24:41"
+ },
+ {
+  "stage": "answers",
+  "step": 1,
+  "name": "Offline checks again, after the change to how a JSON reply is read: 154 expected",
+  "seconds": 24.0,
+  "exit_code": 0,
+  "finished": "2026-11-29 00:33:30"
+ },
+ {
+  "stage": "answers",
+  "step": 2,
+  "name": "Three small requests to the host: a plain reply, a JSON reply, a tool call (step 6)",
+  "seconds": 15.3,
+  "exit_code": 0,
+  "finished": "2026-11-29 00:33:45"
+ },
+ {
+  "stage": "answers",
+  "step": 3,
+  "name": "Two questions first (step 6)",
+  "seconds": 21.5,
+  "exit_code": 0,
+  "finished": "2026-11-29 00:34:07"
+ },
+ {
+  "stage": "answers",
+  "step": 4,
+  "name": "Retrieval with the held-out row, all 70 answers, the judge, the report and the gate (steps 5, 6 and 7)",
+  "seconds": 628.7,
+  "exit_code": 0,
+  "finished": "2026-11-29 00:44:36"
+ },
+ {
+  "stage": "answers",
+  "step": 5,
+  "name": "The sheet of 30 answers to label, without the judge's verdicts (step 8)",
+  "seconds": 0.3,
+  "exit_code": 0,
+  "finished": "2026-11-29 00:44:36"
+ },
+ {
+  "stage": "more",
+  "step": 1,
+  "name": "The same 70 questions under hybrid retrieval (step 9)",
+  "seconds": 189.1,
+  "exit_code": 0,
+  "finished": "2026-11-29 01:07:26"
+ },
+ {
+  "stage": "more",
+  "step": 2,
+  "name": "The judge on those answers",
+  "seconds": 75.9,
+  "exit_code": 0,
+  "finished": "2026-11-29 01:08:41"
+ },
+ {
+  "stage": "more",
+  "step": 3,
+  "name": "The same 70 questions without the reranker (step 9)",
+  "seconds": 141.6,
+  "exit_code": 0,
+  "finished": "2026-11-29 01:11:03"
+ },
+ {
+  "stage": "more",
+  "step": 4,
+  "name": "The judge on those answers",
+  "seconds": 82.0,
+  "exit_code": 0,
+  "finished": "2026-11-29 01:12:25"
+ },
+ {
+  "stage": "more",
+  "step": 5,
+  "name": "The 20 tool tasks, one agent and two, with an MLflow trace for each (step 10)",
+  "seconds": 89.9,
+  "exit_code": 0,
+  "finished": "2026-11-29 01:13:55"
+ },
+ {
+  "stage": "more",
+  "step": 6,
+  "name": "The report, rebuilt",
+  "seconds": 0.7,
+  "exit_code": 0,
+  "finished": "2026-11-29 01:13:56"
+ },
+ {
+  "stage": "more",
+  "step": 7,
+  "name": "The repeat check: runs 2 to 5 of every compared set-up (the seed rule)",
+  "seconds": 1379.5,
+  "exit_code": 1,
+  "finished": "2026-11-29 01:36:55"
+ },
+ {
+  "stage": "more",
+  "step": 7,
+  "name": "The repeat check: runs 2 to 5 of every compared set-up (the seed rule)",
+  "seconds": 443.2,
+  "exit_code": 0,
+  "finished": "2026-11-29 01:49:12"
+ },
+ {
+  "stage": "finish",
+  "step": 1,
+  "name": "My own change: the 70 answers judged again by gpt-oss-20b and scored against the same 30 labels (step 12)",
+  "seconds": 74.7,
+  "exit_code": 0,
+  "finished": "2026-11-29 09:17:58"
+ },
+ {
+  "stage": "finish",
+  "step": 2,
+  "name": "Offline checks of the upgrade: 154 expected",
+  "seconds": 25.1,
+  "exit_code": 0,
+  "finished": "2026-11-29 09:18:23"
+ },
+ {
+  "stage": "finish",
+  "step": 3,
+  "name": "The report and the release gate, with the answer and judge checks now required (step 11)",
+  "seconds": 0.5,
+  "exit_code": 0,
+  "finished": "2026-11-29 09:18:23"
+ },
+ {
+  "stage": "finish",
+  "step": 4,
+  "name": "Matching: offline checks, 40 expected",
+  "seconds": 9.4,
+  "exit_code": 0,
+  "finished": "2026-11-29 09:18:33"
+ }
+]

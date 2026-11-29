@@ -1,0 +1,23 @@
+{
+  "list_length": 10,
+  "candidates": 100,
+  "fusion_depth": 1000,
+  "bm25": {
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "rrf_k": 60,
+  "embedding_model": "pritamdeka/S-PubMedBert-MS-MARCO",
+  "embedding_max_tokens": 350,
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "reranker_max_tokens": 512,
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 0
+  },
+  "age_bands": {
+    "child": [0, 18],
+    "adult": [18, 65],
+    "older adult": [65, 200]
+  }
+}

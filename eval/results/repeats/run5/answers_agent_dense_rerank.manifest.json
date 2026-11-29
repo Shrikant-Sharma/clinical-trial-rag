@@ -1,0 +1,18 @@
+{
+  "mode": "agent",
+  "variant": "dense_rerank",
+  "model": "openai.gpt-oss-120b-1:0",
+  "extra_body": {
+    "reasoning_effort": "low"
+  },
+  "fingerprints": {
+    "src/rag.py": "8ea4ed045b4067b01fce829056eff48a70649f762d072936e8dc5fc3436330d0",
+    "src/agent.py": "238d15eab084648a4405c2f71cf0fe35de07655ccd4e5ebc0656b668a46e1ae7",
+    "src/lexical.py": "e740928dff0aa98dd1f608c0096a5bee9c069a900f2411f0480d61c5d77f4ce9",
+    "data/chunks.pkl": "fb7866c6cece7fa51c06b3ba6350f715ebdeefac49fffd48113d922134e6adbf",
+    "data/faiss.index": "e39198fb2c4aafdf38a2a55fe5dfabac9d07ae715cf1550bdea47f6fd4b16b25",
+    "eval/golden_set.jsonl": "d7676e9e3bf74932605e8845a4d17fe7797c81b86bdb244446f554475ad81d91"
+  },
+  "base_url": "https://bedrock-runtime.us-east-1.amazonaws.com",
+  "started": "2026-11-29T06:30:13+00:00"
+}

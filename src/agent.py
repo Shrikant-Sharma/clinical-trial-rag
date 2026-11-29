@@ -102,7 +102,7 @@ class AgentState(TypedDict):
 
 
 # ---- Nodes ----
-def _retrieve_node(state, *, model, index, chunks, reranker=None) -> dict:
+def _retrieve_node(state, *, model, index, chunks, reranker=None, lexical=None) -> dict:
     """
     Retrieve top-k documents for the current query.
 
@@ -115,7 +115,7 @@ def _retrieve_node(state, *, model, index, chunks, reranker=None) -> dict:
     a 1-arg callable.
     """
     results = retrieve(state["current_query"], model,
-                       index, chunks, reranker=reranker)
+                       index, chunks, reranker=reranker, lexical=lexical)
     top_score = results[0]["score"] if results else 0.0
     return {"documents": results, "top_score": top_score}
 
@@ -274,7 +274,7 @@ def _route_after_grade(state: AgentState) -> str:
 
 
 # ---- Graph assembly ----
-def build_agent(client, model, index, chunks, reranker=None):
+def build_agent(client, model, index, chunks, reranker=None, lexical=None):
     """
     Build and compile the self-corrective RAG agent.
 
@@ -298,7 +298,7 @@ def build_agent(client, model, index, chunks, reranker=None):
 
     # Bind dependencies to each node.
     retrieve_node = partial(_retrieve_node, model=model,
-                            index=index, chunks=chunks, reranker=reranker)
+                            index=index, chunks=chunks, reranker=reranker, lexical=lexical)
     grade_node = partial(_grade_documents, client=client)
     rewrite_node = partial(_rewrite_query, client=client)
     generate_node = partial(_generate_node, client=client)

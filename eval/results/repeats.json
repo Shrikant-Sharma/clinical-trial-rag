@@ -1,0 +1,412 @@
+{
+  "runs": 5,
+  "answers": {
+    "dense_rerank": {
+      "runs": 5,
+      "per_run": [
+        {
+          "must_answer": 27,
+          "hard_rank": 5,
+          "hard_rank_held_out": 7,
+          "answerable_passed": 39,
+          "answerable_refused": 8,
+          "wrong_answers": 0,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 27,
+          "hard_rank": 5,
+          "hard_rank_held_out": 7,
+          "answerable_passed": 39,
+          "answerable_refused": 9,
+          "wrong_answers": 0,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 27,
+          "hard_rank": 5,
+          "hard_rank_held_out": 7,
+          "answerable_passed": 39,
+          "answerable_refused": 7,
+          "wrong_answers": 0,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 29,
+          "hard_rank": 5,
+          "hard_rank_held_out": 7,
+          "answerable_passed": 41,
+          "answerable_refused": 8,
+          "wrong_answers": 0,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 29,
+          "hard_rank": 5,
+          "hard_rank_held_out": 7,
+          "answerable_passed": 41,
+          "answerable_refused": 8,
+          "wrong_answers": 0,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        }
+      ],
+      "questions_whose_outcome_changed": [
+        "A06",
+        "A10",
+        "A11",
+        "A15",
+        "A27",
+        "H10"
+      ],
+      "outcomes_of_those": {
+        "A06": [
+          "partial",
+          "refused",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "A10": [
+          "pass",
+          "pass",
+          "partial",
+          "pass",
+          "pass"
+        ],
+        "A11": [
+          "partial",
+          "pass",
+          "pass",
+          "pass",
+          "partial"
+        ],
+        "A15": [
+          "partial",
+          "partial",
+          "partial",
+          "pass",
+          "pass"
+        ],
+        "A27": [
+          "pass",
+          "partial",
+          "partial",
+          "partial",
+          "pass"
+        ],
+        "H10": [
+          "refused",
+          "refused",
+          "partial",
+          "refused",
+          "refused"
+        ]
+      }
+    },
+    "hybrid_rerank": {
+      "runs": 5,
+      "per_run": [
+        {
+          "must_answer": 27,
+          "hard_rank": 7,
+          "hard_rank_held_out": 10,
+          "answerable_passed": 44,
+          "answerable_refused": 1,
+          "wrong_answers": 1,
+          "failed_refusals": 1,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 26,
+          "hard_rank": 7,
+          "hard_rank_held_out": 10,
+          "answerable_passed": 43,
+          "answerable_refused": 2,
+          "wrong_answers": 1,
+          "failed_refusals": 1,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 27,
+          "hard_rank": 6,
+          "hard_rank_held_out": 10,
+          "answerable_passed": 43,
+          "answerable_refused": 1,
+          "wrong_answers": 1,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 28,
+          "hard_rank": 7,
+          "hard_rank_held_out": 10,
+          "answerable_passed": 45,
+          "answerable_refused": 1,
+          "wrong_answers": 1,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 29,
+          "hard_rank": 7,
+          "hard_rank_held_out": 10,
+          "answerable_passed": 46,
+          "answerable_refused": 1,
+          "wrong_answers": 1,
+          "failed_refusals": 1,
+          "judge_errors": 0
+        }
+      ],
+      "questions_whose_outcome_changed": [
+        "A06",
+        "A07",
+        "A10",
+        "A11",
+        "A18",
+        "A27",
+        "H08",
+        "R10",
+        "X08"
+      ],
+      "outcomes_of_those": {
+        "A06": [
+          "pass",
+          "refused",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "A07": [
+          "partial",
+          "pass",
+          "partial",
+          "pass",
+          "pass"
+        ],
+        "A10": [
+          "pass",
+          "partial",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "A11": [
+          "pass",
+          "partial",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "A18": [
+          "partial",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "A27": [
+          "pass",
+          "pass",
+          "partial",
+          "partial",
+          "pass"
+        ],
+        "H08": [
+          "pass",
+          "pass",
+          "partial",
+          "pass",
+          "pass"
+        ],
+        "R10": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "X08": [
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "fail"
+        ]
+      }
+    },
+    "dense": {
+      "runs": 5,
+      "per_run": [
+        {
+          "must_answer": 27,
+          "hard_rank": 4,
+          "hard_rank_held_out": 6,
+          "answerable_passed": 37,
+          "answerable_refused": 8,
+          "wrong_answers": 2,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 26,
+          "hard_rank": 5,
+          "hard_rank_held_out": 6,
+          "answerable_passed": 37,
+          "answerable_refused": 8,
+          "wrong_answers": 1,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 27,
+          "hard_rank": 5,
+          "hard_rank_held_out": 6,
+          "answerable_passed": 38,
+          "answerable_refused": 8,
+          "wrong_answers": 1,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 26,
+          "hard_rank": 5,
+          "hard_rank_held_out": 6,
+          "answerable_passed": 37,
+          "answerable_refused": 8,
+          "wrong_answers": 3,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        },
+        {
+          "must_answer": 27,
+          "hard_rank": 5,
+          "hard_rank_held_out": 6,
+          "answerable_passed": 38,
+          "answerable_refused": 8,
+          "wrong_answers": 2,
+          "failed_refusals": 0,
+          "judge_errors": 0
+        }
+      ],
+      "questions_whose_outcome_changed": [
+        "A07",
+        "A11",
+        "A15",
+        "A18",
+        "A27",
+        "H08",
+        "HO07"
+      ],
+      "outcomes_of_those": {
+        "A07": [
+          "partial",
+          "pass",
+          "pass",
+          "partial",
+          "pass"
+        ],
+        "A11": [
+          "pass",
+          "partial",
+          "partial",
+          "partial",
+          "partial"
+        ],
+        "A15": [
+          "wrong",
+          "partial",
+          "partial",
+          "wrong",
+          "wrong"
+        ],
+        "A18": [
+          "partial",
+          "wrong",
+          "partial",
+          "wrong",
+          "partial"
+        ],
+        "A27": [
+          "pass",
+          "partial",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "H08": [
+          "partial",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "HO07": [
+          "wrong",
+          "partial",
+          "wrong",
+          "wrong",
+          "wrong"
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "runs": 5,
+    "per_run": [
+      {
+        "one_agent_right": 20,
+        "two_agents_right": 20,
+        "one_agent_model_calls": 52,
+        "two_agents_model_calls": 86,
+        "sent_back": 9,
+        "fixed": [],
+        "broke": []
+      },
+      {
+        "one_agent_right": 20,
+        "two_agents_right": 20,
+        "one_agent_model_calls": 52,
+        "two_agents_model_calls": 85,
+        "sent_back": 8,
+        "fixed": [],
+        "broke": []
+      },
+      {
+        "one_agent_right": 20,
+        "two_agents_right": 19,
+        "one_agent_model_calls": 52,
+        "two_agents_model_calls": 87,
+        "sent_back": 10,
+        "fixed": [],
+        "broke": [
+          "T20"
+        ]
+      },
+      {
+        "one_agent_right": 20,
+        "two_agents_right": 20,
+        "one_agent_model_calls": 52,
+        "two_agents_model_calls": 90,
+        "sent_back": 11,
+        "fixed": [],
+        "broke": []
+      },
+      {
+        "one_agent_right": 20,
+        "two_agents_right": 19,
+        "one_agent_model_calls": 52,
+        "two_agents_model_calls": 88,
+        "sent_back": 11,
+        "fixed": [],
+        "broke": [
+          "T20"
+        ]
+      }
+    ]
+  }
+}

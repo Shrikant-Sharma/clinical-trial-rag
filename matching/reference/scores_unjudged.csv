@@ -1,0 +1,6 @@
+method,places_with_an_unjudged_trial,of_places
+Keyword search (BM25),27,750
+Embeddings,175,750
+Keyword and embeddings merged,50,750
+"Merged, with the age and sex rule",46,750
+"Merged, rule, then the reranker",138,750

@@ -1,0 +1,76 @@
+topic,age_years,sex,age_band,sex_found_by,note_opening
+1,45.0,Male,adult,a word in the opening,Patient is a 45-year-old man with a history of anaplastic astrocytoma of the spi
+2,48.0,Male,adult,a letter after the age,"48 M with a h/o HTN hyperlipidemia, bicuspid aortic valve, and tobacco abuse who"
+3,32.0,Female,adult,a word in the opening,A 32 yo woman who presents following a severe 'exploding' headache. She and her 
+4,44.0,Female,adult,a word in the opening,"This is a 44 year old female with PMH of PCOS, Obesity, HTN who presented with s"
+5,74.0,Male,older adult,a letter after the age,"74M hx of CAD s/p CABG, EF 60% prior CVA (no residual deficits), HTN, HL, DMII, "
+6,55.0,Female,adult,a word in the opening,Patient is a 55yo woman with h/o ESRD on HD and peritoneal dialysis who presente
+7,60.0,Male,adult,a letter after the age,"60 yo M with Hep C cirrhosis, grade II esophageal varices, recent admission for "
+8,57.0,Male,adult,a word in the opening,This is a 57-year-old gentleman with CLL and large cell transformation. He prese
+9,41.0,Male,adult,a word in the opening,"41 year old man with history of severe intellectual disability, CHF, epilepsy pr"
+10,22.0,Female,adult,a letter after the age,Pt is a 22yo F otherwise healthy with a 5 yr history of the systemic mastocytosi
+11,75.0,Male,older adult,a letter after the age,A 75 yo M w/ metastatic papillary thyroid cancer s/p XRT 19 sessions who present
+12,34.0,Female,adult,a word in the opening,34 year old woman with Marfan's syndrome and known severe mitral valve prolapse 
+13,62.0,Male,adult,a word in the opening,"62 yo male with hx of CVA, neurogenic bladder with indwelling suprapubic cathete"
+14,70.0,Female,older adult,pronouns in the note,"70 y/o with COPD on 2.5-3.5L O2 at baseline, OSA and obesity hypoventilation syn"
+15,70.0,Female,older adult,a word in the opening,70 year-old woman with a history of CAD recently noted abdominal mass who presen
+16,79.0,Female,older adult,a letter after the age,79 yo F with multifactorial chronic hypoxemia and dyspnea thought due to diastol
+17,64.0,Female,adult,a word in the opening,"64yo woman with multiple myeloma, s/p allogeneic transplant with recurrent disea"
+18,78.0,Male,older adult,a word in the opening,"This is a 78 year-old male with h/o BPH s/p multiple urological procedures, incl"
+19,65.0,Male,older adult,a word in the opening,"65 yo man with history of CAD and prior MI, HLD, HTN, ventricular tachycardia, a"
+20,35.0,Female,adult,a word in the opening,A 35-year-old woman presents with history of acne and mild hirsutism. The primar
+21,57.0,Male,adult,a word in the opening,The patient is a 57-year-old man with abdominal pain and vomiting. The pain star
+22,31.0,Female,adult,a word in the opening,The patient is a 31-year-old woman complaining of abdominal pain. The pain start
+23,39.0,Male,adult,a word in the opening,A 39-year-old man came to the clinic with cough and shortness of breath that was
+24,55.0,Male,adult,a word in the opening,The patient is a 55 year old man visiting his primary care physician for lower u
+25,42.0,Female,adult,a word in the opening,The patient is a 42 year-old postmenopausal woman who had a screening sonogram w
+26,45.0,Female,adult,a word in the opening,A 45-year-old woman was referred to the emergency department with abdominal pain
+27,53.0,Male,adult,a word in the opening,A 53-year-old man presents with chronic HCV infection for the past 2 years. His 
+28,60.0,Male,adult,a word in the opening,The patient is a 60-year-old Spanish man presenting with shortness of breath abo
+29,24.0,Male,adult,a word in the opening,The patient is a 24-year-old man who has had type 1 diabetes for 11 years. He pr
+30,33.0,Female,adult,a word in the opening,"The patient is a 33-year-old woman complained of fatigue, weight gain and abnorm"
+31,37.0,Female,adult,a word in the opening,The patient is a 37-year-old woman who came to the clinic for a routine Pap smea
+32,17.0,Male,child,a word in the opening,"A 17 year old boy complains of vomiting, non-bloody diarrhea, abdominal pain, fe"
+33,42.0,Female,adult,a word in the opening,A 42-year-old healthy woman came to the clinic to have her flu shot in early Oct
+34,47.0,Female,adult,a word in the opening,The patient is a 47-year-old Asian woman complaining of persistent feelings of s
+35,15.0,Female,child,a word in the opening,The patient is a 15 year old girl with the history of recurrent bilateral headac
+36,32.0,Female,adult,a word in the opening,The patient is a 32-year-old obese woman who came to the clinic with weight conc
+37,20.0,Female,adult,a word in the opening,The patient is a 20 year old Caucasian female presents to the clinic with one-si
+38,35.0,Female,adult,a word in the opening,"The patient is a 35-year-old woman with myasthenia gravis, class IIa. She compla"
+39,0.0082,Female,child,a word in the opening,A 3-day-old Asian female infant presents with jaundice that started a day ago. S
+40,60.0,Male,adult,a word in the opening,"The patient is a 60 year old man complaining of frequent headaches, generalized "
+41,57.0,Male,adult,pronouns in the note,A 57-year old farmer was diagnosed with Parkinson's disease a year ago. He exper
+42,19.0,Female,adult,a word in the opening,19 yo Hispanic female G1P1 at 32+ 6 weeks of gestational age presented to the OB
+43,60.0,Female,adult,a word in the opening,The patient is a 60-year-old woman admitted to the stroke department with a rece
+44,14.0,Male,child,a word in the opening,The patient is a 14-year-old boy complaining of scoliosis and back pain. He has 
+45,34.0,Male,adult,a word in the opening,The patient is a 34-year-old African American man with the known history of Sick
+46,30.0,Male,adult,a word in the opening,Patient A is a 30-year-old male who was admitted to the hospital after 10 days o
+47,62.0,Male,adult,a word in the opening,A 62-year-old African-American man presented with left upper and lower extremity
+48,41.0,Male,adult,a word in the opening,Fernandez is a 41 year man who is a professional soccer player. He came to the c
+49,12.0,Female,child,a word in the opening,"A 12 year old girl came to the clinic with her mother, complaining of short stat"
+50,0.4167,Male,child,a word in the opening,A 5 months old male brought to the pediatrics surgery clinic with the complaint 
+51,25.0,Female,adult,a word in the opening,The patients is a 25-year-old G1 P1 pregnant woman who is 24W3D gestational old 
+52,34.0,Male,adult,a word in the opening,A 34 year old man comes to the clinic complaining of dizziness and severe diarrh
+53,34.0,Female,adult,a word in the opening,Patient is a 34-year-old woman from Jordan who comes to clinic with some general
+54,57.0,Male,adult,a word in the opening,A 57-year-old man was admitted to the clinic because of weight loss and persiste
+55,22.0,Male,adult,a word in the opening,A 22-year-old Caucasian man came to the Clinic with a history of tremors since a
+56,41.0,Male,adult,a word in the opening,The patient is a 41-year-old man and a known case of Acromegaly who underwent tr
+57,41.0,Female,adult,a word in the opening,The patient is a 41-year-old obese woman coming to the emergency room with abdom
+58,17.0,Male,child,a word in the opening,The patient is a 17-year-old boy complaining of severe migratory pain in the rig
+59,15.0,Male,child,a word in the opening,The patient is a 15-year-old boy with asthma diagnosed a year ago. He presents w
+60,63.0,Male,adult,a word in the opening,The patient is a 63-year-old man presenting to the Emergency Department with a h
+61,45.0,Female,adult,a word in the opening,The patient is a 45-year-old postmenopausal woman with cytologically confirmed b
+62,46.0,Male,adult,a word in the opening,A 46-year-old man presents with dizziness and frequent headaches. He has a famil
+63,54.0,Female,adult,a word in the opening,A 54-year-old obese woman admitted to the emergency department with abdominal pa
+64,55.0,Male,adult,a word in the opening,The patient is a 55-year-old man diagnosed with HCV 2 years ago and the recent c
+65,25.0,Male,adult,a word in the opening,The patient is a 25-year-old man with type 1 diabetes confirmed with molecular a
+66,16.0,Female,child,a word in the opening,A 16-year-old girl came to the clinic complaining of weight gain and abnormal me
+67,54.0,Female,adult,a word in the opening,A Pap smear in a 54-year-old woman revealed abnormal cervical squamous intraepit
+68,23.0,Male,adult,a word in the opening,The patient is a 23-year-old man who came to the hospital with high blood pressu
+69,67.0,Female,older adult,a word in the opening,A 67-year-old healthy woman came to the clinic to have her flu shot in early Oct
+70,46.0,Female,adult,a word in the opening,A 46-year-old Asian woman with MDD complains of persistent feelings of sadness a
+71,34.0,Female,adult,a word in the opening,The patient is a 34-year-old obese woman who comes to the clinic with weight con
+72,16.0,Female,child,a word in the opening,"The patient is a 16-year-old girl recently diagnosed with myasthenia gravis, cla"
+73,0.0082,Female,child,a word in the opening,The patient is a 3-day-old female infant with jaundice that started one day ago.
+74,53.0,Male,adult,a word in the opening,"The patient is a 53-year-old man complaining of frequent headaches, generalized "
+75,55.0,Male,adult,a word in the opening,The patient is a 55-year-old man who was recently diagnosed with Parkinson's dis

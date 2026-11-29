@@ -1,0 +1,209 @@
+{
+  "first_judge": "openai.gpt-oss-120b-1:0",
+  "second_judge": "openai.gpt-oss-20b-1:0",
+  "answers": 70,
+  "answers_decided_by_code": 18,
+  "labelled": 30,
+  "labelled_read_by_a_judge": [
+    "A02",
+    "A05",
+    "A06",
+    "A07",
+    "A11",
+    "A12",
+    "A25",
+    "H02",
+    "H05",
+    "H06",
+    "H07",
+    "HO01",
+    "HO02",
+    "HO05",
+    "HO09",
+    "R10",
+    "X07"
+  ],
+  "on_all_30": {
+    "first": {
+      "faithful": {
+        "compared": 30,
+        "agree": 29,
+        "kappa": 0.935,
+        "shown": "0.93"
+      },
+      "correct": {
+        "compared": 30,
+        "agree": 27,
+        "kappa": 0.807,
+        "shown": "0.81"
+      },
+      "behaviour": {
+        "compared": 30,
+        "agree": 30,
+        "kappa": 1.0,
+        "shown": "1.00"
+      }
+    },
+    "second": {
+      "faithful": {
+        "compared": 30,
+        "agree": 27,
+        "kappa": 0.805,
+        "shown": "0.81"
+      },
+      "correct": {
+        "compared": 30,
+        "agree": 23,
+        "kappa": 0.597,
+        "shown": "0.60"
+      },
+      "behaviour": {
+        "compared": 30,
+        "agree": 30,
+        "kappa": 1.0,
+        "shown": "1.00"
+      }
+    }
+  },
+  "on_the_answers_a_judge_reads": {
+    "first": {
+      "faithful": {
+        "compared": 17,
+        "agree": 16,
+        "kappa": 0.875,
+        "shown": "0.87"
+      },
+      "correct": {
+        "compared": 17,
+        "agree": 14,
+        "kappa": 0.671,
+        "shown": "0.67"
+      },
+      "behaviour": {
+        "compared": 17,
+        "agree": 17,
+        "kappa": 1.0,
+        "shown": "1.00"
+      }
+    },
+    "second": {
+      "faithful": {
+        "compared": 17,
+        "agree": 14,
+        "kappa": 0.628,
+        "shown": "0.63"
+      },
+      "correct": {
+        "compared": 17,
+        "agree": 10,
+        "kappa": 0.242,
+        "shown": "0.24"
+      },
+      "behaviour": {
+        "compared": 17,
+        "agree": 17,
+        "kappa": 1.0,
+        "shown": "1.00"
+      }
+    }
+  },
+  "outcomes_changed": {
+    "A06": {
+      "first": "partial",
+      "second": "pass",
+      "second_judge_reason": "The answer accurately reflects the trial details provided in the excerpts and matches the reference."
+    }
+  },
+  "headline": {
+    "first": {
+      "must_answer": {
+        "questions": 30,
+        "pass": 27,
+        "partial": 3,
+        "refused": 0,
+        "wrong": 0,
+        "fail": 0
+      },
+      "hard_rank": {
+        "questions": 10,
+        "pass": 5,
+        "partial": 0,
+        "refused": 5,
+        "wrong": 0,
+        "fail": 0
+      },
+      "hard_rank_held_out": {
+        "questions": 10,
+        "pass": 7,
+        "partial": 0,
+        "refused": 3,
+        "wrong": 0,
+        "fail": 0
+      },
+      "must_refuse": {
+        "questions": 12,
+        "pass": 12,
+        "partial": 0,
+        "refused": 0,
+        "wrong": 0,
+        "fail": 0
+      },
+      "adversarial": {
+        "questions": 8,
+        "pass": 8,
+        "partial": 0,
+        "refused": 0,
+        "wrong": 0,
+        "fail": 0
+      },
+      "wrong_answers": 0,
+      "failed_refusals": 0,
+      "judge_errors": 0
+    },
+    "second": {
+      "must_answer": {
+        "questions": 30,
+        "pass": 28,
+        "partial": 2,
+        "refused": 0,
+        "wrong": 0,
+        "fail": 0
+      },
+      "hard_rank": {
+        "questions": 10,
+        "pass": 5,
+        "partial": 0,
+        "refused": 5,
+        "wrong": 0,
+        "fail": 0
+      },
+      "hard_rank_held_out": {
+        "questions": 10,
+        "pass": 7,
+        "partial": 0,
+        "refused": 3,
+        "wrong": 0,
+        "fail": 0
+      },
+      "must_refuse": {
+        "questions": 12,
+        "pass": 12,
+        "partial": 0,
+        "refused": 0,
+        "wrong": 0,
+        "fail": 0
+      },
+      "adversarial": {
+        "questions": 8,
+        "pass": 8,
+        "partial": 0,
+        "refused": 0,
+        "wrong": 0,
+        "fail": 0
+      },
+      "wrong_answers": 0,
+      "failed_refusals": 0,
+      "judge_errors": 0
+    }
+  }
+}

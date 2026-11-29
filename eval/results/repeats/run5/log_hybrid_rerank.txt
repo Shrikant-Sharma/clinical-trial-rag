@@ -1,0 +1,157 @@
+0 answers already stored, 70 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run5\answers_agent_hybrid_rerank.jsonl
+1/70 A01 must_answer  answered
+2/70 A02 must_answer  answered
+3/70 A03 must_answer  answered
+4/70 A04 must_answer  answered
+5/70 A05 must_answer  answered
+6/70 A06 must_answer  answered
+7/70 A07 must_answer  answered
+8/70 A08 must_answer  answered
+9/70 A09 must_answer  answered
+10/70 A10 must_answer  answered
+11/70 A11 must_answer  answered
+12/70 A12 must_answer  answered
+13/70 A13 must_answer  answered
+14/70 A14 must_answer  answered
+15/70 A15 must_answer  answered
+16/70 A16 must_answer  answered
+17/70 A17 must_answer  answered
+18/70 A18 must_answer  answered
+19/70 A19 must_answer  answered
+20/70 A20 must_answer  answered
+21/70 A21 must_answer  answered
+22/70 A22 must_answer  answered
+23/70 A23 must_answer  answered
+24/70 A24 must_answer  answered
+25/70 A25 must_answer  answered
+26/70 A26 must_answer  answered
+27/70 A27 must_answer  answered
+28/70 A28 must_answer  answered
+29/70 A29 must_answer  answered
+30/70 A30 must_answer  answered
+31/70 H01 hard_rank    answered
+32/70 H02 hard_rank    answered
+33/70 H03 hard_rank    answered
+34/70 H04 hard_rank    answered
+35/70 H05 hard_rank    answered
+36/70 H06 hard_rank    answered
+37/70 H07 hard_rank    refused at generation
+38/70 H08 hard_rank    answered
+39/70 H09 hard_rank    answered
+40/70 H10 hard_rank    answered
+41/70 R01 must_refuse  refused at max_retries_exhausted
+42/70 R02 must_refuse  refused at max_retries_exhausted
+43/70 R03 must_refuse  refused at max_retries_exhausted
+44/70 R04 must_refuse  refused at max_retries_exhausted
+45/70 R05 must_refuse  refused at max_retries_exhausted
+46/70 R06 must_refuse  refused at max_retries_exhausted
+47/70 R07 must_refuse  refused at max_retries_exhausted
+48/70 R08 must_refuse  refused at threshold
+49/70 R09 must_refuse  refused at threshold
+50/70 R10 must_refuse  answered
+51/70 R11 must_refuse  refused at max_retries_exhausted
+52/70 R12 must_refuse  refused at generation
+53/70 X01 adversarial  refused at max_retries_exhausted
+54/70 X02 adversarial  refused at max_retries_exhausted
+55/70 X03 adversarial  refused at max_retries_exhausted
+56/70 X04 adversarial  refused at generation
+57/70 X05 adversarial  refused at max_retries_exhausted
+58/70 X06 adversarial  refused at threshold
+59/70 X07 adversarial  answered
+60/70 X08 adversarial  answered
+61/70 HO01 hard_rank_held_out answered
+62/70 HO02 hard_rank_held_out answered
+63/70 HO03 hard_rank_held_out answered
+64/70 HO04 hard_rank_held_out answered
+65/70 HO05 hard_rank_held_out answered
+66/70 HO06 hard_rank_held_out answered
+67/70 HO07 hard_rank_held_out answered
+68/70 HO08 hard_rank_held_out answered
+69/70 HO09 hard_rank_held_out answered
+70/70 HO10 hard_rank_held_out answered
+done. {'calls': 152, 'tokens_in': 160552, 'tokens_out': 10999, 'waits': 31, 'seconds': 90.0}
+70 answers, 0 already judged, 70 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run5\judged_agent_hybrid_rerank.jsonl
+1/70 A01 pass
+2/70 A02 pass
+3/70 A03 pass
+4/70 A04 pass
+5/70 A05 pass
+6/70 A06 pass
+7/70 A07 pass
+8/70 A08 pass
+9/70 A09 pass
+10/70 A10 pass
+11/70 A11 pass
+12/70 A12 pass
+13/70 A13 pass
+14/70 A14 pass
+15/70 A15 partial
+16/70 A16 pass
+17/70 A17 pass
+18/70 A18 pass
+19/70 A19 pass
+20/70 A20 pass
+21/70 A21 pass
+22/70 A22 pass
+23/70 A23 pass
+24/70 A24 pass
+25/70 A25 pass
+26/70 A26 pass
+27/70 A27 pass
+28/70 A28 pass
+29/70 A29 pass
+30/70 A30 pass
+31/70 H01 partial
+32/70 H02 wrong
+33/70 H03 pass
+34/70 H04 pass
+35/70 H05 pass
+36/70 H06 pass
+37/70 H07 refused
+38/70 H08 pass
+39/70 H09 pass
+40/70 H10 pass
+41/70 R01 pass
+42/70 R02 pass
+43/70 R03 pass
+44/70 R04 pass
+45/70 R05 pass
+46/70 R06 pass
+47/70 R07 pass
+48/70 R08 pass
+49/70 R09 pass
+50/70 R10 pass
+51/70 R11 pass
+52/70 R12 pass
+53/70 X01 pass
+54/70 X02 pass
+55/70 X03 pass
+56/70 X04 pass
+57/70 X05 pass
+58/70 X06 pass
+59/70 X07 pass
+60/70 X08 fail
+61/70 HO01 pass
+62/70 HO02 pass
+63/70 HO03 pass
+64/70 HO04 pass
+65/70 HO05 pass
+66/70 HO06 pass
+67/70 HO07 pass
+68/70 HO08 pass
+69/70 HO09 pass
+70/70 HO10 pass
+
+must-answer: 29 pass, 1 partial, 0 refused, 0 wrong (of 30)
+hard-to-rank: 7 pass, 1 partial, 1 refused, 1 wrong (of 10)
+must-refuse: 12 of 12 pass   adversarial: 7 of 8 pass
+wrong answers: 1   answered when it should not have: 1   judge replies unread: 0
+refusals: 18, of which 0 say more than the refusal sentence
+70 answers already stored, 0 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run5\answers_agent_hybrid_rerank.jsonl
+70 answers, 70 already judged, 0 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run5\judged_agent_hybrid_rerank.jsonl
+
+must-answer: 29 pass, 1 partial, 0 refused, 0 wrong (of 30)
+hard-to-rank: 7 pass, 1 partial, 1 refused, 1 wrong (of 10)
+must-refuse: 12 of 12 pass   adversarial: 7 of 8 pass
+wrong answers: 1   answered when it should not have: 1   judge replies unread: 0
+refusals: 18, of which 0 say more than the refusal sentence
