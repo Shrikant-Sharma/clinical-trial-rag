@@ -1,0 +1,11 @@
+patients,who,trials_judged_for_both,same_label,relevant_for_either,same_label_among_those,same_label_pct
+24 and 60,"male, 55 and male, 63",163,121,91,49,74.23312883435582
+26 and 63,"female, 45 and female, 54",195,145,63,13,74.35897435897436
+27 and 64,"male, 53 and male, 55",251,135,159,43,53.78486055776892
+33 and 69,"female, 42 and female, 67",205,122,90,7,59.51219512195122
+34 and 70,"female, 47 and female, 46",215,160,86,31,74.4186046511628
+36 and 71,"female, 32 and female, 34",277,174,153,50,62.81588447653429
+38 and 72,"female, 35 and female, 16",136,94,67,25,69.11764705882354
+39 and 73,"female, under 1 and female, under 1",278,240,57,19,86.33093525179856
+40 and 74,"male, 60 and male, 53",251,248,14,11,98.80478087649402
+41 and 75,"male, 57 and male, 55",265,179,180,94,67.54716981132076

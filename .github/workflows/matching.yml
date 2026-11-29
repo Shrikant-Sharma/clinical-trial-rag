@@ -1,0 +1,29 @@
+name: matching checks
+
+on:
+  push:
+    paths:
+      - "matching/**"
+      - ".github/workflows/matching.yml"
+  pull_request:
+    paths:
+      - "matching/**"
+  workflow_dispatch:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: matching/requirements-checks.txt
+      - run: pip install -r matching/requirements-checks.txt
+      # the offline checks: no model, no network
+      - run: python -m pytest matching/tests -q
+      # the keyword search again from scratch, against the stored reference numbers
+      - run: python matching/02_rank.py --stages keyword
+      - run: python matching/03_score.py --keyword
+      - run: python matching/05_compare.py --keyword

@@ -1,0 +1,88 @@
+{
+  "variant": "dense_rerank",
+  "model": "openai.gpt-oss-120b-1:0",
+  "extra_body": {
+    "reasoning_effort": "low"
+  },
+  "fingerprints": {
+    "src/rag.py": "8ea4ed045b4067b01fce829056eff48a70649f762d072936e8dc5fc3436330d0",
+    "src/agent.py": "238d15eab084648a4405c2f71cf0fe35de07655ccd4e5ebc0656b668a46e1ae7",
+    "src/lexical.py": "e740928dff0aa98dd1f608c0096a5bee9c069a900f2411f0480d61c5d77f4ce9",
+    "data/chunks.pkl": "fb7866c6cece7fa51c06b3ba6350f715ebdeefac49fffd48113d922134e6adbf",
+    "data/faiss.index": "e39198fb2c4aafdf38a2a55fe5dfabac9d07ae715cf1550bdea47f6fd4b16b25",
+    "eval/golden_set.jsonl": "d7676e9e3bf74932605e8845a4d17fe7797c81b86bdb244446f554475ad81d91"
+  },
+  "task_fingerprints": {
+    "src/tools_agent.py": "8cd58712933e7992b110045888281356b351eda9bf23ac396770f510e211968a",
+    "eval/tasks.jsonl": "6595897a639b884f290a55427ef3aafe9a8cb8ba34e74f8fcec22ee1974cc57e",
+    "data/trials.pkl": "1282bc4f4ba47878856408807b693559aa663984995b2ffee1f9acc9f8e65395"
+  },
+  "started": "2026-11-29T06:26:26+00:00",
+  "tasks": 20,
+  "single": {
+    "right": 20,
+    "model_calls": 52,
+    "tokens_in": 32046,
+    "tokens_out": 2309,
+    "seconds": 36.1
+  },
+  "two_agent": {
+    "right": 19,
+    "model_calls": 87,
+    "tokens_in": 59961,
+    "tokens_out": 5447,
+    "seconds": 74.5
+  },
+  "checker": {
+    "approved": 10,
+    "sent_back": 10,
+    "unreadable": 0,
+    "wrong_answers_it_was_shown": 0,
+    "wrong_answers_it_sent_back": 0,
+    "right_answers_it_sent_back": 10,
+    "fixed": [],
+    "broke": [
+      "T20"
+    ]
+  },
+  "sign_test_p": 1.0,
+  "loop": {
+    "tool_calls": 32,
+    "calls_answered_with_a_message": 0,
+    "unreadable_calls": 0,
+    "tasks_that_hit_the_step_limit": 0,
+    "format_repairs": 0
+  },
+  "by_kind": {
+    "conditions_of": {
+      "tasks": 5,
+      "single": 5,
+      "two_agent": 5
+    },
+    "id_of_title": {
+      "tasks": 4,
+      "single": 4,
+      "two_agent": 4
+    },
+    "find_then_read": {
+      "tasks": 3,
+      "single": 3,
+      "two_agent": 3
+    },
+    "shared_conditions": {
+      "tasks": 4,
+      "single": 4,
+      "two_agent": 4
+    },
+    "which_list": {
+      "tasks": 2,
+      "single": 2,
+      "two_agent": 2
+    },
+    "unknown_id": {
+      "tasks": 2,
+      "single": 2,
+      "two_agent": 1
+    }
+  }
+}

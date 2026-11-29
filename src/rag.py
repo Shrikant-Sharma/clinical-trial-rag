@@ -5,6 +5,7 @@ Loads pre-built FAISS index and chunks from disk, exposes retrieve()
 and generate() for use by the Streamlit app.
 """
 
+import json
 import os
 import pickle
 import numpy as np
@@ -22,7 +23,9 @@ EMBEDDING_MODEL = "pritamdeka/S-PubMedBert-MS-MARCO"
 # Generator LLM. Groq decommissioned `llama-3.3-70b-versatile` on 2026-08-16
 # (second deprecation this project has absorbed). openai/gpt-oss-120b is
 # Groq's recommended replacement and their current production-tier model.
-LLM_MODEL = "openai/gpt-oss-120b"
+# The evaluation can point the same code at another host of the same model
+# (see eval/README.md): LLM_MODEL and LLM_EXTRA_BODY override these defaults.
+LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-120b")
 
 # GPT-OSS is a reasoning model: it always emits reasoning tokens before the
 # answer, and those tokens count against max_tokens and the daily budget.
@@ -30,7 +33,7 @@ LLM_MODEL = "openai/gpt-oss-120b"
 # from the response so callers see the same shape they always did.
 # Passed via extra_body so the groq==0.11.0 pin on Streamlit Cloud (which
 # predates these keywords) still works. Swap the model: edit these two lines.
-LLM_EXTRA_BODY = {"reasoning_effort": "low", "include_reasoning": False}
+LLM_EXTRA_BODY = json.loads(os.getenv("LLM_EXTRA_BODY", '{"reasoning_effort": "low", "include_reasoning": false}'))
 
 # Canonical refusal phrase from SYSTEM_PROMPT rule 1. Both the baseline and
 # agentic paths detect it; an empty LLM response is mapped onto it so the
@@ -86,16 +89,31 @@ def load_reranker():
     return CrossEncoder(RERANKER_MODEL)
 
 
-def make_groq_client():
-    """Create a Groq client. Reads GROQ_API_KEY from environment."""
-    return Groq(api_key=os.getenv("GROQ_API_KEY"))
+def make_groq_client(**options):
+    """Create a Groq client. Reads GROQ_API_KEY from environment.
+
+    LLM_API_KEY and LLM_BASE_URL, when set, point the same SDK at another
+    service that serves the OpenAI chat format under /openai/v1 (Amazon
+    Bedrock does). The app never sets them, so it always talks to Groq.
+    """
+    if os.getenv("LLM_BASE_URL"):
+        options["base_url"] = os.getenv("LLM_BASE_URL")
+    return Groq(api_key=os.getenv("LLM_API_KEY") or os.getenv("GROQ_API_KEY"), **options)
 
 
 # ---- Retrieval and generation ----
-def retrieve(query, model, index, chunks, k=DEFAULT_K, fetch_multiplier=FETCH_MULTIPLIER, reranker=None):
+def retrieve(query, model, index, chunks, k=DEFAULT_K, fetch_multiplier=FETCH_MULTIPLIER, reranker=None, lexical=None):
     """
     Encode query, fetch (k * fetch_multiplier) chunks from FAISS, optionally
     rerank with a cross-encoder, dedup by nct_id, return top-k unique sources.
+
+    When `lexical` (a src.lexical.Lexical index) is given, retrieval is hybrid:
+    the same number of chunks is fetched by BM25 keyword search, the two
+    rankings are merged by reciprocal rank fusion, and the best fetch_k of
+    the merged list go on to the reranker and the dedup. A trial the question
+    names by its NCT ID is looked up directly and placed first; a question
+    that only names IDs the corpus does not hold returns no results, which
+    the similarity threshold then refuses. With lexical=None nothing changes.
 
     When `reranker` is None the function behaves identically to the original
     single-stage retrieval. When a cross-encoder is provided, all fetched
@@ -103,6 +121,10 @@ def retrieve(query, model, index, chunks, k=DEFAULT_K, fetch_multiplier=FETCH_MU
     cross-encoder) is the one that survives, not just the best FAISS chunk.
     The cosine `score` field is preserved for the agent's threshold gate.
     """
+    named, unknown = lexical.named_trials(query) if lexical is not None else ([], [])
+    if unknown and not named:
+        return []                            # asks about a trial ID that is not in the corpus
+
     query_vec = model.encode(
         [query],
         normalize_embeddings=True,
@@ -123,16 +145,51 @@ def retrieve(query, model, index, chunks, k=DEFAULT_K, fetch_multiplier=FETCH_MU
             "text": chunk["text"],
         })
 
+    # Optional hybrid step: merge the dense ranking with a BM25 ranking.
+    if lexical is not None:
+        from src.lexical import fuse
+        dense_ids = [int(i) for i in indices[0]]
+        by_id = dict(zip(dense_ids, candidates))
+        keyword_ids = [i for i, _ in lexical.search(query, fetch_k)]
+        candidates = []
+        for idx, fused_score in fuse([dense_ids, keyword_ids], fetch_k):
+            cand = by_id.get(idx)
+            if cand is None:                 # found by keywords only: work out its cosine too
+                chunk = chunks[idx]
+                cand = {
+                    "score": float(np.dot(query_vec[0], index.reconstruct(idx))),
+                    "nct_id": chunk["nct_id"],
+                    "title": chunk["title"],
+                    "text": chunk["text"],
+                }
+            cand["fused_score"] = float(fused_score)
+            candidates.append(cand)
+
     # Optional cross-encoder rerank BEFORE dedup. Reranking after dedup
     # would only re-order the already-chosen chunks; reranking before lets
     # the cross-encoder choose which chunk per trial is most relevant.
     if reranker is not None:
         candidates = rerank(query, candidates, reranker)
 
+    # Trials named by ID go first: for each, its chunk that best fits the question.
+    pinned = []
+    for nct_id in named:
+        own = []
+        for idx in lexical.by_trial[nct_id]:
+            chunk = chunks[idx]
+            own.append({
+                "score": float(np.dot(query_vec[0], index.reconstruct(idx))),
+                "nct_id": chunk["nct_id"],
+                "title": chunk["title"],
+                "text": chunk["text"],
+            })
+        own = rerank(query, own, reranker) if reranker is not None else sorted(own, key=lambda c: c["score"], reverse=True)
+        pinned.append(own[0])
+
     # Dedup by nct_id, walking in current sort order (FAISS or reranked).
     seen_nct_ids = set()
     results = []
-    for cand in candidates:
+    for cand in pinned + candidates:
         if cand["nct_id"] in seen_nct_ids:
             continue
         seen_nct_ids.add(cand["nct_id"])
@@ -203,14 +260,14 @@ def generate_answer(query, results, client):
     return answer or CANONICAL_REFUSAL
 
 
-def generate(query, client, model, index, chunks, k=DEFAULT_K, threshold=DEFAULT_THRESHOLD, reranker=None):
+def generate(query, client, model, index, chunks, k=DEFAULT_K, threshold=DEFAULT_THRESHOLD, reranker=None, lexical=None):
     """
     Full RAG pipeline: retrieve -> threshold check (Layer 1) ->
     Groq generation with refusal clause (Layer 2).
 
     Returns dict with: answer, sources, top_score, refused_at.
     """
-    results = retrieve(query, model, index, chunks, k=k, reranker=reranker)
+    results = retrieve(query, model, index, chunks, k=k, reranker=reranker, lexical=lexical)
     top_score = results[0]["score"] if results else 0.0
 
     # Layer 1: similarity threshold (catches catastrophic OOD)

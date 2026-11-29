@@ -1,0 +1,40 @@
+# The evaluation gate. Runs on every pull request and on every push to main.
+# No key is needed: nothing here calls a language model.
+#   1. offline tests            the evaluation code against a stand-in model and a made-up corpus
+#   2. retrieval evaluation     the 40 answerable golden-set questions through the real retrieval, rerun from scratch
+#   3. tool tasks               every one of the 20 tasks can be answered from the real tools
+#   4. release gate             the limits in eval/gate.yaml, and that every stored result still matches the files
+# Written on November 23, 2026. Actions raised to their current major versions on November 29, 2026.
+name: Evaluation gate
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install the CPU build of PyTorch, then the pinned requirements
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt pyyaml
+      - name: Offline tests
+        run: python tests/test_offline.py
+      - name: Keep the two retrieval models between runs
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/huggingface
+          key: retrieval-models-v1
+      - name: Retrieval evaluation on the golden set
+        run: python eval/01_retrieval.py
+      - name: Every tool task can be answered from the tools
+        run: python eval/05_tasks.py --check-tools
+      - name: Release gate
+        run: python eval/gate.py

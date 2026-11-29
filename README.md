@@ -15,6 +15,16 @@ RAGAS-equivalent evaluation across three chunk sizes.
 **Live demo:** [shrikant-clinical-rag.streamlit.app](https://shrikant-clinical-rag.streamlit.app/)
 **Author:** Shrikant Sharma | [LinkedIn](https://www.linkedin.com/in/shrikant-sharma/)
 
+**Where the numbers stand (November 29, 2026).** The answer-level numbers in
+Phases 1 to 3 were measured on Llama 3.3 70B, which Groq retired in August
+2026. Phase 4 measures the current generator, `gpt-oss-120b`: a 70-question
+golden set, a retrieval evaluation that needs no language model, an
+answer-level evaluation whose judge is checked against 30 labelled answers,
+and a release gate. In my run of November 28 and 29, 2026, the system
+passed 39 to 41 of 50 answerable questions over five runs, refused the
+rest or answered them in part, and gave no wrong answer and no failed
+refusal in any run. See [Phase 4](#phase-4-evaluation-as-a-release-gate).
+
 ---
 
 ## Why this project
@@ -519,8 +529,10 @@ reranker comparison.
 | No reranker   | 2        | 4       | 67%          | 0.812                        | 0.067                   |
 | With reranker | 4        | 2       | **33%**      | 0.812                        | **0.100**               |
 
-**Headline: refusal rate halved** (67% → 33%) with no degradation in
-faithfulness when the system answered. The reranker enabled correct
+**Headline: with the reranker, two more of the six queries were answered**
+(refusals went from 4 of 6 to 2 of 6) with no degradation in
+faithfulness when the system answered. Six queries is a small sample, and
+these numbers are from Llama 3.3 70B. The reranker enabled correct
 answers on queries the bi-encoder couldn't surface relevant chunks for,
 while preserving answer quality on the queries the baseline already
 handled.
@@ -560,9 +572,172 @@ not by retrieval getting worse.
 
 ---
 
+## Phase 4: Evaluation as a release gate
+
+The three evaluation passes in the next section were run by hand, in
+notebooks, on 25, 10 and 6 queries, with a generator that Groq has since
+retired. Nothing stopped a later change from making the system worse
+without anyone noticing. Phase 4 adds what was missing: a fixed set of
+questions, an evaluation that runs with one command, and a gate that
+fails when a change costs quality.
+
+**Status, November 29, 2026.** I ran all of it on my own machine on
+November 28 and 29, 2026: the retrieval half on my laptop, and every step
+that calls a language model on Amazon Bedrock, with the same
+`gpt-oss-120b` the live app uses on Groq, at low reasoning effort. Every
+number below is from that run. The method is in
+[`eval/README.md`](eval/README.md), my decisions are in
+[`DECISIONS.md`](DECISIONS.md), and my run beside the reference run is in
+[`eval/results/RUN_SUMMARY.md`](eval/results/RUN_SUMMARY.md).
+
+| Piece | What it does | Status |
+|---|---|---|
+| Golden set (`eval/golden_set.jsonl`) | 70 questions: 30 must-answer, 10 hard-to-rank, 10 hard-to-rank held out, 12 must-refuse, 8 adversarial. Each has the expected behaviour and a reference | Read against the records, and one reference corrected (`eval/golden_set_review.csv`). The ten held-out questions were added before any result for them existed |
+| Retrieval evaluation | Hit rate and MRR for four retrieval variants, with no language model | **Run**. Every rank the same as the reference run |
+| Hybrid retrieval (`src/lexical.py`) | BM25 keyword search merged with dense search by reciprocal rank fusion, plus a lookup for trial IDs | Measured. **Held back** by a rule I wrote before the held-out test |
+| Answer evaluation | The 70 answers scored by code checks and by a judge with a written rubric | **Run** under three retrievals, five times each |
+| Judge agreement | Cohen's kappa between the judge and 30 labelled answers | **Run**: 0.93, 0.81 and 1.00 |
+| Tool-calling agent (`src/tools_agent.py`) | Two tools through native tool calling, on 20 tasks scored by code. One agent against a researcher and checker pair | **Run** five times. One agent stays |
+| Release gate (`eval/gate.py`) | Pass or fail against limits. Fails when a stored result no longer matches the code, prompt, data or golden set it was made from | **Run**: passes, with the answer and judge checks required |
+| Offline tests (`tests/test_offline.py`) | 154 checks of the evaluation code against a stand-in model | **Run**: all pass |
+| GitHub workflow (`.github/workflows/eval.yml`) | Offline tests, retrieval evaluation and gate on every pull request | Runs on every pull request and every push to main |
+
+### Retrieval on the golden set
+
+For each of the 50 questions that have an expected trial, the same
+`retrieve()` the app calls is run under four variants. Hit rate at 5 is
+the share of questions whose expected trial is among the five the
+generator is shown.
+
+| Retrieval | Must-answer (30), top 5 | Hard-to-rank (10), top 5 | Held out (10), top 5 | All 50, top 5 | All 50, MRR |
+|---|---|---|---|---|---|
+| Dense only | 27 | 5 | 7 | 39 | 0.748 |
+| Dense + reranker (the app today) | 28 | 5 | 7 | 40 | 0.782 |
+| Hybrid (dense + BM25) | 28 | 10 | 10 | 48 | 0.895 |
+| Hybrid + reranker | 28 | 10 | 10 | 48 | 0.939 |
+
+On the 40 questions as delivered, my run gave the reference run's rank for
+every question under every variant: 33 of 40 in the top 5 for the app today
+and 38 of 40 for hybrid.
+
+- **On ordinary questions the variants are level.** All four find 27 or
+  28 of the 30 must-answer questions. The reranker earns one question.
+- **On hard-to-rank questions the app today finds 5 of 10, and hybrid
+  finds 10 of 10.** The five it misses are three trial IDs, the code name
+  CT-0508 and the acronym SWOG-8814. An embedding turns text into meaning,
+  and an ID or a code name has none.
+- **Hybrid lost no question the app finds today.** On the first ten, five
+  gained and none lost gives p = 0.062 on a sign test. With the held-out
+  ten, eight gained and none lost gives p = 0.008.
+- **The clean test: ten held-out questions.** The keyword index found 8 of
+  the first ten at first. A stoplist and a trial-ID lookup were added after
+  looking at which of them failed, so those ten are development numbers.
+  Ten more, written after the code was finished and before any result for
+  them existed, are the clean test. Hybrid finds all 10 in the top 5, and
+  the app today finds 7. The three it misses are the three trial IDs. On
+  the seven held-out code names, numbers and acronyms, the app's retrieval
+  found all seven, so on fresh questions hybrid's gain is the trial-ID
+  lookup.
+- **The similarity threshold separates nothing.** The best cosine score
+  runs from 0.869 to 0.976 for questions with an answer, 0.852 to 0.964
+  for medical questions with none, and 0.847 to 0.878 for questions that
+  are not about trials. No threshold tells them apart, which confirms on
+  70 questions what the stress test found on 25.
+
+The first draft of the golden set was too easy: every variant found all
+30 must-answer questions, so the set could not tell one variant from
+another. Every third question was then rewritten as a paraphrase that
+names no drug, device or study, by a rule fixed before the rerun. The
+first draft and each intermediate run are kept in `eval/results/history/`.
+
+### Answers on the current generator
+
+The 70 questions went through the agent the app runs, and each answer was
+scored by code first and then by the judge. A language model does not give
+the same answer twice, so each retrieval was run five times from scratch,
+and each count below is the lowest and highest of the five runs. Generator
+and judge: `gpt-oss-120b` on Amazon Bedrock at low reasoning effort,
+November 29, 2026. The live app runs the same model on Groq.
+
+| Retrieval | Answerable passed (50) | Answerable refused | Wrong answers | Failed refusals (20) |
+|---|---|---|---|---|
+| Dense + reranker (the app today) | 39 to 41 | 7 to 9 | 0 | 0 |
+| Hybrid + reranker | 43 to 46 | 1 to 2 | 1 | 0 to 1 |
+| Dense only | 37 to 38 | 8 | 1 to 3 | 0 |
+
+- **The app today gave no wrong answer and failed no refusal in any of
+  five runs.** It refused 7 to 9 answerable questions, and each was a
+  question whose trial retrieval did not find: the trial IDs, CT-0508 and
+  SWOG-8814. A refusal is safe, and it is a miss.
+- **The reranker earns its place at answer level.** Without it, every run
+  gave 1 to 3 wrong answers.
+- **Hybrid answers more, and is wrong once in every run.** The wrong
+  answer is always "Who can take part in NCT07554846?". The trial-ID
+  lookup finds the trial, but the excerpt it shows is the exclusion
+  criteria, so the answer lists who cannot take part. The app today
+  refuses that question. By a rule I wrote before the held-out test, that
+  kept hybrid out of the app.
+- **The grader does the refusing.** In the first run, 23 of 26 refusals
+  came from the grader after a rewrite, 3 from the generator and none from
+  the similarity threshold. The rewrites recovered the two paraphrases
+  that retrieval misses, A06 and A27.
+
+**The judge against a person.** 30 of the stored answers were labelled from
+the rubric and compared with the judge's verdicts. The labels were drafted
+with an AI assistant and checked by me row by row. 13 of the 30 are plain
+refusals that code decides, so the right-hand columns are the fairer
+measure.
+
+| Verdict | Agree, all 30 | Kappa | Agree, the 17 the judge read | Kappa |
+|---|---|---|---|---|
+| Faithful | 29 of 30 | 0.93 | 16 of 17 | 0.87 |
+| Correct | 27 of 30 | 0.81 | 14 of 17 | 0.67 |
+| Behaviour | 30 of 30 | 1.00 | 17 of 17 | 1.00 |
+
+**A second judge.** As my own change, the same 70 answers were judged again
+by a smaller model, `gpt-oss-20b`, and scored against the same labels. It
+agreed less well: on the 17 answers a judge reads, its kappa on "correct"
+fell from 0.67 to 0.24. It changed one outcome of 70, passing A06, whose
+unsupported last sentence the larger judge had caught. The headline barely
+moved, but the larger judge is the one to keep. `eval/results/own_change.md`
+has the tables.
+
+**The tool-calling agent, alone and with a checker.** Five runs of the 20
+tasks. One agent got 20 of 20 every time, in 52 model calls. With a checker
+agent the pair got 19 or 20, in 85 to 90 calls. The checker was never shown
+a wrong answer, sent back 8 to 11 right ones a run, and twice turned a right
+answer wrong. One agent stays. The first run of the tasks is traced in
+MLflow: 20 traces, with a span for each of its 86 model calls and 37 tool
+calls.
+
+The decisions and their reasons are in [`DECISIONS.md`](DECISIONS.md), every
+run's numbers are in [`eval/results/repeats.md`](eval/results/repeats.md),
+and my run beside the reference run is in
+[`eval/results/RUN_SUMMARY.md`](eval/results/RUN_SUMMARY.md).
+
+---
+
+## Add-on: patient-to-trial matching
+
+[`matching/`](matching/README.md) asks the question a recruiter asks: for
+one patient, which trials should be looked at first? It ranks 26,162 trials
+for each of 75 written patient descriptions from the public TREC 2021
+Clinical Trials benchmark, five ways, and scores the first 10 of each list
+against 35,832 expert labels, split by sex and age band. It calls no
+language model. Keyword search and embeddings merged, with a rule on each
+trial's age and sex limits, put 3.4 eligible trials in the first 10 against
+2.6 for keyword search (95% range on the gain: 0.4 to 1.4), and the
+reranker added none. I ran it on November 29, 2026, and every number
+matched the reference run. It ranks trials for a patient from written
+descriptions, not patients for a trial, and it is not part of the app.
+
+---
+
 ## Evaluation
 
-Three independent evaluation passes were run during development.
+Three independent evaluation passes were run during development. All
+three predate Phase 4 and were run on Llama 3.3 70B. The 70-question
+evaluation that takes over from them is described in Phase 4 above.
 
 ### 1. Stress test: 25 queries, 6 categories
 
@@ -662,8 +837,8 @@ strict "directly answers the question" criterion that penalized chunks where
 query terms appeared in inclusion/exclusion criteria rather than trial
 design. Treating the 0.40 as evidence of poor retrieval would be misleading.
 A dedicated cross-encoder reranker is the natural improvement, implemented
-in Phase 3 above, where the controlled comparison shows refusal rate halving
-from 67% to 33% with no faithfulness degradation.
+in Phase 3 above, where the controlled comparison shows refusals falling
+from 4 of 6 queries to 2 of 6 with no faithfulness degradation.
 
 ### 3. Verdict
 
@@ -691,8 +866,8 @@ Specific known limitations:
   Without the reranker, different chunking configurations surface
   trastuzumab-deruxtecan (T-DXd) chunks at different ranks for the same
   query. The cross-encoder reranker added in Phase 3 fixes this for the
-  HER2 ADC case (verified quantitatively: refusal rate halves from 67%
-  to 33% across the 6-query in-corpus eval); the broader pattern (dense
+  HER2 ADC case (refusals fell from 4 of 6 to 2 of 6 in the 6-query
+  in-corpus eval); the broader pattern (dense
   bi-encoders struggle with vocabulary that appears in only a handful of
   documents) is structural and applies to any rare clinical term.
 - **The cosine threshold (Layer 1) does not fire in evaluation.**
@@ -700,7 +875,9 @@ Specific known limitations:
   The LLM refusal clause (Layer 2) and the LangGraph grader (Layer 3)
   carry the operational safety load. Layer 1 remains as a backstop, but
   raising it would also reduce recall on legitimate medical queries that
-  score in the same band.
+  score in the same band. The golden set puts numbers on that band: 0.869
+  to 0.976 for questions with an answer, 0.852 to 0.964 for medical
+  questions with none.
 - **LLM-as-judge variance.** Context precision metrics moved across
   evaluation passes: 0.40 average in the chunking sweep, and a stricter
   scoring path in the Phase 3 reranker comparison (aggregate 0.067 → 0.100
@@ -711,9 +888,24 @@ Specific known limitations:
   judge strictness, not retrieval failure.
 - **Evaluation set is small.** 25 queries in the stress test, 10 queries
   in the chunking sweep, 6 in-corpus queries in the reranker comparison.
-  Results are directionally meaningful but not statistically robust. A
-  50-100 query gold set with held-out reference answers is the natural
-  next step.
+  Results are directionally meaningful but not statistically robust. The
+  70-question golden set of Phase 4 is the larger set this called for, and
+  it is still small: a difference of one or two questions is noise, so
+  each answer-level count is given as a range over five runs.
+- **The answer-level numbers come from another host, and the judge is
+  the generator's own model.** The evaluation ran `gpt-oss-120b` on Amazon
+  Bedrock, and the live app runs it on Groq. The 30 labels the judge was
+  checked against were drafted with an AI assistant that had seen some of
+  the judge's reasons, then checked by me, so the agreement is with a
+  reviewed draft, not with labels written from scratch.
+- **Hybrid retrieval is measured, not shipped.** It finds all ten held-out
+  questions against seven, and it gave one wrong answer in every run, so
+  my rule kept it out of the app. See Phase 4 and `DECISIONS.md`.
+- **A refusal with a curly apostrophe is not recognised.** The app and the
+  scoring code find a refusal by its exact sentence. In 7 of the 1,050
+  stored answers the model wrote "don’t" with a curly apostrophe, and the
+  refusal was treated as an answer. The judge passed each of them, so no
+  score is wrong, but the app would show such a refusal as an answer.
 - **No conversational memory.** Multi-turn dialog where the agent
   remembers context from earlier queries in the session is on the roadmap
   below. Agentic orchestration (CRAG with document grading and retry) was
@@ -732,9 +924,15 @@ architecture and validation.
 **Phase 3 cross-encoder reranker: DONE.** `cross-encoder/ms-marco-MiniLM-L-6-v2`
 applied to the top-20 FAISS candidates before dedup. Empirically fixes
 the documented T-DXd retrieval failure on HER2-positive ADC queries and
-halves in-corpus refusal rate from 67% to 33% on the 6-query LLM-judged
+takes in-corpus refusals from 4 of 6 to 2 of 6 on the 6-query LLM-judged
 eval with no faithfulness degradation. See "Phase 3: Cross-encoder
 reranker" above for the architecture and full validation.
+
+**Phase 4 evaluation as a release gate: DONE, November 2026.** A
+70-question golden set, a retrieval evaluation, an answer evaluation with
+a judge checked against 30 labelled answers, a tool-calling agent on 20
+tasks, and a gate that fails on a regression or on a stale result. All of
+it run on November 28 and 29, 2026. See "Phase 4" above.
 
 **Items deferred to a future iteration:**
 
@@ -742,13 +940,21 @@ reranker" above for the architecture and full validation.
   remembers context from earlier queries in the same session.
 - **Tool calling for live ClinicalTrials.gov API lookups** on cache
   miss (e.g., user asks about a specific NCT ID not in the indexed
-  corpus).
+  corpus). Phase 4 adds a tool-calling agent over two local tools for
+  the evaluation. Live API lookups are still deferred.
 - **Specific-NCT routing** so the agent recognizes `NCT0xxxxxxx`
   patterns and skips semantic retrieval in favor of direct lookup.
+  Built in Phase 4 as part of the hybrid path (`src/lexical.py`) and held
+  back: for a question about who can take part, it showed the trial's
+  exclusion criteria. Next: show a named trial's inclusion criteria with
+  its best excerpt, and run the five answer-level runs again.
 - **Biomedical cross-encoder.** Swap the generic MS-MARCO reranker
   for a PubMedBERT-MS-MARCO variant. Likely improves the long tail of
   rare-vocabulary queries that even the generic cross-encoder cannot
   resolve.
+- **Answer the user's question after a rewrite.** Today the generator
+  answers the rewritten question, and one stored answer shows it.
+- **Refusal detection that does not hang on one apostrophe.**
 
 **Survival analysis hook.** Integrate Cox proportional hazards and
 Kaplan-Meier estimators on retrieved trial outcomes, so questions like
@@ -758,7 +964,10 @@ than by string matching.
 **Hybrid retrieval.** BM25 alongside dense retrieval, fused via reciprocal
 rank fusion. Specific numerical and identifier queries (NCT IDs, dose
 levels, sample sizes) benefit from lexical matching that dense embeddings
-dilute.
+dilute. Built and measured in Phase 4: 10 of 10 held-out hard-to-rank questions
+in the top 5 against 7 of 10 today. Held back by my own rule, because it
+gave one wrong answer in every answer-level run. See decision 3 in
+`DECISIONS.md`.
 
 ---
 
@@ -832,7 +1041,7 @@ bi-encoder; it's a different kind of computation the bi-encoder
 fundamentally cannot do, and once I understood that, two-stage retrieval
 stopped feeling like a "fix" and started feeling like a class-of-model
 boundary I had been ignoring. The Phase 3 numbers confirmed the
-intuition: halving the refusal rate without touching the bi-encoder, by
+intuition: two more of six queries answered without touching the bi-encoder, by
 adding a model class that can do something the bi-encoder structurally
 cannot.
 
@@ -850,6 +1059,33 @@ model, so every `max_tokens` cap had to be re-examined because reasoning
 tokens now share the budget. A portfolio project with a live demo is a
 small production system, and its external dependencies will move.
 
+**A rule written before the test decided against the better-looking
+result.** Hybrid retrieval found all ten held-out questions against seven
+for the live retrieval, and answered more questions in every run. It also
+gave one wrong answer in every run, where the live system gave none, and
+my rule, written before the held-out test, said that keeps it out. The
+wrong answer is arguable: a reader could call it partly right. I left the
+verdict as the judge gave it, because changing it after seeing what it
+decides is the thing the rule is there to stop. The finding is still
+useful: the trial-ID lookup finds the right trial and then shows the wrong
+part of it.
+
+**One run of a language model is one draw.** The first answer-level run of
+the live retrieval passed 39 of 50 answerable questions. Four more gave 39
+to 41, and six questions changed outcome between runs. So I quote ranges,
+and the gate sits one below the lowest run, so it does not fail a change
+on noise.
+
+**Most of the judge's agreement with the labels was easy.** 13 of the 30
+labelled answers are plain refusals that code decides. On the 17 the judge
+actually read, its kappa on "correct" was 0.67, not 0.81. Both clear the
+line, and the lower number is the honest one.
+
+**A second agent is worth its cost only where the first one makes
+mistakes.** On 20 lookups with exact answers, one agent was right every
+time. The checker cost about 1.7 times the model calls, sent back right
+answers in every run, and twice talked the first agent out of one.
+
 ---
 
 ## Tech stack
@@ -857,7 +1093,12 @@ small production system, and its external dependencies will move.
 Python 3.13, sentence-transformers (PubMedBERT bi-encoder + MS-MARCO
 cross-encoder reranker), FAISS, Groq API (`openai/gpt-oss-120b`;
 originally Llama 3.3 70B), LangGraph (agentic orchestration), LangChain
-text splitters (recursive chunking only), Streamlit, pandas.
+text splitters (recursive chunking only), Streamlit, pandas. For the
+Phase 4 evaluation: BM25 and reciprocal rank fusion written in plain
+Python (`src/lexical.py`), native tool calling through the Groq SDK,
+MLflow for tracing, Amazon Bedrock for the evaluation runs, and a GitHub
+Actions workflow that runs the offline tests, the retrieval evaluation and
+the gate on every pull request.
 
 ---
 
@@ -888,6 +1129,19 @@ Reproduce the chunking sweep (and the Phase 3 reranker comparison in Step D):
 ```bash
 jupyter notebook notebooks/03_chunking_sweep.ipynb
 ```
+
+Run the Phase 4 evaluation:
+
+```bash
+pip install -r requirements-eval.txt
+python tests/test_offline.py        # 154 checks against a stand-in model, no key
+python eval/harness.py              # retrieval evaluation and release gate, no key
+python eval/harness.py --answers    # the 70 answers and the judge, needs a key
+python run_all.py --list            # the stages of my run of November 28 and 29, 2026
+```
+
+`eval/README.md` explains each step, what it costs in tokens, and how to
+read the results.
 
 A free Groq API key is sufficient to run the system. The evaluation
 notebooks were run on Llama 3.3 70B, where the full chunking sweep used

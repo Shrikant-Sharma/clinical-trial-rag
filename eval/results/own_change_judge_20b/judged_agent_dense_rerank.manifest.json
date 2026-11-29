@@ -1,0 +1,7 @@
+{
+  "judge_model": "openai.gpt-oss-20b-1:0",
+  "judge_fingerprints": {
+    "eval/rubric.md": "8b89a6802b2cecc35804b9ca7875f97ac295579c469f471d5331064d4a4e1e76",
+    "eval/scoring.py": "6e880532ab39498919e46cfca52b7ab2716f6735092e9a122849aa474115c314"
+  }
+}

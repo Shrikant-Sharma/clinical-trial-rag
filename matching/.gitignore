@@ -1,0 +1,4 @@
+# What the two models computed is kept here so a second run is quick. It is large and can be made again.
+cache/
+__pycache__/
+.pytest_cache/

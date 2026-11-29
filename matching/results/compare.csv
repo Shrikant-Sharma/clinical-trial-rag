@@ -1,0 +1,708 @@
+table,row,column,reference,mine,difference,verdict
+scores_overall.csv,Embeddings,eligible,0.2666666666666666,0.2666666666666666,0.0,same
+scores_overall.csv,Embeddings,eligible_low,0.216,0.216,0.0,same
+scores_overall.csv,Embeddings,eligible_high,0.3186666666666667,0.3186666666666667,0.0,same
+scores_overall.csv,Embeddings,excluded,0.3093333333333333,0.3093333333333333,0.0,same
+scores_overall.csv,Embeddings,not_relevant,0.1906666666666666,0.1906666666666666,0.0,same
+scores_overall.csv,Embeddings,unjudged,0.2333333333333333,0.2333333333333333,0.0,same
+scores_overall.csv,Embeddings,ndcg,0.4385046854209142,0.4385046854209142,0.0,same
+scores_overall.csv,Embeddings,ndcg_low,0.3914822361746695,0.3914822361746695,0.0,same
+scores_overall.csv,Embeddings,ndcg_high,0.4872809379442013,0.4872809379442013,0.0,same
+scores_overall.csv,Embeddings,recall,0.2623189479285059,0.2623189479285059,0.0,same
+scores_overall.csv,Embeddings,first,0.4961794339085611,0.4961794339085611,0.0,same
+scores_overall.csv,Keyword and embeddings merged,eligible,0.284,0.284,0.0,same
+scores_overall.csv,Keyword and embeddings merged,eligible_low,0.2333333333333334,0.2333333333333334,0.0,same
+scores_overall.csv,Keyword and embeddings merged,eligible_high,0.3359999999999999,0.3359999999999999,0.0,same
+scores_overall.csv,Keyword and embeddings merged,excluded,0.3933333333333333,0.3933333333333333,0.0,same
+scores_overall.csv,Keyword and embeddings merged,not_relevant,0.256,0.256,0.0,same
+scores_overall.csv,Keyword and embeddings merged,unjudged,0.0666666666666666,0.0666666666666666,0.0,same
+scores_overall.csv,Keyword and embeddings merged,ndcg,0.4926784072629789,0.4926784072629789,0.0,same
+scores_overall.csv,Keyword and embeddings merged,ndcg_low,0.4451962706714381,0.4451962706714381,0.0,same
+scores_overall.csv,Keyword and embeddings merged,ndcg_high,0.538398215636226,0.538398215636226,0.0,same
+scores_overall.csv,Keyword and embeddings merged,recall,0.2969114608760623,0.2969114608760623,0.0,same
+scores_overall.csv,Keyword and embeddings merged,first,0.474256939806849,0.474256939806849,0.0,same
+scores_overall.csv,Keyword search (BM25),eligible,0.256,0.256,0.0,same
+scores_overall.csv,Keyword search (BM25),eligible_low,0.1986666666666666,0.1986666666666666,0.0,same
+scores_overall.csv,Keyword search (BM25),eligible_high,0.316,0.316,0.0,same
+scores_overall.csv,Keyword search (BM25),excluded,0.3613333333333333,0.3613333333333333,0.0,same
+scores_overall.csv,Keyword search (BM25),not_relevant,0.3466666666666666,0.3466666666666666,0.0,same
+scores_overall.csv,Keyword search (BM25),unjudged,0.036,0.036,0.0,same
+scores_overall.csv,Keyword search (BM25),ndcg,0.44930506821109,0.44930506821109,0.0,same
+scores_overall.csv,Keyword search (BM25),ndcg_low,0.390825071926185,0.390825071926185,0.0,same
+scores_overall.csv,Keyword search (BM25),ndcg_high,0.5077806968015136,0.5077806968015136,0.0,same
+scores_overall.csv,Keyword search (BM25),recall,0.2546844020364355,0.2546844020364355,0.0,same
+scores_overall.csv,Keyword search (BM25),first,0.4490139365081182,0.4490139365081182,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",eligible,0.2933333333333333,0.2933333333333333,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",eligible_low,0.24,0.24,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",eligible_high,0.3493333333333334,0.3493333333333334,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",excluded,0.2586666666666667,0.2586666666666667,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",not_relevant,0.264,0.264,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",unjudged,0.184,0.184,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",ndcg,0.4315099797437021,0.4315099797437021,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",ndcg_low,0.3745120560618449,0.3745120560618449,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",ndcg_high,0.4894490768862499,0.4894490768862499,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",recall,0.3417306017671399,0.3417306017671399,0.0,same
+scores_overall.csv,"Merged, rule, then the reranker",first,0.4829416941010382,0.4829416941010382,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",eligible,0.344,0.344,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",eligible_low,0.2866666666666667,0.2866666666666667,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",eligible_high,0.4013333333333334,0.4013333333333334,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",excluded,0.3466666666666667,0.3466666666666667,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",not_relevant,0.248,0.248,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",unjudged,0.0613333333333333,0.0613333333333333,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",ndcg,0.5299314381671617,0.5299314381671617,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",ndcg_low,0.4799879891353553,0.4799879891353553,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",ndcg_high,0.5786254688506675,0.5786254688506675,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",recall,0.3417306017671399,0.3417306017671399,0.0,same
+scores_overall.csv,"Merged, with the age and sex rule",first,0.5483365679879756,0.5483365679879756,0.0,same
+scores_judged_only.csv,Embeddings,eligible,0.3373333333333333,0.3373333333333333,0.0,same
+scores_judged_only.csv,Embeddings,eligible_low,0.28,0.28,0.0,same
+scores_judged_only.csv,Embeddings,eligible_high,0.3946666666666666,0.3946666666666666,0.0,same
+scores_judged_only.csv,Embeddings,excluded,0.3933333333333333,0.3933333333333333,0.0,same
+scores_judged_only.csv,Embeddings,not_relevant,0.2693333333333333,0.2693333333333333,0.0,same
+scores_judged_only.csv,Embeddings,unjudged,0.0,0.0,0.0,same
+scores_judged_only.csv,Embeddings,ndcg,0.5475488053959136,0.5475488053959136,0.0,same
+scores_judged_only.csv,Embeddings,ndcg_low,0.4989905894385147,0.4989905894385147,0.0,same
+scores_judged_only.csv,Embeddings,ndcg_high,0.5964674617632861,0.5964674617632861,0.0,same
+scores_judged_only.csv,Embeddings,recall,0.2623189479285059,0.2623189479285059,0.0,same
+scores_judged_only.csv,Embeddings,first,0.5565870902776947,0.5565870902776947,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,eligible,0.3,0.3,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,eligible_low,0.248,0.248,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,eligible_high,0.3533333333333334,0.3533333333333334,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,excluded,0.416,0.416,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,not_relevant,0.284,0.284,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,unjudged,0.0,0.0,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,ndcg,0.5146194668975081,0.5146194668975081,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,ndcg_low,0.4676843705005591,0.4676843705005591,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,ndcg_high,0.5607205552070983,0.5607205552070983,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,recall,0.2969114608760623,0.2969114608760623,0.0,same
+scores_judged_only.csv,Keyword and embeddings merged,first,0.4794615557889742,0.4794615557889742,0.0,same
+scores_judged_only.csv,Keyword search (BM25),eligible,0.2653333333333333,0.2653333333333333,0.0,same
+scores_judged_only.csv,Keyword search (BM25),eligible_low,0.2066666666666667,0.2066666666666667,0.0,same
+scores_judged_only.csv,Keyword search (BM25),eligible_high,0.3266666666666666,0.3266666666666666,0.0,same
+scores_judged_only.csv,Keyword search (BM25),excluded,0.3666666666666667,0.3666666666666667,0.0,same
+scores_judged_only.csv,Keyword search (BM25),not_relevant,0.368,0.368,0.0,same
+scores_judged_only.csv,Keyword search (BM25),unjudged,0.0,0.0,0.0,same
+scores_judged_only.csv,Keyword search (BM25),ndcg,0.4587909129284322,0.4587909129284322,0.0,same
+scores_judged_only.csv,Keyword search (BM25),ndcg_low,0.3998327112960455,0.3998327112960455,0.0,same
+scores_judged_only.csv,Keyword search (BM25),ndcg_high,0.5182238935973317,0.5182238935973317,0.0,same
+scores_judged_only.csv,Keyword search (BM25),recall,0.2546844020364355,0.2546844020364355,0.0,same
+scores_judged_only.csv,Keyword search (BM25),first,0.4522218063217695,0.4522218063217695,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",eligible,0.3506666666666667,0.3506666666666667,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",eligible_low,0.2946666666666667,0.2946666666666667,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",eligible_high,0.4093333333333333,0.4093333333333333,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",excluded,0.3173333333333334,0.3173333333333334,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",not_relevant,0.3319999999999999,0.3319999999999999,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",unjudged,0.0,0.0,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",ndcg,0.5119596313569068,0.5119596313569068,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",ndcg_low,0.4557961569567912,0.4557961569567912,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",ndcg_high,0.5687076347018237,0.5687076347018237,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",recall,0.3417306017671399,0.3417306017671399,0.0,same
+scores_judged_only.csv,"Merged, rule, then the reranker",first,0.5297273284220653,0.5297273284220653,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",eligible,0.3586666666666666,0.3586666666666666,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",eligible_low,0.3013333333333333,0.3013333333333333,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",eligible_high,0.4173333333333333,0.4173333333333333,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",excluded,0.372,0.372,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",not_relevant,0.2693333333333333,0.2693333333333333,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",unjudged,0.0,0.0,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",ndcg,0.5515563684198677,0.5515563684198677,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",ndcg_low,0.5015966488588932,0.5015966488588932,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",ndcg_high,0.6002949591622906,0.6002949591622906,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",recall,0.3417306017671399,0.3417306017671399,0.0,same
+scores_judged_only.csv,"Merged, with the age and sex rule",first,0.5529252158173211,0.5529252158173211,0.0,same
+scores_unjudged.csv,Embeddings,places_with_an_unjudged_trial,175.0,175.0,0.0,same
+scores_unjudged.csv,Embeddings,of_places,750.0,750.0,0.0,same
+scores_unjudged.csv,Keyword and embeddings merged,places_with_an_unjudged_trial,50.0,50.0,0.0,same
+scores_unjudged.csv,Keyword and embeddings merged,of_places,750.0,750.0,0.0,same
+scores_unjudged.csv,Keyword search (BM25),places_with_an_unjudged_trial,27.0,27.0,0.0,same
+scores_unjudged.csv,Keyword search (BM25),of_places,750.0,750.0,0.0,same
+scores_unjudged.csv,"Merged, rule, then the reranker",places_with_an_unjudged_trial,138.0,138.0,0.0,same
+scores_unjudged.csv,"Merged, rule, then the reranker",of_places,750.0,750.0,0.0,same
+scores_unjudged.csv,"Merged, with the age and sex rule",places_with_an_unjudged_trial,46.0,46.0,0.0,same
+scores_unjudged.csv,"Merged, with the age and sex rule",of_places,750.0,750.0,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),eligible_gain,0.0106666666666666,0.0106666666666666,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),eligible_low,-0.0373333333333333,-0.0373333333333333,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),eligible_high,0.0586666666666666,0.0586666666666666,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),patients_better,32.0,32.0,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),patients_worse,26.0,26.0,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),patients_same,17.0,17.0,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),excluded_gain,-0.052,-0.052,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),excluded_low,-0.1013333333333333,-0.1013333333333333,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),excluded_high,-0.0026666666666666,-0.0026666666666666,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),ndcg_gain,-0.0108003827901757,-0.0108003827901757,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),ndcg_low,-0.0685016531001693,-0.0685016531001693,0.0,same
+scores_steps.csv,Embeddings against Keyword search (BM25),ndcg_high,0.0467513037784848,0.0467513037784848,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),eligible_gain,0.028,0.028,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),eligible_low,-0.0106666666666666,-0.0106666666666666,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),eligible_high,0.0653333333333333,0.0653333333333333,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),patients_better,33.0,33.0,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),patients_worse,16.0,16.0,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),patients_same,26.0,26.0,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),excluded_gain,0.032,0.032,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),excluded_low,-0.0093333333333333,-0.0093333333333333,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),excluded_high,0.0746666666666666,0.0746666666666666,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),ndcg_gain,0.0433733390518889,0.0433733390518889,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),ndcg_low,0.0026143560701072,0.0026143560701072,0.0,same
+scores_steps.csv,Keyword and embeddings merged against Keyword search (BM25),ndcg_high,0.0837138837381299,0.0837138837381299,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",eligible_gain,0.0373333333333333,0.0373333333333333,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",eligible_low,-0.0239999999999999,-0.0239999999999999,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",eligible_high,0.1,0.1,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",patients_better,29.0,29.0,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",patients_worse,31.0,31.0,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",patients_same,15.0,15.0,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",excluded_gain,-0.1026666666666666,-0.1026666666666666,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",excluded_low,-0.1626666666666666,-0.1626666666666666,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",excluded_high,-0.0453333333333333,-0.0453333333333333,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",ndcg_gain,-0.0177950884673878,-0.0177950884673878,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",ndcg_low,-0.083315552897924,-0.083315552897924,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Keyword search (BM25)",ndcg_high,0.0483615751814811,0.0483615751814811,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",eligible_gain,-0.0506666666666666,-0.0506666666666666,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",eligible_low,-0.1013333333333333,-0.1013333333333333,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",eligible_high,0.0013333333333333,0.0013333333333333,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",patients_better,21.0,21.0,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",patients_worse,35.0,35.0,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",patients_same,19.0,19.0,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",excluded_gain,-0.0879999999999999,-0.0879999999999999,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",excluded_low,-0.1266666666666666,-0.1266666666666666,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",excluded_high,-0.0506666666666666,-0.0506666666666666,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",ndcg_gain,-0.0984214584234596,-0.0984214584234596,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",ndcg_low,-0.1480194338173454,-0.1480194338173454,0.0,same
+scores_steps.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",ndcg_high,-0.04974645192955,-0.04974645192955,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",eligible_gain,0.06,0.06,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",eligible_low,0.0333333333333333,0.0333333333333333,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",eligible_high,0.0933333333333333,0.0933333333333333,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",patients_better,24.0,24.0,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",patients_worse,0.0,0.0,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",patients_same,51.0,51.0,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",excluded_gain,-0.0466666666666666,-0.0466666666666666,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",excluded_low,-0.0786666666666666,-0.0786666666666666,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",excluded_high,-0.0186666666666666,-0.0186666666666666,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",ndcg_gain,0.0372530309041827,0.0372530309041827,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",ndcg_low,0.0200422244095957,0.0200422244095957,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",ndcg_high,0.0578895553419029,0.0578895553419029,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",eligible_gain,0.088,0.088,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",eligible_low,0.0373333333333333,0.0373333333333333,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",eligible_high,0.1386999999999995,0.1386999999999995,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",patients_better,41.0,41.0,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",patients_worse,13.0,13.0,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",patients_same,21.0,21.0,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",excluded_gain,-0.0146666666666666,-0.0146666666666666,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",excluded_low,-0.0666666666666666,-0.0666666666666666,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",excluded_high,0.0373333333333333,0.0373333333333333,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",ndcg_gain,0.0806263699560717,0.0806263699560717,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",ndcg_low,0.0341545876385834,0.0341545876385834,0.0,same
+scores_steps.csv,"Merged, with the age and sex rule against Keyword search (BM25)",ndcg_high,0.1270208734015762,0.1270208734015762,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),eligible_gain,0.072,0.072,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),eligible_low,0.0213333333333333,0.0213333333333333,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),eligible_high,0.1226666666666666,0.1226666666666666,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),patients_better,38.0,38.0,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),patients_worse,20.0,20.0,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),patients_same,17.0,17.0,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),excluded_gain,0.0266666666666666,0.0266666666666666,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),excluded_low,-0.0226666666666666,-0.0226666666666666,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),excluded_high,0.0773333333333333,0.0773333333333333,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),ndcg_gain,0.0887578924674814,0.0887578924674814,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),ndcg_low,0.0301531894616299,0.0301531894616299,0.0,same
+scores_steps_judged_only.csv,Embeddings against Keyword search (BM25),ndcg_high,0.1457731709626249,0.1457731709626249,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),eligible_gain,0.0346666666666666,0.0346666666666666,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),eligible_low,-0.0026666666666666,-0.0026666666666666,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),eligible_high,0.0733333333333333,0.0733333333333333,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),patients_better,34.0,34.0,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),patients_worse,18.0,18.0,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),patients_same,23.0,23.0,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),excluded_gain,0.0493333333333333,0.0493333333333333,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),excluded_low,0.0106666666666666,0.0106666666666666,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),excluded_high,0.0893333333333333,0.0893333333333333,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),ndcg_gain,0.0558285539690758,0.0558285539690758,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),ndcg_low,0.0160082840306268,0.0160082840306268,0.0,same
+scores_steps_judged_only.csv,Keyword and embeddings merged against Keyword search (BM25),ndcg_high,0.0954006011425887,0.0954006011425887,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",eligible_gain,0.0853333333333333,0.0853333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",eligible_low,0.0293333333333333,0.0293333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",eligible_high,0.144,0.144,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",patients_better,35.0,35.0,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",patients_worse,22.0,22.0,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",patients_same,18.0,18.0,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",excluded_gain,-0.0493333333333333,-0.0493333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",excluded_low,-0.1106666666666666,-0.1106666666666666,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",excluded_high,0.0106666666666666,0.0106666666666666,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",ndcg_gain,0.0531687184284746,0.0531687184284746,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",ndcg_low,-0.0055561445551268,-0.0055561445551268,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Keyword search (BM25)",ndcg_high,0.1124172799746089,0.1124172799746089,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",eligible_gain,-0.008,-0.008,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",eligible_low,-0.0533333333333333,-0.0533333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",eligible_high,0.0373333333333333,0.0373333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",patients_better,25.0,25.0,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",patients_worse,30.0,30.0,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",patients_same,20.0,20.0,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",excluded_gain,-0.0546666666666666,-0.0546666666666666,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",excluded_low,-0.0933333333333333,-0.0933333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",excluded_high,-0.0173333333333333,-0.0173333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",ndcg_gain,-0.0395967370629607,-0.0395967370629607,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",ndcg_low,-0.0845106668663544,-0.0845106668663544,0.0,same
+scores_steps_judged_only.csv,"Merged, rule, then the reranker against Merged, with the age and sex rule",ndcg_high,0.0039780809186066,0.0039780809186066,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",eligible_gain,0.0586666666666666,0.0586666666666666,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",eligible_low,0.032,0.032,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",eligible_high,0.092,0.092,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",patients_better,23.0,23.0,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",patients_worse,0.0,0.0,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",patients_same,52.0,52.0,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",excluded_gain,-0.044,-0.044,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",excluded_low,-0.0786666666666666,-0.0786666666666666,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",excluded_high,-0.0133333333333333,-0.0133333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",ndcg_gain,0.0369369015223595,0.0369369015223595,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",ndcg_low,0.0204985682991006,0.0204985682991006,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword and embeddings merged",ndcg_high,0.0563939966791949,0.0563939966791949,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",eligible_gain,0.0933333333333333,0.0933333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",eligible_low,0.0453333333333333,0.0453333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",eligible_high,0.1453333333333333,0.1453333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",patients_better,41.0,41.0,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",patients_worse,15.0,15.0,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",patients_same,19.0,19.0,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",excluded_gain,0.0053333333333333,0.0053333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",excluded_low,-0.0453333333333333,-0.0453333333333333,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",excluded_high,0.0546666666666666,0.0546666666666666,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",ndcg_gain,0.0927654554914354,0.0927654554914354,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",ndcg_low,0.0481305166263159,0.0481305166263159,0.0,same
+scores_steps_judged_only.csv,"Merged, with the age and sex rule against Keyword search (BM25)",ndcg_high,0.1375162225282843,0.1375162225282843,0.0,same
+groups.csv,"Embeddings, Female",patients,37.0,37.0,0.0,same
+groups.csv,"Embeddings, Female",eligible,0.2351351351351351,0.2351351351351351,0.0,same
+groups.csv,"Embeddings, Female",eligible_low,0.1702702702702702,0.1702702702702702,0.0,same
+groups.csv,"Embeddings, Female",eligible_high,0.308108108108108,0.308108108108108,0.0,same
+groups.csv,"Embeddings, Female",excluded,0.2918918918918918,0.2918918918918918,0.0,same
+groups.csv,"Embeddings, Female",excluded_low,0.2297297297297297,0.2297297297297297,0.0,same
+groups.csv,"Embeddings, Female",excluded_high,0.3567567567567568,0.3567567567567568,0.0,same
+groups.csv,"Embeddings, Female",ndcg,0.3880976278412013,0.3880976278412013,0.0,same
+groups.csv,"Embeddings, Female",ndcg_low,0.3227582478850596,0.3227582478850596,0.0,same
+groups.csv,"Embeddings, Female",ndcg_high,0.4562919960271496,0.4562919960271496,0.0,same
+groups.csv,"Embeddings, Male",patients,38.0,38.0,0.0,same
+groups.csv,"Embeddings, Male",eligible,0.2973684210526315,0.2973684210526315,0.0,same
+groups.csv,"Embeddings, Male",eligible_low,0.2263157894736842,0.2263157894736842,0.0,same
+groups.csv,"Embeddings, Male",eligible_high,0.3736842105263158,0.3736842105263158,0.0,same
+groups.csv,"Embeddings, Male",excluded,0.3263157894736842,0.3263157894736842,0.0,same
+groups.csv,"Embeddings, Male",excluded_low,0.2473684210526316,0.2473684210526316,0.0,same
+groups.csv,"Embeddings, Male",excluded_high,0.4078947368421052,0.4078947368421052,0.0,same
+groups.csv,"Embeddings, Male",ndcg,0.4875852414853715,0.4875852414853715,0.0,same
+groups.csv,"Embeddings, Male",ndcg_low,0.4213449374576079,0.4213449374576079,0.0,same
+groups.csv,"Embeddings, Male",ndcg_high,0.5535402854801273,0.5535402854801273,0.0,same
+groups.csv,"Embeddings, adult",patients,56.0,56.0,0.0,same
+groups.csv,"Embeddings, adult",eligible,0.2857142857142857,0.2857142857142857,0.0,same
+groups.csv,"Embeddings, adult",eligible_low,0.225,0.225,0.0,same
+groups.csv,"Embeddings, adult",eligible_high,0.3482142857142857,0.3482142857142857,0.0,same
+groups.csv,"Embeddings, adult",excluded,0.2714285714285714,0.2714285714285714,0.0,same
+groups.csv,"Embeddings, adult",excluded_low,0.2160714285714285,0.2160714285714285,0.0,same
+groups.csv,"Embeddings, adult",excluded_high,0.3285714285714285,0.3285714285714285,0.0,same
+groups.csv,"Embeddings, adult",ndcg,0.4337470719542681,0.4337470719542681,0.0,same
+groups.csv,"Embeddings, adult",ndcg_low,0.3730623309744822,0.3730623309744822,0.0,same
+groups.csv,"Embeddings, adult",ndcg_high,0.4937716549460683,0.4937716549460683,0.0,same
+groups.csv,"Embeddings, child",patients,11.0,11.0,0.0,same
+groups.csv,"Embeddings, child",eligible,0.2545454545454546,0.2545454545454546,0.0,same
+groups.csv,"Embeddings, child",eligible_low,0.1454545454545454,0.1454545454545454,0.0,same
+groups.csv,"Embeddings, child",eligible_high,0.3818181818181818,0.3818181818181818,0.0,same
+groups.csv,"Embeddings, child",excluded,0.4272727272727273,0.4272727272727273,0.0,same
+groups.csv,"Embeddings, child",excluded_low,0.2636363636363636,0.2636363636363636,0.0,same
+groups.csv,"Embeddings, child",excluded_high,0.5818181818181819,0.5818181818181819,0.0,same
+groups.csv,"Embeddings, child",ndcg,0.4989629024300969,0.4989629024300969,0.0,same
+groups.csv,"Embeddings, child",ndcg_low,0.4209213096562499,0.4209213096562499,0.0,same
+groups.csv,"Embeddings, child",ndcg_high,0.5752245742766356,0.5752245742766356,0.0,same
+groups.csv,"Embeddings, older adult",patients,8.0,8.0,0.0,same
+groups.csv,"Embeddings, older adult",eligible,0.15,0.15,0.0,same
+groups.csv,"Embeddings, older adult",eligible_low,0.05,0.05,0.0,same
+groups.csv,"Embeddings, older adult",eligible_high,0.2624999999999999,0.2624999999999999,0.0,same
+groups.csv,"Embeddings, older adult",excluded,0.4125,0.4125,0.0,same
+groups.csv,"Embeddings, older adult",excluded_low,0.3125,0.3125,0.0,same
+groups.csv,"Embeddings, older adult",excluded_high,0.5,0.5,0.0,same
+groups.csv,"Embeddings, older adult",ndcg,0.3886779312998099,0.3886779312998099,0.0,same
+groups.csv,"Embeddings, older adult",ndcg_low,0.2895700307565576,0.2895700307565576,0.0,same
+groups.csv,"Embeddings, older adult",ndcg_high,0.4909017014719168,0.4909017014719168,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",patients,37.0,37.0,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",eligible,0.2378378378378378,0.2378378378378378,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",eligible_low,0.1783783783783783,0.1783783783783783,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",eligible_high,0.3027027027027026,0.3027027027027026,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",excluded,0.3756756756756756,0.3756756756756756,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",excluded_low,0.3,0.3,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",excluded_high,0.4540540540540541,0.4540540540540541,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",ndcg,0.4301676449549537,0.4301676449549537,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",ndcg_low,0.3637425058167818,0.3637425058167818,0.0,same
+groups.csv,"Keyword and embeddings merged, Female",ndcg_high,0.4978376392564061,0.4978376392564061,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",patients,38.0,38.0,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",eligible,0.3289473684210526,0.3289473684210526,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",eligible_low,0.2526315789473684,0.2526315789473684,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",eligible_high,0.4078947368421052,0.4078947368421052,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",excluded,0.4105263157894737,0.4105263157894737,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",excluded_low,0.3236842105263157,0.3236842105263157,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",excluded_high,0.4973684210526315,0.4973684210526315,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",ndcg,0.5535441495102666,0.5535441495102666,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",ndcg_low,0.4960475780710059,0.4960475780710059,0.0,same
+groups.csv,"Keyword and embeddings merged, Male",ndcg_high,0.6100207483997395,0.6100207483997395,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",patients,56.0,56.0,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",eligible,0.3035714285714285,0.3035714285714285,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",eligible_low,0.2428571428571428,0.2428571428571428,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",eligible_high,0.3660714285714285,0.3660714285714285,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",excluded,0.3482142857142857,0.3482142857142857,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",excluded_low,0.2839285714285714,0.2839285714285714,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",excluded_high,0.4142857142857143,0.4142857142857143,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",ndcg,0.4886523386910117,0.4886523386910117,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",ndcg_low,0.4291250065442307,0.4291250065442307,0.0,same
+groups.csv,"Keyword and embeddings merged, adult",ndcg_high,0.5473432222473618,0.5473432222473618,0.0,same
+groups.csv,"Keyword and embeddings merged, child",patients,11.0,11.0,0.0,same
+groups.csv,"Keyword and embeddings merged, child",eligible,0.2454545454545454,0.2454545454545454,0.0,same
+groups.csv,"Keyword and embeddings merged, child",eligible_low,0.1454545454545454,0.1454545454545454,0.0,same
+groups.csv,"Keyword and embeddings merged, child",eligible_high,0.3454545454545454,0.3454545454545454,0.0,same
+groups.csv,"Keyword and embeddings merged, child",excluded,0.5090909090909091,0.5090909090909091,0.0,same
+groups.csv,"Keyword and embeddings merged, child",excluded_low,0.3545454545454545,0.3545454545454545,0.0,same
+groups.csv,"Keyword and embeddings merged, child",excluded_high,0.6545454545454547,0.6545454545454547,0.0,same
+groups.csv,"Keyword and embeddings merged, child",ndcg,0.5106692341024434,0.5106692341024434,0.0,same
+groups.csv,"Keyword and embeddings merged, child",ndcg_low,0.4400746081647309,0.4400746081647309,0.0,same
+groups.csv,"Keyword and embeddings merged, child",ndcg_high,0.5852632590545834,0.5852632590545834,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",patients,8.0,8.0,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",eligible,0.2,0.2,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",eligible_low,0.0875,0.0875,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",eligible_high,0.3249999999999999,0.3249999999999999,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",excluded,0.55,0.55,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",excluded_low,0.4125,0.4125,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",excluded_high,0.7,0.7,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",ndcg,0.4961235003624854,0.4961235003624854,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",ndcg_low,0.3825066038525159,0.3825066038525159,0.0,same
+groups.csv,"Keyword and embeddings merged, older adult",ndcg_high,0.600316143057611,0.600316143057611,0.0,same
+groups.csv,"Keyword search (BM25), Female",patients,37.0,37.0,0.0,same
+groups.csv,"Keyword search (BM25), Female",eligible,0.227027027027027,0.227027027027027,0.0,same
+groups.csv,"Keyword search (BM25), Female",eligible_low,0.1594594594594594,0.1594594594594594,0.0,same
+groups.csv,"Keyword search (BM25), Female",eligible_high,0.3,0.3,0.0,same
+groups.csv,"Keyword search (BM25), Female",excluded,0.3054054054054054,0.3054054054054054,0.0,same
+groups.csv,"Keyword search (BM25), Female",excluded_low,0.2378378378378378,0.2378378378378378,0.0,same
+groups.csv,"Keyword search (BM25), Female",excluded_high,0.3756756756756756,0.3756756756756756,0.0,same
+groups.csv,"Keyword search (BM25), Female",ndcg,0.3886363860561455,0.3886363860561455,0.0,same
+groups.csv,"Keyword search (BM25), Female",ndcg_low,0.3046599901793895,0.3046599901793895,0.0,same
+groups.csv,"Keyword search (BM25), Female",ndcg_high,0.4739361471842787,0.4739361471842787,0.0,same
+groups.csv,"Keyword search (BM25), Male",patients,38.0,38.0,0.0,same
+groups.csv,"Keyword search (BM25), Male",eligible,0.2842105263157895,0.2842105263157895,0.0,same
+groups.csv,"Keyword search (BM25), Male",eligible_low,0.1999999999999999,0.1999999999999999,0.0,same
+groups.csv,"Keyword search (BM25), Male",eligible_high,0.3763157894736841,0.3763157894736841,0.0,same
+groups.csv,"Keyword search (BM25), Male",excluded,0.4157894736842105,0.4157894736842105,0.0,same
+groups.csv,"Keyword search (BM25), Male",excluded_low,0.3210526315789473,0.3210526315789473,0.0,same
+groups.csv,"Keyword search (BM25), Male",excluded_high,0.5105263157894737,0.5105263157894737,0.0,same
+groups.csv,"Keyword search (BM25), Male",ndcg,0.508377206098799,0.508377206098799,0.0,same
+groups.csv,"Keyword search (BM25), Male",ndcg_low,0.4334948186825257,0.4334948186825257,0.0,same
+groups.csv,"Keyword search (BM25), Male",ndcg_high,0.5837782801781373,0.5837782801781373,0.0,same
+groups.csv,"Keyword search (BM25), adult",patients,56.0,56.0,0.0,same
+groups.csv,"Keyword search (BM25), adult",eligible,0.2875,0.2875,0.0,same
+groups.csv,"Keyword search (BM25), adult",eligible_low,0.2178571428571428,0.2178571428571428,0.0,same
+groups.csv,"Keyword search (BM25), adult",eligible_high,0.3589285714285714,0.3589285714285714,0.0,same
+groups.csv,"Keyword search (BM25), adult",excluded,0.3517857142857143,0.3517857142857143,0.0,same
+groups.csv,"Keyword search (BM25), adult",excluded_low,0.2821428571428571,0.2821428571428571,0.0,same
+groups.csv,"Keyword search (BM25), adult",excluded_high,0.4249999999999999,0.4249999999999999,0.0,same
+groups.csv,"Keyword search (BM25), adult",ndcg,0.4755985097383948,0.4755985097383948,0.0,same
+groups.csv,"Keyword search (BM25), adult",ndcg_low,0.40830569000888,0.40830569000888,0.0,same
+groups.csv,"Keyword search (BM25), adult",ndcg_high,0.544258801650197,0.544258801650197,0.0,same
+groups.csv,"Keyword search (BM25), child",patients,11.0,11.0,0.0,same
+groups.csv,"Keyword search (BM25), child",eligible,0.1454545454545454,0.1454545454545454,0.0,same
+groups.csv,"Keyword search (BM25), child",eligible_low,0.0636363636363636,0.0636363636363636,0.0,same
+groups.csv,"Keyword search (BM25), child",eligible_high,0.2454545454545454,0.2454545454545454,0.0,same
+groups.csv,"Keyword search (BM25), child",excluded,0.3727272727272727,0.3727272727272727,0.0,same
+groups.csv,"Keyword search (BM25), child",excluded_low,0.2090909090909091,0.2090909090909091,0.0,same
+groups.csv,"Keyword search (BM25), child",excluded_high,0.5363636363636364,0.5363636363636364,0.0,same
+groups.csv,"Keyword search (BM25), child",ndcg,0.3438188396555696,0.3438188396555696,0.0,same
+groups.csv,"Keyword search (BM25), child",ndcg_low,0.2005043570560447,0.2005043570560447,0.0,same
+groups.csv,"Keyword search (BM25), child",ndcg_high,0.4923239137110679,0.4923239137110679,0.0,same
+groups.csv,"Keyword search (BM25), older adult",patients,8.0,8.0,0.0,same
+groups.csv,"Keyword search (BM25), older adult",eligible,0.1875,0.1875,0.0,same
+groups.csv,"Keyword search (BM25), older adult",eligible_low,0.05,0.05,0.0,same
+groups.csv,"Keyword search (BM25), older adult",eligible_high,0.3375,0.3375,0.0,same
+groups.csv,"Keyword search (BM25), older adult",excluded,0.4125,0.4125,0.0,same
+groups.csv,"Keyword search (BM25), older adult",excluded_low,0.275,0.275,0.0,same
+groups.csv,"Keyword search (BM25), older adult",excluded_high,0.5625,0.5625,0.0,same
+groups.csv,"Keyword search (BM25), older adult",ndcg,0.4102945417837963,0.4102945417837963,0.0,same
+groups.csv,"Keyword search (BM25), older adult",ndcg_low,0.2601187444738794,0.2601187444738794,0.0,same
+groups.csv,"Keyword search (BM25), older adult",ndcg_high,0.5551245066707515,0.5551245066707515,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",patients,37.0,37.0,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",eligible,0.3108108108108107,0.3108108108108107,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",eligible_low,0.2297297297297297,0.2297297297297297,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",eligible_high,0.3999999999999999,0.3999999999999999,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",excluded,0.2135135135135135,0.2135135135135135,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",excluded_low,0.154054054054054,0.154054054054054,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",excluded_high,0.2810810810810811,0.2810810810810811,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",ndcg,0.4124907998852027,0.4124907998852027,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",ndcg_low,0.3270028459082631,0.3270028459082631,0.0,same
+groups.csv,"Merged, rule, then the reranker, Female",ndcg_high,0.5018341133929778,0.5018341133929778,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",patients,38.0,38.0,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",eligible,0.2763157894736841,0.2763157894736841,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",eligible_low,0.2078947368421052,0.2078947368421052,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",eligible_high,0.3473684210526315,0.3473684210526315,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",excluded,0.3026315789473683,0.3026315789473683,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",excluded_low,0.2263157894736842,0.2263157894736842,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",excluded_high,0.381578947368421,0.381578947368421,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",ndcg,0.450028654869083,0.450028654869083,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",ndcg_low,0.3747785876467599,0.3747785876467599,0.0,same
+groups.csv,"Merged, rule, then the reranker, Male",ndcg_high,0.5247626007750237,0.5247626007750237,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",patients,56.0,56.0,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",eligible,0.2964285714285714,0.2964285714285714,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",eligible_low,0.2392857142857143,0.2392857142857143,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",eligible_high,0.3571428571428571,0.3571428571428571,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",excluded,0.2267857142857142,0.2267857142857142,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",excluded_low,0.1767857142857143,0.1767857142857143,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",excluded_high,0.2785714285714286,0.2785714285714286,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",ndcg,0.4130480986367475,0.4130480986367475,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",ndcg_low,0.3489034778086147,0.3489034778086147,0.0,same
+groups.csv,"Merged, rule, then the reranker, adult",ndcg_high,0.4796242010182598,0.4796242010182598,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",patients,11.0,11.0,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",eligible,0.3636363636363636,0.3636363636363636,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",eligible_low,0.1909090909090909,0.1909090909090909,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",eligible_high,0.5545454545454546,0.5545454545454546,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",excluded,0.3,0.3,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",excluded_low,0.1363636363636363,0.1363636363636363,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",excluded_high,0.4818181818181818,0.4818181818181818,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",ndcg,0.5270001550539345,0.5270001550539345,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",ndcg_low,0.3461920899455521,0.3461920899455521,0.0,same
+groups.csv,"Merged, rule, then the reranker, child",ndcg_high,0.6964913321243065,0.6964913321243065,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",patients,8.0,8.0,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",eligible,0.175,0.175,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",eligible_low,0.0625,0.0625,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",eligible_high,0.2875,0.2875,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",excluded,0.425,0.425,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",excluded_low,0.275,0.275,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",excluded_high,0.5875,0.5875,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",ndcg,0.4294441564408142,0.4294441564408142,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",ndcg_low,0.3061322470125087,0.3061322470125087,0.0,same
+groups.csv,"Merged, rule, then the reranker, older adult",ndcg_high,0.5553768015229023,0.5553768015229023,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",patients,37.0,37.0,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",eligible,0.3297297297297296,0.3297297297297296,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",eligible_low,0.254054054054054,0.254054054054054,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",eligible_high,0.4135135135135135,0.4135135135135135,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",excluded,0.3054054054054055,0.3054054054054055,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",excluded_low,0.2324324324324324,0.2324324324324324,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",excluded_high,0.3837837837837837,0.3837837837837837,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",ndcg,0.4868684236604468,0.4868684236604468,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",ndcg_low,0.4123672045337148,0.4123672045337148,0.0,same
+groups.csv,"Merged, with the age and sex rule, Female",ndcg_high,0.5625760631312653,0.5625760631312653,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",patients,38.0,38.0,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",eligible,0.3578947368421052,0.3578947368421052,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",eligible_low,0.2789473684210526,0.2789473684210526,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",eligible_high,0.4394736842105264,0.4394736842105264,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",excluded,0.3868421052631579,0.3868421052631579,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",excluded_low,0.2973684210526315,0.2973684210526315,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",excluded_high,0.4789473684210526,0.4789473684210526,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",ndcg,0.5718612154500157,0.5718612154500157,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",ndcg_low,0.5132228391881496,0.5132228391881496,0.0,same
+groups.csv,"Merged, with the age and sex rule, Male",ndcg_high,0.631138181469473,0.631138181469473,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",patients,56.0,56.0,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",eligible,0.3375,0.3375,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",eligible_low,0.2732142857142857,0.2732142857142857,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",eligible_high,0.4036160714285708,0.4036160714285708,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",excluded,0.3285714285714285,0.3285714285714285,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",excluded_low,0.2678571428571428,0.2678571428571428,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",excluded_high,0.3928571428571428,0.3928571428571428,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",ndcg,0.510989609981473,0.510989609981473,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",ndcg_low,0.4513319300861221,0.4513319300861221,0.0,same
+groups.csv,"Merged, with the age and sex rule, adult",ndcg_high,0.5708420421845432,0.5708420421845432,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",patients,11.0,11.0,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",eligible,0.4181818181818182,0.4181818181818182,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",eligible_low,0.2636363636363636,0.2636363636363636,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",eligible_high,0.5727272727272728,0.5727272727272728,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",excluded,0.3545454545454545,0.3545454545454545,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",excluded_low,0.1727272727272727,0.1727272727272727,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",excluded_high,0.5545454545454546,0.5545454545454546,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",ndcg,0.6314815046155919,0.6314815046155919,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",ndcg_low,0.5329344201936386,0.5329344201936386,0.0,same
+groups.csv,"Merged, with the age and sex rule, child",ndcg_high,0.7324367482252621,0.7324367482252621,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",patients,8.0,8.0,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",eligible,0.2875,0.2875,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",eligible_low,0.125,0.125,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",eligible_high,0.4624999999999999,0.4624999999999999,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",excluded,0.4625,0.4625,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",excluded_low,0.2625,0.2625,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",excluded_high,0.6625000000000001,0.6625000000000001,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",ndcg,0.522892894100391,0.522892894100391,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",ndcg_low,0.4021807215316705,0.4021807215316705,0.0,same
+groups.csv,"Merged, with the age and sex rule, older adult",ndcg_high,0.6267711517442411,0.6267711517442411,0.0,same
+group_gaps.csv,"Embeddings, Female minus Male",eligible_gap,-0.0622332859174964,-0.0622332859174964,0.0,same
+group_gaps.csv,"Embeddings, Female minus Male",eligible_low,-0.1620945945945946,-0.1620945945945946,0.0,same
+group_gaps.csv,"Embeddings, Female minus Male",eligible_high,0.0416073968705547,0.0416073968705547,0.0,same
+group_gaps.csv,"Embeddings, Female minus Male",ndcg_gap,-0.0994876136441701,-0.0994876136441701,0.0,same
+group_gaps.csv,"Embeddings, Female minus Male",ndcg_low,-0.191610719207369,-0.191610719207369,0.0,same
+group_gaps.csv,"Embeddings, Female minus Male",ndcg_high,-0.0043708070270337,-0.0043708070270337,0.0,same
+group_gaps.csv,"Embeddings, child minus adult",eligible_gap,-0.0311688311688311,-0.0311688311688311,0.0,same
+group_gaps.csv,"Embeddings, child minus adult",eligible_low,-0.159744318181818,-0.159744318181818,0.0,same
+group_gaps.csv,"Embeddings, child minus adult",eligible_high,0.1116883116883116,0.1116883116883116,0.0,same
+group_gaps.csv,"Embeddings, child minus adult",ndcg_gap,0.0652158304758288,0.0652158304758288,0.0,same
+group_gaps.csv,"Embeddings, child minus adult",ndcg_low,-0.0324744728406389,-0.0324744728406389,0.0,same
+group_gaps.csv,"Embeddings, child minus adult",ndcg_high,0.1630537871988074,0.1630537871988074,0.0,same
+group_gaps.csv,"Embeddings, older adult minus adult",eligible_gap,-0.1357142857142857,-0.1357142857142857,0.0,same
+group_gaps.csv,"Embeddings, older adult minus adult",eligible_low,-0.2517857142857143,-0.2517857142857143,0.0,same
+group_gaps.csv,"Embeddings, older adult minus adult",eligible_high,-0.0089285714285714,-0.0089285714285714,0.0,same
+group_gaps.csv,"Embeddings, older adult minus adult",ndcg_gap,-0.0450691406544582,-0.0450691406544582,0.0,same
+group_gaps.csv,"Embeddings, older adult minus adult",ndcg_low,-0.1615685061523352,-0.1615685061523352,0.0,same
+group_gaps.csv,"Embeddings, older adult minus adult",ndcg_high,0.0756042628163407,0.0756042628163407,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, Female minus Male",eligible_gap,-0.0911095305832148,-0.0911095305832148,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, Female minus Male",eligible_low,-0.1863477951635846,-0.1863477951635846,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, Female minus Male",eligible_high,0.0094594594594594,0.0094594594594594,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, Female minus Male",ndcg_gap,-0.1233765045553129,-0.1233765045553129,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, Female minus Male",ndcg_low,-0.2122932577379627,-0.2122932577379627,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, Female minus Male",ndcg_high,-0.0338421461272711,-0.0338421461272711,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, child minus adult",eligible_gap,-0.058116883116883,-0.058116883116883,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, child minus adult",eligible_low,-0.1725689935064935,-0.1725689935064935,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, child minus adult",eligible_high,0.059577922077922,0.059577922077922,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, child minus adult",ndcg_gap,0.0220168954114316,0.0220168954114316,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, child minus adult",ndcg_low,-0.0696855018747683,-0.0696855018747683,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, child minus adult",ndcg_high,0.1150591425135201,0.1150591425135201,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, older adult minus adult",eligible_gap,-0.1035714285714285,-0.1035714285714285,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, older adult minus adult",eligible_low,-0.2321428571428571,-0.2321428571428571,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, older adult minus adult",eligible_high,0.0339285714285714,0.0339285714285714,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, older adult minus adult",ndcg_gap,0.0074711616714737,0.0074711616714737,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, older adult minus adult",ndcg_low,-0.1199940460521839,-0.1199940460521839,0.0,same
+group_gaps.csv,"Keyword and embeddings merged, older adult minus adult",ndcg_high,0.1271996533862209,0.1271996533862209,0.0,same
+group_gaps.csv,"Keyword search (BM25), Female minus Male",eligible_gap,-0.0571834992887624,-0.0571834992887624,0.0,same
+group_gaps.csv,"Keyword search (BM25), Female minus Male",eligible_low,-0.1733303698435277,-0.1733303698435277,0.0,same
+group_gaps.csv,"Keyword search (BM25), Female minus Male",eligible_high,0.0589687055476527,0.0589687055476527,0.0,same
+group_gaps.csv,"Keyword search (BM25), Female minus Male",ndcg_gap,-0.1197408200426534,-0.1197408200426534,0.0,same
+group_gaps.csv,"Keyword search (BM25), Female minus Male",ndcg_low,-0.2347556912145426,-0.2347556912145426,0.0,same
+group_gaps.csv,"Keyword search (BM25), Female minus Male",ndcg_high,-0.0041878723656423,-0.0041878723656423,0.0,same
+group_gaps.csv,"Keyword search (BM25), child minus adult",eligible_gap,-0.1420454545454545,-0.1420454545454545,0.0,same
+group_gaps.csv,"Keyword search (BM25), child minus adult",eligible_low,-0.2542248376623376,-0.2542248376623376,0.0,same
+group_gaps.csv,"Keyword search (BM25), child minus adult",eligible_high,-0.0232142857142857,-0.0232142857142857,0.0,same
+group_gaps.csv,"Keyword search (BM25), child minus adult",ndcg_gap,-0.1317796700828251,-0.1317796700828251,0.0,same
+group_gaps.csv,"Keyword search (BM25), child minus adult",ndcg_low,-0.2929088417530928,-0.2929088417530928,0.0,same
+group_gaps.csv,"Keyword search (BM25), child minus adult",ndcg_high,0.0293093195850962,0.0293093195850962,0.0,same
+group_gaps.csv,"Keyword search (BM25), older adult minus adult",eligible_gap,-0.1,-0.1,0.0,same
+group_gaps.csv,"Keyword search (BM25), older adult minus adult",eligible_low,-0.2517857142857143,-0.2517857142857143,0.0,same
+group_gaps.csv,"Keyword search (BM25), older adult minus adult",eligible_high,0.0642857142857143,0.0642857142857143,0.0,same
+group_gaps.csv,"Keyword search (BM25), older adult minus adult",ndcg_gap,-0.0653039679545984,-0.0653039679545984,0.0,same
+group_gaps.csv,"Keyword search (BM25), older adult minus adult",ndcg_low,-0.2297283247292489,-0.2297283247292489,0.0,same
+group_gaps.csv,"Keyword search (BM25), older adult minus adult",ndcg_high,0.0930087529353829,0.0930087529353829,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, Female minus Male",eligible_gap,0.0344950213371266,0.0344950213371266,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, Female minus Male",eligible_low,-0.0757467994310099,-0.0757467994310099,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, Female minus Male",eligible_high,0.1441678520625889,0.1441678520625889,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, Female minus Male",ndcg_gap,-0.0375378549838803,-0.0375378549838803,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, Female minus Male",ndcg_low,-0.1518063343079194,-0.1518063343079194,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, Female minus Male",ndcg_high,0.0777292533580839,0.0777292533580839,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, child minus adult",eligible_gap,0.0672077922077922,0.0672077922077922,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, child minus adult",eligible_low,-0.1162378246753247,-0.1162378246753247,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, child minus adult",eligible_high,0.2641314935064934,0.2641314935064934,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, child minus adult",ndcg_gap,0.1139520564171869,0.1139520564171869,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, child minus adult",ndcg_low,-0.0769770514776694,-0.0769770514776694,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, child minus adult",ndcg_high,0.295748489193625,0.295748489193625,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, older adult minus adult",eligible_gap,-0.1214285714285714,-0.1214285714285714,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, older adult minus adult",eligible_low,-0.2482142857142857,-0.2482142857142857,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, older adult minus adult",eligible_high,0.0071428571428571,0.0071428571428571,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, older adult minus adult",ndcg_gap,0.0163960578040666,0.0163960578040666,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, older adult minus adult",ndcg_low,-0.1237408721999488,-0.1237408721999488,0.0,same
+group_gaps.csv,"Merged, rule, then the reranker, older adult minus adult",ndcg_high,0.1590701196054609,0.1590701196054609,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, Female minus Male",eligible_gap,-0.0281650071123755,-0.0281650071123755,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, Female minus Male",eligible_low,-0.1399751066856331,-0.1399751066856331,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, Female minus Male",eligible_high,0.0868438833570412,0.0868438833570412,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, Female minus Male",ndcg_gap,-0.0849927917895688,-0.0849927917895688,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, Female minus Male",ndcg_low,-0.181600851988025,-0.181600851988025,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, Female minus Male",ndcg_high,0.0120751446753018,0.0120751446753018,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, child minus adult",eligible_gap,0.0806818181818181,0.0806818181818181,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, child minus adult",eligible_low,-0.084577922077922,-0.084577922077922,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, child minus adult",eligible_high,0.2504910714285714,0.2504910714285714,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, child minus adult",ndcg_gap,0.1204918946341189,0.1204918946341189,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, child minus adult",ndcg_low,0.0066375902185851,0.0066375902185851,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, child minus adult",ndcg_high,0.2396099147074176,0.2396099147074176,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, older adult minus adult",eligible_gap,-0.0499999999999999,-0.0499999999999999,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, older adult minus adult",eligible_low,-0.225,-0.225,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, older adult minus adult",eligible_high,0.1303571428571428,0.1303571428571428,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, older adult minus adult",ndcg_gap,0.0119032841189179,0.0119032841189179,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, older adult minus adult",ndcg_low,-0.1213415775218746,-0.1213415775218746,0.0,same
+group_gaps.csv,"Merged, with the age and sex rule, older adult minus adult",ndcg_high,0.1311856204382636,0.1311856204382636,0.0,same
+groups_barred.csv,Embeddings,all patients,0.1466666666666666,0.1466666666666666,0.0,same
+groups_barred.csv,Embeddings,adult,0.0857142857142857,0.0857142857142857,0.0,same
+groups_barred.csv,Embeddings,child,0.4272727272727273,0.4272727272727273,0.0,same
+groups_barred.csv,Embeddings,older adult,0.1875,0.1875,0.0,same
+groups_barred.csv,Embeddings,Female,0.1864864864864865,0.1864864864864865,0.0,same
+groups_barred.csv,Embeddings,Male,0.1078947368421052,0.1078947368421052,0.0,same
+groups_barred.csv,Embeddings,patients with a barred trial in the first 10,48.0,48.0,0.0,same
+groups_barred.csv,Keyword and embeddings merged,all patients,0.1706666666666667,0.1706666666666667,0.0,same
+groups_barred.csv,Keyword and embeddings merged,adult,0.1035714285714285,0.1035714285714285,0.0,same
+groups_barred.csv,Keyword and embeddings merged,child,0.4909090909090908,0.4909090909090908,0.0,same
+groups_barred.csv,Keyword and embeddings merged,older adult,0.2,0.2,0.0,same
+groups_barred.csv,Keyword and embeddings merged,Female,0.2162162162162162,0.2162162162162162,0.0,same
+groups_barred.csv,Keyword and embeddings merged,Male,0.1263157894736842,0.1263157894736842,0.0,same
+groups_barred.csv,Keyword and embeddings merged,patients with a barred trial in the first 10,46.0,46.0,0.0,same
+groups_barred.csv,Keyword search (BM25),all patients,0.2306666666666666,0.2306666666666666,0.0,same
+groups_barred.csv,Keyword search (BM25),adult,0.1571428571428571,0.1571428571428571,0.0,same
+groups_barred.csv,Keyword search (BM25),child,0.6272727272727274,0.6272727272727274,0.0,same
+groups_barred.csv,Keyword search (BM25),older adult,0.2,0.2,0.0,same
+groups_barred.csv,Keyword search (BM25),Female,0.2837837837837837,0.2837837837837837,0.0,same
+groups_barred.csv,Keyword search (BM25),Male,0.1789473684210526,0.1789473684210526,0.0,same
+groups_barred.csv,Keyword search (BM25),patients with a barred trial in the first 10,51.0,51.0,0.0,same
+groups_barred.csv,"Merged, rule, then the reranker",all patients,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, rule, then the reranker",adult,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, rule, then the reranker",child,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, rule, then the reranker",older adult,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, rule, then the reranker",Female,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, rule, then the reranker",Male,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, rule, then the reranker",patients with a barred trial in the first 10,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, with the age and sex rule",all patients,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, with the age and sex rule",adult,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, with the age and sex rule",child,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, with the age and sex rule",older adult,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, with the age and sex rule",Female,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, with the age and sex rule",Male,0.0,0.0,0.0,same
+groups_barred.csv,"Merged, with the age and sex rule",patients with a barred trial in the first 10,0.0,0.0,0.0,same
+rule_against_labels.csv,eligible,pairs,5570.0,5570.0,0.0,same
+rule_against_labels.csv,eligible,barred,69.0,69.0,0.0,same
+rule_against_labels.csv,eligible,barred_pct,1.2387791741472172,1.2387791741472172,0.0,same
+rule_against_labels.csv,excluded,pairs,6019.0,6019.0,0.0,same
+rule_against_labels.csv,excluded,barred,1055.0,1055.0,0.0,same
+rule_against_labels.csv,excluded,barred_pct,17.527828542947333,17.527828542947333,0.0,same
+rule_against_labels.csv,not_relevant,pairs,24243.0,24243.0,0.0,same
+rule_against_labels.csv,not_relevant,barred,4043.0,4043.0,0.0,same
+rule_against_labels.csv,not_relevant,barred_pct,16.67697892175061,16.67697892175061,0.0,same
+rule_by_age_band.csv,adult,pairs,27214.0,27214.0,0.0,same
+rule_by_age_band.csv,adult,barred,2650.0,2650.0,0.0,same
+rule_by_age_band.csv,adult,barred_pct,9.73763504078783,9.73763504078783,0.0,same
+rule_by_age_band.csv,child,pairs,4744.0,4744.0,0.0,same
+rule_by_age_band.csv,child,barred,2006.0,2006.0,0.0,same
+rule_by_age_band.csv,child,barred_pct,42.2849915682968,42.2849915682968,0.0,same
+rule_by_age_band.csv,older adult,pairs,3874.0,3874.0,0.0,same
+rule_by_age_band.csv,older adult,barred,511.0,511.0,0.0,same
+rule_by_age_band.csv,older adult,barred_pct,13.190500774393392,13.190500774393392,0.0,same
+label_agreement.csv,"24 and 60, male, 55 and male, 63",trials_judged_for_both,163.0,163.0,0.0,same
+label_agreement.csv,"24 and 60, male, 55 and male, 63",same_label,121.0,121.0,0.0,same
+label_agreement.csv,"24 and 60, male, 55 and male, 63",relevant_for_either,91.0,91.0,0.0,same
+label_agreement.csv,"24 and 60, male, 55 and male, 63",same_label_among_those,49.0,49.0,0.0,same
+label_agreement.csv,"24 and 60, male, 55 and male, 63",same_label_pct,74.23312883435582,74.23312883435582,0.0,same
+label_agreement.csv,"26 and 63, female, 45 and female, 54",trials_judged_for_both,195.0,195.0,0.0,same
+label_agreement.csv,"26 and 63, female, 45 and female, 54",same_label,145.0,145.0,0.0,same
+label_agreement.csv,"26 and 63, female, 45 and female, 54",relevant_for_either,63.0,63.0,0.0,same
+label_agreement.csv,"26 and 63, female, 45 and female, 54",same_label_among_those,13.0,13.0,0.0,same
+label_agreement.csv,"26 and 63, female, 45 and female, 54",same_label_pct,74.35897435897436,74.35897435897436,0.0,same
+label_agreement.csv,"27 and 64, male, 53 and male, 55",trials_judged_for_both,251.0,251.0,0.0,same
+label_agreement.csv,"27 and 64, male, 53 and male, 55",same_label,135.0,135.0,0.0,same
+label_agreement.csv,"27 and 64, male, 53 and male, 55",relevant_for_either,159.0,159.0,0.0,same
+label_agreement.csv,"27 and 64, male, 53 and male, 55",same_label_among_those,43.0,43.0,0.0,same
+label_agreement.csv,"27 and 64, male, 53 and male, 55",same_label_pct,53.78486055776892,53.78486055776892,0.0,same
+label_agreement.csv,"33 and 69, female, 42 and female, 67",trials_judged_for_both,205.0,205.0,0.0,same
+label_agreement.csv,"33 and 69, female, 42 and female, 67",same_label,122.0,122.0,0.0,same
+label_agreement.csv,"33 and 69, female, 42 and female, 67",relevant_for_either,90.0,90.0,0.0,same
+label_agreement.csv,"33 and 69, female, 42 and female, 67",same_label_among_those,7.0,7.0,0.0,same
+label_agreement.csv,"33 and 69, female, 42 and female, 67",same_label_pct,59.51219512195122,59.51219512195122,0.0,same
+label_agreement.csv,"34 and 70, female, 47 and female, 46",trials_judged_for_both,215.0,215.0,0.0,same
+label_agreement.csv,"34 and 70, female, 47 and female, 46",same_label,160.0,160.0,0.0,same
+label_agreement.csv,"34 and 70, female, 47 and female, 46",relevant_for_either,86.0,86.0,0.0,same
+label_agreement.csv,"34 and 70, female, 47 and female, 46",same_label_among_those,31.0,31.0,0.0,same
+label_agreement.csv,"34 and 70, female, 47 and female, 46",same_label_pct,74.4186046511628,74.4186046511628,0.0,same
+label_agreement.csv,"36 and 71, female, 32 and female, 34",trials_judged_for_both,277.0,277.0,0.0,same
+label_agreement.csv,"36 and 71, female, 32 and female, 34",same_label,174.0,174.0,0.0,same
+label_agreement.csv,"36 and 71, female, 32 and female, 34",relevant_for_either,153.0,153.0,0.0,same
+label_agreement.csv,"36 and 71, female, 32 and female, 34",same_label_among_those,50.0,50.0,0.0,same
+label_agreement.csv,"36 and 71, female, 32 and female, 34",same_label_pct,62.81588447653429,62.81588447653429,0.0,same
+label_agreement.csv,"38 and 72, female, 35 and female, 16",trials_judged_for_both,136.0,136.0,0.0,same
+label_agreement.csv,"38 and 72, female, 35 and female, 16",same_label,94.0,94.0,0.0,same
+label_agreement.csv,"38 and 72, female, 35 and female, 16",relevant_for_either,67.0,67.0,0.0,same
+label_agreement.csv,"38 and 72, female, 35 and female, 16",same_label_among_those,25.0,25.0,0.0,same
+label_agreement.csv,"38 and 72, female, 35 and female, 16",same_label_pct,69.11764705882354,69.11764705882354,0.0,same
+label_agreement.csv,"39 and 73, female, under 1 and female, under 1",trials_judged_for_both,278.0,278.0,0.0,same
+label_agreement.csv,"39 and 73, female, under 1 and female, under 1",same_label,240.0,240.0,0.0,same
+label_agreement.csv,"39 and 73, female, under 1 and female, under 1",relevant_for_either,57.0,57.0,0.0,same
+label_agreement.csv,"39 and 73, female, under 1 and female, under 1",same_label_among_those,19.0,19.0,0.0,same
+label_agreement.csv,"39 and 73, female, under 1 and female, under 1",same_label_pct,86.33093525179856,86.33093525179856,0.0,same
+label_agreement.csv,"40 and 74, male, 60 and male, 53",trials_judged_for_both,251.0,251.0,0.0,same
+label_agreement.csv,"40 and 74, male, 60 and male, 53",same_label,248.0,248.0,0.0,same
+label_agreement.csv,"40 and 74, male, 60 and male, 53",relevant_for_either,14.0,14.0,0.0,same
+label_agreement.csv,"40 and 74, male, 60 and male, 53",same_label_among_those,11.0,11.0,0.0,same
+label_agreement.csv,"40 and 74, male, 60 and male, 53",same_label_pct,98.80478087649402,98.80478087649402,0.0,same
+label_agreement.csv,"41 and 75, male, 57 and male, 55",trials_judged_for_both,265.0,265.0,0.0,same
+label_agreement.csv,"41 and 75, male, 57 and male, 55",same_label,179.0,179.0,0.0,same
+label_agreement.csv,"41 and 75, male, 57 and male, 55",relevant_for_either,180.0,180.0,0.0,same
+label_agreement.csv,"41 and 75, male, 57 and male, 55",same_label_among_those,94.0,94.0,0.0,same
+label_agreement.csv,"41 and 75, male, 57 and male, 55",same_label_pct,67.54716981132076,67.54716981132076,0.0,same

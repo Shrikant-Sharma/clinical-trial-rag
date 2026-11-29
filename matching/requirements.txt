@@ -1,0 +1,6 @@
+# The matching add-on runs in the main project's environment: it uses the same two models as the app,
+# through sentence-transformers, which requirements.txt already pins. It adds one package, for the checks:
+pytest
+# The reference run used: Python 3.12, numpy 2.1.0, pandas 2.2.3, sentence-transformers 3.2.1, torch 2.15.0 (CPU),
+# transformers 4.57.6, scipy 1.18.1. Other versions of torch, transformers and scipy work. They can move the
+# numbers of the model stages in the last digits: 05_compare.py shows by how much.

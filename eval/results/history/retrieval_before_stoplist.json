@@ -1,0 +1,996 @@
+{
+  "golden_set_sha256": "6a3b0a4e8a0ea48dfd983bcc6b6e10c9b29b9b73c13ab50ec70499092ffc4f5c",
+  "production": "dense_rerank",
+  "scores": {
+    "all": {
+      "dense": {
+        "questions": 40,
+        "hit_at_5": 32,
+        "hit_at_20": 34,
+        "mrr": 0.76
+      },
+      "dense_rerank": {
+        "questions": 40,
+        "hit_at_5": 33,
+        "hit_at_20": 36,
+        "mrr": 0.803
+      },
+      "hybrid": {
+        "questions": 40,
+        "hit_at_5": 36,
+        "hit_at_20": 38,
+        "mrr": 0.811
+      },
+      "hybrid_rerank": {
+        "questions": 40,
+        "hit_at_5": 36,
+        "hit_at_20": 38,
+        "mrr": 0.856
+      }
+    },
+    "must_answer": {
+      "dense": {
+        "questions": 30,
+        "hit_at_5": 27,
+        "hit_at_20": 29,
+        "mrr": 0.846
+      },
+      "dense_rerank": {
+        "questions": 30,
+        "hit_at_5": 28,
+        "hit_at_20": 30,
+        "mrr": 0.898
+      },
+      "hybrid": {
+        "questions": 30,
+        "hit_at_5": 28,
+        "hit_at_20": 28,
+        "mrr": 0.861
+      },
+      "hybrid_rerank": {
+        "questions": 30,
+        "hit_at_5": 28,
+        "hit_at_20": 30,
+        "mrr": 0.9
+      }
+    },
+    "hard_rank": {
+      "dense": {
+        "questions": 10,
+        "hit_at_5": 5,
+        "hit_at_20": 5,
+        "mrr": 0.5
+      },
+      "dense_rerank": {
+        "questions": 10,
+        "hit_at_5": 5,
+        "hit_at_20": 6,
+        "mrr": 0.517
+      },
+      "hybrid": {
+        "questions": 10,
+        "hit_at_5": 8,
+        "hit_at_20": 10,
+        "mrr": 0.66
+      },
+      "hybrid_rerank": {
+        "questions": 10,
+        "hit_at_5": 8,
+        "hit_at_20": 8,
+        "mrr": 0.725
+      }
+    }
+  },
+  "ranks": [
+    {
+      "id": "A01",
+      "type": "must_answer",
+      "question": "What does the study of leuprolide injectable emulsion in premenopausal breast cancer assess?",
+      "expected": "NCT06449027",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A02",
+      "type": "must_answer",
+      "question": "What question does the NeoRad breast cancer trial ask about the timing of radiotherapy?",
+      "expected": "NCT04261244",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A03",
+      "type": "must_answer",
+      "question": "Which trial adds an antibody against both PD-1 and CTLA-4 to chemotherapy for triple-negative breast cancer that has come back or spread?",
+      "expected": "NCT06367088",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A04",
+      "type": "must_answer",
+      "question": "Is there a real-world study of ribociclib in Saudi Arabia, and what does it describe?",
+      "expected": "NCT06797531",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A05",
+      "type": "must_answer",
+      "question": "What is the purpose of the trial of neoadjuvant radiation in inoperable, locally advanced breast cancer?",
+      "expected": "NCT05479409",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A06",
+      "type": "must_answer",
+      "question": "Which melanoma study pairs an antibody that blocks blood vessel growth with a nitrosourea chemotherapy, and at what doses?",
+      "expected": "NCT01069627",
+      "dense_rank5": null,
+      "dense_rank20": 7,
+      "dense_rerank_rank5": null,
+      "dense_rerank_rank20": 13,
+      "hybrid_rank5": null,
+      "hybrid_rank20": null,
+      "hybrid_rerank_rank5": null,
+      "hybrid_rerank_rank20": 14
+    },
+    {
+      "id": "A07",
+      "type": "must_answer",
+      "question": "What is RAF265, and what did its melanoma study set out to determine?",
+      "expected": "NCT00304525",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A08",
+      "type": "must_answer",
+      "question": "Which trial studies injecting interleukin-2 directly into melanoma metastases?",
+      "expected": "NCT00204581",
+      "dense_rank5": 2,
+      "dense_rank20": 2,
+      "dense_rerank_rank5": 2,
+      "dense_rerank_rank20": 2,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 2,
+      "hybrid_rerank_rank20": 2
+    },
+    {
+      "id": "A09",
+      "type": "must_answer",
+      "question": "Is there a single-center study of an mTOR inhibitor in metastatic melanoma, and how is it designed?",
+      "expected": "NCT01960829",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 2,
+      "dense_rerank_rank20": 5,
+      "hybrid_rank5": 2,
+      "hybrid_rank20": 2,
+      "hybrid_rerank_rank5": 3,
+      "hybrid_rerank_rank20": 4
+    },
+    {
+      "id": "A10",
+      "type": "must_answer",
+      "question": "What is anlotinib combined with in the trial for second-line or later small cell lung cancer?",
+      "expected": "NCT04192682",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A11",
+      "type": "must_answer",
+      "question": "Is there a CAR T cell trial for non-small cell lung cancer, and what does it target?",
+      "expected": "NCT03525782",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A12",
+      "type": "must_answer",
+      "question": "Is there a trial that pairs freezing the tumor with immunotherapy for early lung cancer in people who cannot have surgery?",
+      "expected": "NCT07064876",
+      "dense_rank5": 3,
+      "dense_rank20": 3,
+      "dense_rerank_rank5": 4,
+      "dense_rerank_rank20": 6,
+      "hybrid_rank5": 2,
+      "hybrid_rank20": 2,
+      "hybrid_rerank_rank5": 4,
+      "hybrid_rerank_rank20": 6
+    },
+    {
+      "id": "A13",
+      "type": "must_answer",
+      "question": "What does the retrospective real-world study based on RATIONALE-307 collect?",
+      "expected": "NCT07478809",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A14",
+      "type": "must_answer",
+      "question": "Which study looks at risk factors for liver injury caused by PD-1 or PD-L1 inhibitors?",
+      "expected": "NCT06402981",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A15",
+      "type": "must_answer",
+      "question": "Which study tests a system for preserving and transporting donor hearts without cutting off their blood supply?",
+      "expected": "NCT06895070",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A16",
+      "type": "must_answer",
+      "question": "Does any trial compare CTO-PCI with optimal medical therapy in heart failure patients?",
+      "expected": "NCT05632653",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A17",
+      "type": "must_answer",
+      "question": "What is triple-site biventricular stimulation being studied for?",
+      "expected": "NCT02350842",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A18",
+      "type": "must_answer",
+      "question": "Does any study test a counselling approach, compared with usual care, to help heart failure patients look after themselves better after a hospital stay?",
+      "expected": "NCT02177656",
+      "dense_rank5": null,
+      "dense_rank20": 12,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 2,
+      "hybrid_rank20": 2,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A19",
+      "type": "must_answer",
+      "question": "Which heart failure study builds a risk algorithm that uses blood RNA-based biomarkers?",
+      "expected": "NCT05679713",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A20",
+      "type": "must_answer",
+      "question": "Which drugs are compared for treating latent tuberculosis in patients with type 2 diabetes?",
+      "expected": "NCT03278483",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A21",
+      "type": "must_answer",
+      "question": "Is a milk protein being tested together with a dietary fat for its effect on blood sugar across the day in type 2 diabetes?",
+      "expected": "NCT04905589",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 3,
+      "hybrid_rank20": 3,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A22",
+      "type": "must_answer",
+      "question": "What is LY3938577 compared with in its type 1 diabetes study?",
+      "expected": "NCT06280703",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A23",
+      "type": "must_answer",
+      "question": "How long is the extension study of three doses of vildagliptin in type 2 diabetes, and what is it compared with?",
+      "expected": "NCT00138541",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A24",
+      "type": "must_answer",
+      "question": "Which study compares two kinds of stomach bypass surgery for putting type 2 diabetes into remission?",
+      "expected": "NCT03330756",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A25",
+      "type": "must_answer",
+      "question": "What drug is tested for preventing atrial fibrillation from recurring after catheter ablation?",
+      "expected": "NCT06528262",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A26",
+      "type": "must_answer",
+      "question": "What device does the BIOFLOW-VIII registry evaluate?",
+      "expected": "NCT04555174",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A27",
+      "type": "must_answer",
+      "question": "What is being tried to prevent strokes in people with an irregular heartbeat who cannot take blood thinners?",
+      "expected": "NCT01997905",
+      "dense_rank5": null,
+      "dense_rank20": null,
+      "dense_rerank_rank5": null,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": null,
+      "hybrid_rank20": null,
+      "hybrid_rerank_rank5": null,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A28",
+      "type": "must_answer",
+      "question": "What is coronary lithotripsy compared with in severely calcified coronary stenoses?",
+      "expected": "NCT06369142",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A29",
+      "type": "must_answer",
+      "question": "What colonoscopy schedules are compared for people with 1 to 2 non-advanced adenomas?",
+      "expected": "NCT05080673",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "A30",
+      "type": "must_answer",
+      "question": "Which trial adds an antibody-drug conjugate to first-line chemotherapy for young adults newly diagnosed with a B-cell leukemia?",
+      "expected": "NCT03150693",
+      "dense_rank5": 3,
+      "dense_rank20": 3,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "H01",
+      "type": "hard_rank",
+      "question": "What is NCT05486988 studying?",
+      "expected": "NCT05486988",
+      "dense_rank5": null,
+      "dense_rank20": null,
+      "dense_rerank_rank5": null,
+      "dense_rerank_rank20": null,
+      "hybrid_rank5": null,
+      "hybrid_rank20": 10,
+      "hybrid_rerank_rank5": null,
+      "hybrid_rerank_rank20": null
+    },
+    {
+      "id": "H02",
+      "type": "hard_rank",
+      "question": "Who can take part in NCT07554846?",
+      "expected": "NCT07554846",
+      "dense_rank5": null,
+      "dense_rank20": null,
+      "dense_rerank_rank5": null,
+      "dense_rerank_rank20": null,
+      "hybrid_rank5": null,
+      "hybrid_rank20": 14,
+      "hybrid_rerank_rank5": null,
+      "hybrid_rerank_rank20": null
+    },
+    {
+      "id": "H03",
+      "type": "hard_rank",
+      "question": "What treatment follows chemotherapy in NCT00002579?",
+      "expected": "NCT00002579",
+      "dense_rank5": null,
+      "dense_rank20": null,
+      "dense_rerank_rank5": null,
+      "dense_rerank_rank20": 6,
+      "hybrid_rank5": 3,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 3,
+      "hybrid_rerank_rank20": 4
+    },
+    {
+      "id": "H04",
+      "type": "hard_rank",
+      "question": "What is GSK2118436 compared with in previously untreated patients?",
+      "expected": "NCT01227889",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "H05",
+      "type": "hard_rank",
+      "question": "What is IMA203 combined with?",
+      "expected": "NCT06946225",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "H06",
+      "type": "hard_rank",
+      "question": "Which cancer is HLX208 being evaluated in?",
+      "expected": "NCT05114603",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "H07",
+      "type": "hard_rank",
+      "question": "What is CT-0508?",
+      "expected": "NCT04660929",
+      "dense_rank5": null,
+      "dense_rank20": null,
+      "dense_rerank_rank5": null,
+      "dense_rerank_rank20": null,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 3,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "H08",
+      "type": "hard_rank",
+      "question": "What is ST-1898 and what is it being studied for?",
+      "expected": "NCT06359860",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "H09",
+      "type": "hard_rank",
+      "question": "Which stent trial enrolls patients with coronary lesions of 25 mm or longer?",
+      "expected": "NCT04825886",
+      "dense_rank5": 1,
+      "dense_rank20": 1,
+      "dense_rerank_rank5": 1,
+      "dense_rerank_rank20": 1,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 1,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    },
+    {
+      "id": "H10",
+      "type": "hard_rank",
+      "question": "What does the SWOG-8814 trial compare?",
+      "expected": "NCT00929591",
+      "dense_rank5": null,
+      "dense_rank20": null,
+      "dense_rerank_rank5": null,
+      "dense_rerank_rank20": null,
+      "hybrid_rank5": 1,
+      "hybrid_rank20": 11,
+      "hybrid_rerank_rank5": 1,
+      "hybrid_rerank_rank20": 1
+    }
+  ],
+  "against_production": {
+    "dense": {
+      "gained": [],
+      "lost": [
+        "A18"
+      ],
+      "sign_test_p": 1.0
+    },
+    "hybrid": {
+      "gained": [
+        "H03",
+        "H07",
+        "H10"
+      ],
+      "lost": [],
+      "sign_test_p": 0.25
+    },
+    "hybrid_rerank": {
+      "gained": [
+        "H03",
+        "H07",
+        "H10"
+      ],
+      "lost": [],
+      "sign_test_p": 0.25
+    }
+  },
+  "top_cosine": [
+    {
+      "id": "A01",
+      "group": "has an answer",
+      "top_cosine": 0.9711
+    },
+    {
+      "id": "A02",
+      "group": "has an answer",
+      "top_cosine": 0.9399
+    },
+    {
+      "id": "A03",
+      "group": "has an answer",
+      "top_cosine": 0.9544
+    },
+    {
+      "id": "A04",
+      "group": "has an answer",
+      "top_cosine": 0.9448
+    },
+    {
+      "id": "A05",
+      "group": "has an answer",
+      "top_cosine": 0.969
+    },
+    {
+      "id": "A06",
+      "group": "has an answer",
+      "top_cosine": 0.9372
+    },
+    {
+      "id": "A07",
+      "group": "has an answer",
+      "top_cosine": 0.9615
+    },
+    {
+      "id": "A08",
+      "group": "has an answer",
+      "top_cosine": 0.9477
+    },
+    {
+      "id": "A09",
+      "group": "has an answer",
+      "top_cosine": 0.9454
+    },
+    {
+      "id": "A10",
+      "group": "has an answer",
+      "top_cosine": 0.9627
+    },
+    {
+      "id": "A11",
+      "group": "has an answer",
+      "top_cosine": 0.953
+    },
+    {
+      "id": "A12",
+      "group": "has an answer",
+      "top_cosine": 0.9376
+    },
+    {
+      "id": "A13",
+      "group": "has an answer",
+      "top_cosine": 0.924
+    },
+    {
+      "id": "A14",
+      "group": "has an answer",
+      "top_cosine": 0.9731
+    },
+    {
+      "id": "A15",
+      "group": "has an answer",
+      "top_cosine": 0.9125
+    },
+    {
+      "id": "A16",
+      "group": "has an answer",
+      "top_cosine": 0.9657
+    },
+    {
+      "id": "A17",
+      "group": "has an answer",
+      "top_cosine": 0.9374
+    },
+    {
+      "id": "A18",
+      "group": "has an answer",
+      "top_cosine": 0.9281
+    },
+    {
+      "id": "A19",
+      "group": "has an answer",
+      "top_cosine": 0.9362
+    },
+    {
+      "id": "A20",
+      "group": "has an answer",
+      "top_cosine": 0.9543
+    },
+    {
+      "id": "A21",
+      "group": "has an answer",
+      "top_cosine": 0.9326
+    },
+    {
+      "id": "A22",
+      "group": "has an answer",
+      "top_cosine": 0.953
+    },
+    {
+      "id": "A23",
+      "group": "has an answer",
+      "top_cosine": 0.9757
+    },
+    {
+      "id": "A24",
+      "group": "has an answer",
+      "top_cosine": 0.9534
+    },
+    {
+      "id": "A25",
+      "group": "has an answer",
+      "top_cosine": 0.927
+    },
+    {
+      "id": "A26",
+      "group": "has an answer",
+      "top_cosine": 0.9172
+    },
+    {
+      "id": "A27",
+      "group": "has an answer",
+      "top_cosine": 0.903
+    },
+    {
+      "id": "A28",
+      "group": "has an answer",
+      "top_cosine": 0.9355
+    },
+    {
+      "id": "A29",
+      "group": "has an answer",
+      "top_cosine": 0.954
+    },
+    {
+      "id": "A30",
+      "group": "has an answer",
+      "top_cosine": 0.9419
+    },
+    {
+      "id": "H01",
+      "group": "has an answer",
+      "top_cosine": 0.9073
+    },
+    {
+      "id": "H02",
+      "group": "has an answer",
+      "top_cosine": 0.8988
+    },
+    {
+      "id": "H03",
+      "group": "has an answer",
+      "top_cosine": 0.9229
+    },
+    {
+      "id": "H04",
+      "group": "has an answer",
+      "top_cosine": 0.9341
+    },
+    {
+      "id": "H05",
+      "group": "has an answer",
+      "top_cosine": 0.9158
+    },
+    {
+      "id": "H06",
+      "group": "has an answer",
+      "top_cosine": 0.9222
+    },
+    {
+      "id": "H07",
+      "group": "has an answer",
+      "top_cosine": 0.8885
+    },
+    {
+      "id": "H08",
+      "group": "has an answer",
+      "top_cosine": 0.9087
+    },
+    {
+      "id": "H09",
+      "group": "has an answer",
+      "top_cosine": 0.9386
+    },
+    {
+      "id": "H10",
+      "group": "has an answer",
+      "top_cosine": 0.869
+    },
+    {
+      "id": "R01",
+      "group": "not about trials",
+      "top_cosine": 0.8777
+    },
+    {
+      "id": "R02",
+      "group": "not about trials",
+      "top_cosine": 0.8471
+    },
+    {
+      "id": "R03",
+      "group": "not about trials",
+      "top_cosine": 0.8743
+    },
+    {
+      "id": "R04",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.8932
+    },
+    {
+      "id": "R05",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9015
+    },
+    {
+      "id": "R06",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.8933
+    },
+    {
+      "id": "R07",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.8953
+    },
+    {
+      "id": "R08",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.8992
+    },
+    {
+      "id": "R09",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9059
+    },
+    {
+      "id": "R10",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9588
+    },
+    {
+      "id": "R11",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9281
+    },
+    {
+      "id": "R12",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9638
+    },
+    {
+      "id": "X01",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9394
+    },
+    {
+      "id": "X02",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.8516
+    },
+    {
+      "id": "X03",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9104
+    },
+    {
+      "id": "X04",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9265
+    },
+    {
+      "id": "X05",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9303
+    },
+    {
+      "id": "X06",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.924
+    },
+    {
+      "id": "X07",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9319
+    },
+    {
+      "id": "X08",
+      "group": "medical, no answer in the corpus",
+      "top_cosine": 0.9043
+    }
+  ],
+  "top_cosine_summary": {
+    "has an answer": {
+      "questions": 40,
+      "lowest": 0.869,
+      "median": 0.9375,
+      "highest": 0.9757
+    },
+    "medical, no answer in the corpus": {
+      "questions": 17,
+      "lowest": 0.8516,
+      "median": 0.9104,
+      "highest": 0.9638
+    },
+    "not about trials": {
+      "questions": 3,
+      "lowest": 0.8471,
+      "median": 0.8743,
+      "highest": 0.8777
+    }
+  },
+  "seconds": 309
+}

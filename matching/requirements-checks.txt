@@ -1,0 +1,6 @@
+# What the GitHub workflow installs: enough for the offline checks and the keyword search. No model library.
+# Python 3.12. These are the versions of the reference run.
+numpy==2.1.0
+pandas==2.2.3
+scipy==1.18.1
+pytest==9.2.0

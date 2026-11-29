@@ -30,3 +30,7 @@ Thumbs.db
 .vscode/
 .idea/
 venv/
+
+# Evaluation: local traces (MLflow), written only with --trace
+mlflow.db
+mlruns/

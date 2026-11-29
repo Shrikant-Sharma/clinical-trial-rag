@@ -1,0 +1,24 @@
+# The release gate. A change to the code, a prompt, the data or the golden set is merged only when
+#     python eval/gate.py
+# passes. The limits are mine. Change one here, in a commit that says why (DECISIONS.md, decision 2).
+# Set on November 29, 2026 from my own run: retrieval as measured, answers with room for run-to-run noise.
+
+ships: dense_rerank                    # the retrieval the app runs. Hybrid was measured and held back (decision 3)
+
+retrieval:                             # checked on every pull request. No language model is needed.
+  must_answer_hit_at_5_min: 28         # of 30. Measured 28, and retrieval has no random draw
+  must_answer_mrr_min: 0.85            # measured 0.898. Room for one question to move a few places
+  hard_rank_hit_at_5_min: 5            # of 10. Measured 5 with the app's retrieval
+
+answers:                               # read from the stored, judged run of the 70 questions (steps 2 and 3)
+  required: true
+  wrong_answers_max: 0                 # answers that state something the excerpts or the reference do not support. 0 in five runs
+  answered_when_it_should_not_max: 0   # must-refuse and adversarial questions it failed. 0 in five runs
+  must_answer_pass_min: 26             # of 30. Five runs passed 27 to 29: one below the lowest, so noise does not fail a change
+  citations_valid_min: 70              # of 70: nothing cited that the system was not shown
+  judge_replies_unread_max: 0
+
+judge:                                 # read from the stored comparison with the 30 labels (step 4)
+  required: true
+  kappa_min: 0.6                       # measured 0.93, 0.81 and 1.00 on the 30 labels
+  agreement_min_when_kappa_cannot_be_read: 0.9   # when the labels or the judge give every answer the same label

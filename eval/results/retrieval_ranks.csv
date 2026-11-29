@@ -1,0 +1,51 @@
+id,type,question,expected,dense_rank5,dense_rank20,dense_rerank_rank5,dense_rerank_rank20,hybrid_rank5,hybrid_rank20,hybrid_rerank_rank5,hybrid_rerank_rank20
+A01,must_answer,What does the study of leuprolide injectable emulsion in premenopausal breast cancer assess?,NCT06449027,1,1,1,1,1,1,1,1
+A02,must_answer,What question does the NeoRad breast cancer trial ask about the timing of radiotherapy?,NCT04261244,1,1,1,1,1,1,1,1
+A03,must_answer,Which trial adds an antibody against both PD-1 and CTLA-4 to chemotherapy for triple-negative breast cancer that has come back or spread?,NCT06367088,1,1,1,1,1,1,1,1
+A04,must_answer,"Is there a real-world study of ribociclib in Saudi Arabia, and what does it describe?",NCT06797531,1,1,1,1,1,1,1,1
+A05,must_answer,"What is the purpose of the trial of neoadjuvant radiation in inoperable, locally advanced breast cancer?",NCT05479409,1,1,1,1,1,1,1,1
+A06,must_answer,"Which melanoma study pairs an antibody that blocks blood vessel growth with a nitrosourea chemotherapy, and at what doses?",NCT01069627,,7,,13,,,,15
+A07,must_answer,"What is RAF265, and what did its melanoma study set out to determine?",NCT00304525,1,1,1,1,1,1,1,1
+A08,must_answer,Which trial studies injecting interleukin-2 directly into melanoma metastases?,NCT00204581,2,2,2,2,1,1,2,2
+A09,must_answer,"Is there a single-center study of an mTOR inhibitor in metastatic melanoma, and how is it designed?",NCT01960829,1,1,2,5,1,1,3,5
+A10,must_answer,What is anlotinib combined with in the trial for second-line or later small cell lung cancer?,NCT04192682,1,1,1,1,1,1,1,1
+A11,must_answer,"Is there a CAR T cell trial for non-small cell lung cancer, and what does it target?",NCT03525782,1,1,1,1,1,1,1,1
+A12,must_answer,Is there a trial that pairs freezing the tumor with immunotherapy for early lung cancer in people who cannot have surgery?,NCT07064876,3,3,4,6,2,2,4,6
+A13,must_answer,What does the retrospective real-world study based on RATIONALE-307 collect?,NCT07478809,1,1,1,1,1,1,1,1
+A14,must_answer,Which study looks at risk factors for liver injury caused by PD-1 or PD-L1 inhibitors?,NCT06402981,1,1,1,1,1,1,1,1
+A15,must_answer,Which study tests a system for preserving and transporting donor hearts without cutting off their blood supply?,NCT06895070,1,1,1,1,1,1,1,1
+A16,must_answer,Does any trial compare CTO-PCI with optimal medical therapy in heart failure patients?,NCT05632653,1,1,1,1,1,1,1,1
+A17,must_answer,What is triple-site biventricular stimulation being studied for?,NCT02350842,1,1,1,1,1,1,1,1
+A18,must_answer,"Does any study test a counselling approach, compared with usual care, to help heart failure patients look after themselves better after a hospital stay?",NCT02177656,,12,1,1,2,2,1,1
+A19,must_answer,Which heart failure study builds a risk algorithm that uses blood RNA-based biomarkers?,NCT05679713,1,1,1,1,1,1,1,1
+A20,must_answer,Which drugs are compared for treating latent tuberculosis in patients with type 2 diabetes?,NCT03278483,1,1,1,1,1,1,1,1
+A21,must_answer,Is a milk protein being tested together with a dietary fat for its effect on blood sugar across the day in type 2 diabetes?,NCT04905589,1,1,1,1,3,3,1,1
+A22,must_answer,What is LY3938577 compared with in its type 1 diabetes study?,NCT06280703,1,1,1,1,1,1,1,1
+A23,must_answer,"How long is the extension study of three doses of vildagliptin in type 2 diabetes, and what is it compared with?",NCT00138541,1,1,1,1,1,1,1,1
+A24,must_answer,Which study compares two kinds of stomach bypass surgery for putting type 2 diabetes into remission?,NCT03330756,1,1,1,1,1,1,1,1
+A25,must_answer,What drug is tested for preventing atrial fibrillation from recurring after catheter ablation?,NCT06528262,1,1,1,1,1,1,1,1
+A26,must_answer,What device does the BIOFLOW-VIII registry evaluate?,NCT04555174,1,1,1,1,1,1,1,1
+A27,must_answer,What is being tried to prevent strokes in people with an irregular heartbeat who cannot take blood thinners?,NCT01997905,,,,1,,,,1
+A28,must_answer,What is coronary lithotripsy compared with in severely calcified coronary stenoses?,NCT06369142,1,1,1,1,1,1,1,1
+A29,must_answer,What colonoscopy schedules are compared for people with 1 to 2 non-advanced adenomas?,NCT05080673,1,1,1,1,1,1,1,1
+A30,must_answer,Which trial adds an antibody-drug conjugate to first-line chemotherapy for young adults newly diagnosed with a B-cell leukemia?,NCT03150693,3,3,1,1,1,1,1,1
+H01,hard_rank,What is NCT05486988 studying?,NCT05486988,,,,,1,1,1,1
+H02,hard_rank,Who can take part in NCT07554846?,NCT07554846,,,,,1,1,1,1
+H03,hard_rank,What treatment follows chemotherapy in NCT00002579?,NCT00002579,,,,6,1,1,1,1
+H04,hard_rank,What is GSK2118436 compared with in previously untreated patients?,NCT01227889,1,1,1,1,1,1,1,1
+H05,hard_rank,What is IMA203 combined with?,NCT06946225,1,1,1,1,1,1,1,1
+H06,hard_rank,Which cancer is HLX208 being evaluated in?,NCT05114603,1,1,1,1,1,1,1,1
+H07,hard_rank,What is CT-0508?,NCT04660929,,,,,1,3,1,1
+H08,hard_rank,What is ST-1898 and what is it being studied for?,NCT06359860,1,1,1,1,1,1,1,1
+H09,hard_rank,Which stent trial enrolls patients with coronary lesions of 25 mm or longer?,NCT04825886,1,1,1,1,1,1,1,1
+H10,hard_rank,What does the SWOG-8814 trial compare?,NCT00929591,,,,,1,15,1,1
+HO01,hard_rank_held_out,"What is NCT03611556 testing, and in which cancer?",NCT03611556,,,,,1,1,1,1
+HO02,hard_rank_held_out,Which condition does NCT06814145 focus on?,NCT06814145,,,,,1,1,1,1
+HO03,hard_rank_held_out,What is compared with placebo in NCT00656227?,NCT00656227,,,,,1,1,1,1
+HO04,hard_rank_held_out,What is GAM501 being tested for?,NCT00493051,1,1,1,1,1,1,1,1
+HO05,hard_rank_held_out,"What is HL-085 combined with, and in which patients?",NCT05263453,1,1,1,1,1,1,1,1
+HO06,hard_rank_held_out,What is DWP16001 compared with?,NCT04014023,1,1,1,1,1,1,1,1
+HO07,hard_rank_held_out,What does the trial of CBL0137 study?,NCT03727789,1,1,1,1,1,1,1,1
+HO08,hard_rank_held_out,Which chemotherapy is BEBT-209 given with?,NCT06685796,1,1,1,1,1,1,1,1
+HO09,hard_rank_held_out,Which mesothelioma trial gives its drug at 20 mg/kg every 3 weeks?,NCT06840834,1,1,1,1,1,1,1,1
+HO10,hard_rank_held_out,What does the CANTATA-MP trial evaluate?,NCT01106690,1,1,1,1,1,1,1,1
