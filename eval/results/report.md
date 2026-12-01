@@ -1,6 +1,6 @@
 # Evaluation report
 
-Built on 2026-11-29 from the results stored in `eval/results/`. Rebuild with `python eval/harness.py --report`.
+Built on 2026-11-30 from the results stored in `eval/results/`. Rebuild with `python eval/harness.py --report`.
 
 ## 1. Does retrieval find the right trial? (no language model)
 
@@ -53,7 +53,7 @@ Wrong answers: 1. Answered when it should not have: 1. Answers that cite only wh
 
 ## 3. Can the judge be trusted? (the judge against a person)
 
-30 answers labelled by hand without sight of the judge's verdicts. Cohen's kappa: faithful 0.94 (29 of 30 agree), correct 0.81 (27 of 30 agree), behaviour 1.00 (30 of 30 agree). Details: `judge_agreement.md`.
+30 answers labelled by hand without sight of the judge's verdicts. Cohen's kappa: faithful 0.93 (29 of 30 agree), correct 0.81 (27 of 30 agree), behaviour 1.00 (30 of 30 agree). Details: `judge_agreement.md`.
 
 ## 4. The tool-calling agent, alone and with a checker (20 tasks scored by code)
 

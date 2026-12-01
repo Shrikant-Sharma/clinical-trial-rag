@@ -72,7 +72,7 @@ def score(answers_name):
         k = kappa(a, b)
         # When one side gives the same label to every answer, kappa is 0 whatever the agreement: it has nothing to measure.
         one_sided = len(set(a)) == 1 or len(set(b)) == 1
-        result[field] = {"compared": len(pairs), "agree": sum(x == y for x, y in pairs), "kappa": round(k, 3), "one_sided": one_sided}
+        result[field] = {"compared": len(pairs), "agree": sum(x == y for x, y in pairs), "kappa": round(k, 4), "one_sided": one_sided}
         lines.append(f'| {field} | {len(pairs)} | {result[field]["agree"]} | {k:.2f}{" (see note)" if one_sided else ""} |')
         if one_sided:
             notes.append(f'On "{field}", you or the judge gave one label to all {len(pairs)} answers. Kappa measures agreement beyond chance, and with one '

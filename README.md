@@ -1,5 +1,7 @@
 # Clinical Trial Intelligence System
 
+**Agentic RAG with an evaluation suite and a release gate.**
+
 A retrieval-augmented question-answering system over 484 ClinicalTrials.gov
 studies. Built end-to-end and offered in two reasoning modes: a baseline
 single-shot RAG pipeline, and a LangGraph-orchestrated agentic mode
@@ -14,6 +16,8 @@ RAGAS-equivalent evaluation across three chunk sizes.
 
 **Live demo:** [shrikant-clinical-rag.streamlit.app](https://shrikant-clinical-rag.streamlit.app/)
 **Author:** Shrikant Sharma | [LinkedIn](https://www.linkedin.com/in/shrikant-sharma/)
+
+**Decisions:** [DECISIONS.md](DECISIONS.md). Hybrid retrieval found more trials but stayed off by a rule I wrote first, and one agent beat a two-agent pair.
 
 **Where the numbers stand (November 29, 2026).** The answer-level numbers in
 Phases 1 to 3 were measured on Llama 3.3 70B, which Groq retired in August
@@ -82,7 +86,7 @@ flowchart LR
 ```
 
 The indexing pipeline runs once. The query pipeline runs per request, in
-roughly 1.5 seconds end-to-end (PubMedBERT loaded once at app startup via
+roughly 1.5 seconds end-to-end, measured by hand in the May 2026 build (PubMedBERT loaded once at app startup via
 `@st.cache_resource`).
 
 The system also runs a baseline single-shot mode (cosine threshold plus
@@ -157,7 +161,8 @@ rather than general semantic similarity.
 ### Groq GPT-OSS 120B as the generator
 
 Free tier, OpenAI-compatible API, fast enough for an interactive UI
-(typically 1 to 2 seconds per answer). The model name is parameterized in
+(typically 1 to 2 seconds per answer, measured by hand in the May 2026
+build). The model name is parameterized in
 `src/rag.py` after a mid-build experience with Groq deprecating a model
 version with no warning:
 
@@ -446,7 +451,8 @@ def retrieve(query, model, index, chunks, k=5, fetch_multiplier=4, reranker=None
 ```
 
 The reranker is `cross-encoder/ms-marco-MiniLM-L-6-v2`, 22M parameters,
-about 90MB, fast on CPU (~50ms for 20 query-document pairs). Trained on
+about 90MB, fast on CPU (~50ms for 20 query-document pairs, measured by hand in the May 2026
+build). Trained on
 the MS-MARCO passage ranking dataset, it generalizes well to clinical
 text despite not being domain-specific. A biomedical-tuned cross-encoder
 (e.g., a PubMedBERT-MS-MARCO variant) would likely score higher, but the
@@ -707,8 +713,8 @@ tasks. One agent got 20 of 20 every time, in 52 model calls. With a checker
 agent the pair got 19 or 20, in 85 to 90 calls. The checker was never shown
 a wrong answer, sent back 8 to 11 right ones a run, and twice turned a right
 answer wrong. One agent stays. The first run of the tasks is traced in
-MLflow: 20 traces, with a span for each of its 86 model calls and 37 tool
-calls.
+MLflow: 20 traces, with a span for each of its 86 model calls and each tool
+call.
 
 The decisions and their reasons are in [`DECISIONS.md`](DECISIONS.md), every
 run's numbers are in [`eval/results/repeats.md`](eval/results/repeats.md),
@@ -857,6 +863,9 @@ behavior the deployed build already demonstrates.
 The system is a portfolio demonstration, not a production clinical tool.
 Specific known limitations:
 
+- **An independent project on public data.** 484 ClinicalTrials.gov
+  records, and for the matching add-on the public TREC 2021 benchmark.
+  No patient records.
 - **PubMedBERT under-weights numerical constraints.** Queries about specific
   ages, doses, or sample sizes retrieve generic eligibility-criteria
   boilerplate rather than the chunks containing the specific numerical

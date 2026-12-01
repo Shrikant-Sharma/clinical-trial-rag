@@ -18,7 +18,7 @@ One decision is open and is mine to make. Fourteen choices are built in, each wi
 - Is there anyone who can judge 179 pairs of patient and trial?
 - Would a model trained to read eligibility criteria, or a language model that checks each criterion, be tried before this reranker is kept?
 
-**My decision (November 29, 2026).** Option A: keyword search and embeddings merged, with the age and sex rule, and no reranker. I asked for the chat's recommendation and kept it. The reason: it puts 3.4 eligible trials in the first 10 against 2.6 for keyword search, the range on that gain (0.4 to 1.4) excludes zero however the unjudged trials are counted, and the rule made no patient's list worse. The reranker added no eligible trial either way of counting, and it costs about 6 seconds a patient on my machine. What I would watch: the 3.5 trials in each first 10 that still exclude the patient, and the 179 pairs nobody has judged, which option C would settle.
+**My decision (November 29, 2026).** Option A: keyword search and embeddings merged, with the age and sex rule, and no reranker. I asked the AI assistant I built it with for its recommendation and kept it. The reason: it puts 3.4 eligible trials in the first 10 against 2.6 for keyword search, the range on that gain (0.4 to 1.4) excludes zero however the unjudged trials are counted, and the rule made no patient's list worse. The reranker added no eligible trial either way of counting, and it costs about 6 seconds a patient on my machine. What I would watch: the 3.5 trials in each first 10 that still exclude the patient, and the 179 pairs nobody has judged, which option C would settle.
 
 ## One change of my own
 

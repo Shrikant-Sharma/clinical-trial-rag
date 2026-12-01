@@ -8,13 +8,13 @@
   "faithful": {
     "compared": 30,
     "agree": 29,
-    "kappa": 0.935,
+    "kappa": 0.9349,
     "one_sided": false
   },
   "correct": {
     "compared": 30,
     "agree": 27,
-    "kappa": 0.807,
+    "kappa": 0.8073,
     "one_sided": false
   },
   "behaviour": {
