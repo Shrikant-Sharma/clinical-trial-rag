@@ -150,7 +150,7 @@ def handle_llm_error(e):
         st.error(
             "⏱️ **Daily LLM quota reached**\n\n"
             "This demo runs on Groq's free-tier API, which caps daily token usage. "
-            "The quota resets within 24 hours — please check back tomorrow. "
+            "The quota resets within 24 hours. Please check back tomorrow. "
             "The retrieval pipeline (PubMedBERT + FAISS + cross-encoder reranker) "
             "is working normally; only the LLM generation step is rate-limited."
         )
@@ -260,7 +260,7 @@ if query:
             rerank_score = src.get("rerank_score")
             rerank_str = f"  ·  rerank: {rerank_score:+.2f}" if rerank_score is not None else ""
             with st.expander(
-                f"#{src['rank']}  {src['nct_id']}  (similarity: {src['score']:.3f}{rerank_str})  —  {src['title'][:80]}"
+                f"#{src['rank']}  {src['nct_id']}  (similarity: {src['score']:.3f}{rerank_str}): {src['title'][:80]}"
             ):
                 st.markdown(
                     f"**[View on ClinicalTrials.gov](https://clinicaltrials.gov/study/{src['nct_id']})**"

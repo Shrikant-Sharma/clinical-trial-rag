@@ -14,10 +14,10 @@ safety (two layers in baseline, three in agentic mode), an optional
 cross-encoder reranker applied to both modes for two-stage retrieval, and
 RAGAS-equivalent evaluation across three chunk sizes.
 
-**Live demo:** [shrikant-clinical-rag.streamlit.app](https://shrikant-clinical-rag.streamlit.app/)
+**Live demo:** [shrikant-clinical-rag.streamlit.app](https://shrikant-clinical-rag.streamlit.app/) (free hosting: it can take about a minute to wake)
 **Author:** Shrikant Sharma | [LinkedIn](https://www.linkedin.com/in/shrikant-sharma/)
 
-**Decisions:** [DECISIONS.md](DECISIONS.md). Hybrid retrieval found more trials but stayed off by a rule I wrote first, and one agent beat a two-agent pair.
+**Decisions:** [DECISIONS.md](DECISIONS.md). Hybrid retrieval found more trials but stayed off by a rule I set first, and one agent beat a two-agent pair.
 
 **Where the numbers stand (November 29, 2026).** The answer-level numbers in
 Phases 1 to 3 were measured on Llama 3.3 70B, which Groq retired in August
@@ -62,7 +62,7 @@ honestly against each failure mode.
 
 ```mermaid
 flowchart LR
-    A[ClinicalTrials.gov API] --> B[484 oncology trials<br/>5 disease areas]
+    A[ClinicalTrials.gov API] --> B[484 trials<br/>5 disease areas]
     B --> C[Recursive chunking<br/>1000 chars / 200 overlap]
     C --> D[PubMedBERT embeddings<br/>768-dim, normalized]
     D --> E[(FAISS IndexFlatL2<br/>3,264 vectors)]
@@ -600,7 +600,7 @@ number below is from that run. The method is in
 |---|---|---|
 | Golden set (`eval/golden_set.jsonl`) | 70 questions: 30 must-answer, 10 hard-to-rank, 10 hard-to-rank held out, 12 must-refuse, 8 adversarial. Each has the expected behaviour and a reference | Read against the records, and one reference corrected (`eval/golden_set_review.csv`). The ten held-out questions were added before any result for them existed |
 | Retrieval evaluation | Hit rate and MRR for four retrieval variants, with no language model | **Run**. Every rank the same as the reference run |
-| Hybrid retrieval (`src/lexical.py`) | BM25 keyword search merged with dense search by reciprocal rank fusion, plus a lookup for trial IDs | Measured. **Held back** by a rule I wrote before the held-out test |
+| Hybrid retrieval (`src/lexical.py`) | BM25 keyword search merged with dense search by reciprocal rank fusion, plus a lookup for trial IDs | Measured. **Held back** by a rule I set before the held-out test |
 | Answer evaluation | The 70 answers scored by code checks and by a judge with a written rubric | **Run** under three retrievals, five times each |
 | Judge agreement | Cohen's kappa between the judge and 30 labelled answers | **Run**: 0.93, 0.81 and 1.00 |
 | Tool-calling agent (`src/tools_agent.py`) | Two tools through native tool calling, on 20 tasks scored by code. One agent against a researcher and checker pair | **Run** five times. One agent stays |
@@ -681,7 +681,7 @@ November 29, 2026. The live app runs the same model on Groq.
   answer is always "Who can take part in NCT07554846?". The trial-ID
   lookup finds the trial, but the excerpt it shows is the exclusion
   criteria, so the answer lists who cannot take part. The app today
-  refuses that question. By a rule I wrote before the held-out test, that
+  refuses that question. By a rule I set before the held-out test, that
   kept hybrid out of the app.
 - **The grader does the refusing.** In the first run, 23 of 26 refusals
   came from the grader after a rewrite, 3 from the generator and none from
