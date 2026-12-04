@@ -76,7 +76,7 @@ def build_report():
     if j is None:
         lines += ["Not done yet. `python eval/04_judge_agreement.py --answers answers_agent_<variant> --make`, label the 30 answers, then `--score`.", ""]
     else:
-        lines += [f'{j["answers"]} answers labelled by hand without sight of the judge\'s verdicts. Cohen\'s kappa: '
+        lines += [f'{j["answers"]} answers labelled from the rubric, then compared. The labels were drafted with an AI assistant, with the judge\'s verdicts partly seen, and checked by me row by row. Cohen\'s kappa: '
                   + ", ".join(f'{f} {j[f]["kappa"]:.2f} ({j[f]["agree"]} of {j[f]["compared"]} agree)' for f in ("faithful", "correct", "behaviour"))
                   + ". Details: `judge_agreement.md`.", ""]
 

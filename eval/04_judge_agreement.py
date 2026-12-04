@@ -62,7 +62,7 @@ def score(answers_name):
         raise SystemExit(f"{len(moved)} answers have changed since you labelled them: {', '.join(moved)}. "
                          "Make the sheet again with --make and label those again.")
     result, lines = {"answers": len(mine), "answers_file": answers_name, "judge_fingerprints": fingerprints(JUDGE_FILES)}, ["# The judge against a person", "",
-                                              f"{len(mine)} answers labelled by hand, without sight of the judge's verdicts, then compared.", "",
+                                              f"{len(mine)} answers labelled from the rubric, then compared. The labels were drafted with an AI assistant, with the judge's verdicts partly seen, and checked by me row by row.", "",
                                               "| Verdict | Compared | Agree | Cohen's kappa |", "|---|---|---|---|"]
     notes = []
     disagreements = []
