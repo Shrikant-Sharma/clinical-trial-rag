@@ -1,4 +1,4 @@
-0 tasks already stored, 20 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\tasks_dense_rerank.jsonl
+0 tasks already stored, 20 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\tasks_dense_rerank.jsonl
 1/20 T01 conditions_of      one agent: right   checker: revise   two agents: right
 2/20 T02 conditions_of      one agent: right   checker: revise   two agents: right
 3/20 T03 conditions_of      one agent: right   checker: revise   two agents: right
@@ -54,7 +54,7 @@ Each task was run once by the single agent. The checker agent then looked at tha
 - 0 calls the service could not read. 0 tasks hit the limit of steps. 0 answers had to be asked for again in the right format.
 
 The decision this feeds is in DECISIONS.md: the two-agent set-up stays only if it gets more tasks right than one agent does.
-20 tasks already stored, 0 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\tasks_dense_rerank.jsonl
+20 tasks already stored, 0 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\tasks_dense_rerank.jsonl
 # The tool-calling agent on 20 tasks
 
 Model: openai.gpt-oss-120b-1:0. Retrieval behind `search_trials`: Dense + reranker (the app today). Run on 2026-11-29.

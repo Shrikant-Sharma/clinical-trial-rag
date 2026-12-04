@@ -1,6 +1,6 @@
 # The judge against a person
 
-30 answers labelled by hand, without sight of the judge's verdicts, then compared.
+30 answers labelled from the rubric, then compared. The labels were drafted with an AI assistant, with the judge's verdicts partly seen, and checked by me row by row.
 
 | Verdict | Compared | Agree | Cohen's kappa |
 |---|---|---|---|
