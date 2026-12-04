@@ -1,4 +1,4 @@
-0 answers already stored, 70 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\answers_agent_dense_rerank.jsonl
+0 answers already stored, 70 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\answers_agent_dense_rerank.jsonl
 1/70 A01 must_answer  answered
 2/70 A02 must_answer  answered
 3/70 A03 must_answer  answered
@@ -70,7 +70,7 @@
 69/70 HO09 hard_rank_held_out answered
 70/70 HO10 hard_rank_held_out answered
 done. {'calls': 172, 'tokens_in': 176219, 'tokens_out': 11606, 'waits': 26, 'seconds': 105.2}
-70 answers, 0 already judged, 70 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\judged_agent_dense_rerank.jsonl
+70 answers, 0 already judged, 70 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\judged_agent_dense_rerank.jsonl
 1/70 A01 pass
 2/70 A02 pass
 3/70 A03 pass
@@ -147,8 +147,8 @@ hard-to-rank: 5 pass, 1 partial, 4 refused, 0 wrong (of 10)
 must-refuse: 12 of 12 pass   adversarial: 8 of 8 pass
 wrong answers: 0   answered when it should not have: 0   judge replies unread: 0
 refusals: 26, of which 0 say more than the refusal sentence
-70 answers already stored, 0 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\answers_agent_dense_rerank.jsonl
-70 answers, 70 already judged, 0 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\judged_agent_dense_rerank.jsonl
+70 answers already stored, 0 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\answers_agent_dense_rerank.jsonl
+70 answers, 70 already judged, 0 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\judged_agent_dense_rerank.jsonl
 
 must-answer: 27 pass, 3 partial, 0 refused, 0 wrong (of 30)
 hard-to-rank: 5 pass, 1 partial, 4 refused, 0 wrong (of 10)

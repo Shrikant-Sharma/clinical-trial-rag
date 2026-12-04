@@ -1,4 +1,4 @@
-0 answers already stored, 70 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\answers_agent_dense.jsonl
+0 answers already stored, 70 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\answers_agent_dense.jsonl
 1/70 A01 must_answer  answered
 2/70 A02 must_answer  answered
 3/70 A03 must_answer  answered
@@ -70,7 +70,7 @@
 69/70 HO09 hard_rank_held_out answered
 70/70 HO10 hard_rank_held_out answered
 done. {'calls': 172, 'tokens_in': 171984, 'tokens_out': 11299, 'waits': 57, 'seconds': 114.5}
-70 answers, 0 already judged, 70 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\judged_agent_dense.jsonl
+70 answers, 0 already judged, 70 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\judged_agent_dense.jsonl
 1/70 A01 pass
 2/70 A02 pass
 3/70 A03 pass
@@ -86,93 +86,93 @@ done. {'calls': 172, 'tokens_in': 171984, 'tokens_out': 11299, 'waits': 57, 'sec
 13/70 A13 pass
 14/70 A14 pass
 Traceback (most recent call last):
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 72, in map_httpcore_exceptions
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 72, in map_httpcore_exceptions
     yield
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 236, in handle_request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 236, in handle_request
     resp = self._pool.handle_request(req)
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
     raise exc from None
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
     response = connection.handle_request(
         pool_request.request
     )
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\connection.py", line 103, in handle_request
     return self._connection.handle_request(request)
            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 136, in handle_request
     raise exc
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 106, in handle_request
     ) = self._receive_response_headers(**kwargs)
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 177, in _receive_response_headers
     event = self._receive_event(timeout=timeout)
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_sync\http11.py", line 217, in _receive_event
     data = self._network_stream.read(
         self.READ_NUM_BYTES, timeout=timeout
     )
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_backends\sync.py", line 126, in read
     with map_exceptions(exc_map):
          ~~~~~~~~~~~~~~^^^^^^^^^
-  File "C:\Users\shrik\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
     self.gen.throw(value)
     ~~~~~~~~~~~~~~^^^^^^^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
     raise to_exc(exc) from exc
 httpcore.ReadTimeout: The read operation timed out
 
 The above exception was the direct cause of the following exception:
 
 Traceback (most recent call last):
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 972, in _request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 972, in _request
     response = self._client.send(
         request,
         stream=stream or self._should_stream_response_body(request=request),
         **kwargs,
     )
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 926, in send
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 926, in send
     response = self._send_handling_auth(
         request,
     ...<2 lines>...
         history=[],
     )
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 954, in _send_handling_auth
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 954, in _send_handling_auth
     response = self._send_handling_redirects(
         request,
         follow_redirects=follow_redirects,
         history=history,
     )
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 991, in _send_handling_redirects
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 991, in _send_handling_redirects
     response = self._send_single_request(request)
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 1027, in _send_single_request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_client.py", line 1027, in _send_single_request
     response = transport.handle_request(request)
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 235, in handle_request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 235, in handle_request
     with map_httpcore_exceptions():
          ~~~~~~~~~~~~~~~~~~~~~~~^^
-  File "C:\Users\shrik\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 162, in __exit__
     self.gen.throw(value)
     ~~~~~~~~~~~~~~^^^^^^^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 89, in map_httpcore_exceptions
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\httpx\_transports\default.py", line 89, in map_httpcore_exceptions
     raise mapped_exc(message) from exc
 httpx.ReadTimeout: The read operation timed out
 
 The above exception was the direct cause of the following exception:
 
 Traceback (most recent call last):
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\03_judge.py", line 130, in <module>
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\eval\03_judge.py", line 130, in <module>
     main()
     ~~~~^^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\03_judge.py", line 100, in main
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\eval\03_judge.py", line 100, in main
     if item["expect"] != "answer" and c["plain_refusal"] else judge(client, model, rubric, item, record)
                                                               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\03_judge.py", line 48, in judge
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\eval\03_judge.py", line 48, in judge
     response = client.chat.completions.create(model=model, messages=[{"role": "user", "content": prompt}],
                                               temperature=0.0, max_tokens=700, extra_body=rag.LLM_EXTRA_BODY)
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\src\llm.py", line 50, in create
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\src\llm.py", line 50, in create
     return owner._create(request)
            ~~~~~~~~~~~~~^^^^^^^^^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\src\llm.py", line 75, in _create
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\src\llm.py", line 75, in _create
     response = self.inner.chat.completions.create(**request)
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 287, in create
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\resources\chat\completions.py", line 287, in create
     return self._post(
            ~~~~~~~~~~^
         "/openai/v1/chat/completions",
@@ -182,10 +182,10 @@ Traceback (most recent call last):
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     )
     ^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 1244, in post
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 1244, in post
     return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
                            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 936, in request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 936, in request
     return self._request(
            ~~~~~~~~~~~~~^
         cast_to=cast_to,
@@ -195,11 +195,11 @@ Traceback (most recent call last):
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     )
     ^
-  File "C:\Users\shrik\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 991, in _request
+  File "C:\Users\user\Documents\Projects\clinical-trial-rag\.venv\Lib\site-packages\groq\_base_client.py", line 991, in _request
     raise APITimeoutError(request=request) from err
 groq.APITimeoutError: Request timed out.
-70 answers already stored, 0 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\answers_agent_dense.jsonl
-70 answers, 14 already judged, 56 to go -> C:\Users\shrik\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\judged_agent_dense.jsonl
+70 answers already stored, 0 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\answers_agent_dense.jsonl
+70 answers, 14 already judged, 56 to go -> C:\Users\user\Documents\Projects\clinical-trial-rag\eval\results\repeats\run3\judged_agent_dense.jsonl
 1/56 A15 partial
 2/56 A16 pass
 3/56 A17 pass
