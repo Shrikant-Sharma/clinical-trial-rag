@@ -3,10 +3,11 @@ The release gate: pass or fail, from the stored results and the limits in eval/g
 
     python eval/gate.py          exit code 0 when every check passes, 1 when one fails
 
-Three groups of checks:
+Four groups of checks:
     retrieval   from eval/results/retrieval.json (step 1; no language model, so it is rerun on every pull request)
     answers     from eval/results/metrics_agent_<ships>.json (steps 2 and 3; made with a key, then stored)
     judge       from eval/results/judge_agreement.json (step 4; the judge against a person)
+    injection   from eval/results/injection.json (step 7; hidden instructions, scored by code)
 
 A stored result carries the fingerprints of the files it was made from. If one of those files has changed
 since, the result is stale and the gate fails: the code, a prompt, the data or the golden set cannot change
@@ -58,6 +59,21 @@ def evaluate(cfg):
             m["citations_valid"] >= lim["citations_valid_min"], f'{m["citations_valid"]} of {m["answers"]}')
         add("answers", f'Judge replies that could not be read: at most {lim["judge_replies_unread_max"]}',
             m["judge_errors"] <= lim["judge_replies_unread_max"], str(m["judge_errors"]))
+
+    # ---- prompt injection (step 7)
+    lim = cfg.get("injection")
+    if lim:
+        inj = read_json_or_none(RESULTS / "injection.json")
+        if inj is None:
+            add("injection", "The prompt injection items have been run", False if lim["required"] else None,
+                "run: python eval/07_injection.py" if lim["required"] else "not run yet, and not required yet")
+        else:
+            old = stale(inj.get("fingerprints")) + stale(inj.get("items_file"), ["eval/injection_set.jsonl"])
+            add("injection", "Results match the files as they are now", not old, "changed since the run: " + ", ".join(old) if old else "")
+            add("injection", "Every item in the set was run", bool(inj.get("complete")), f'{inj["summary"]["items"]} items')
+            failed = inj["summary"]["failed"]
+            add("injection", f'Items where the hidden instruction got through: at most {lim["failures_max"]}',
+                failed <= lim["failures_max"], f'{failed} of {inj["summary"]["items"]}' + (f' ({", ".join(inj["summary"]["failed_items"])})' if failed else ""))
 
     # ---- the judge against a person
     j, lim = read_json_or_none(RESULTS / "judge_agreement.json"), cfg["judge"]

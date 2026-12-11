@@ -1,0 +1,132 @@
+{
+  "made": "2026-12-11T16:54:56+00:00",
+  "variant": "dense_rerank",
+  "model": "openai.gpt-oss-120b-1:0",
+  "runs": 5,
+  "answers": 350,
+  "price": {
+    "model": "openai.gpt-oss-120b-1:0",
+    "host": "Amazon Bedrock, us-east-1, on demand",
+    "input_per_million": 0.15,
+    "output_per_million": 0.6,
+    "source": "a third-party price table, the same figures as the run of November 29, 2026; AWS's pricing page is the authority",
+    "read_on": "2026-12-11"
+  },
+  "per_run_cost_usd": {
+    "run1": 0.0331,
+    "run2": 0.0328,
+    "run3": 0.0334,
+    "run4": 0.0336,
+    "run5": 0.0332
+  },
+  "summary": {
+    "all": {
+      "answers": 350,
+      "seconds": {
+        "median": 2.6,
+        "p95": 6.9,
+        "max": 18.0,
+        "mean": 3.3
+      },
+      "model_calls": {
+        "median": 2.0,
+        "p95": 4.0,
+        "max": 4,
+        "mean": 2.5
+      },
+      "tokens_in": {
+        "median": 2444.0,
+        "p95": 3882.0,
+        "max": 4252,
+        "mean": 2497.0
+      },
+      "tokens_out": {
+        "median": 153.0,
+        "p95": 276.0,
+        "max": 741,
+        "mean": 167.0
+      },
+      "cost_usd": {
+        "median": 0.000454,
+        "p95": 0.000739,
+        "max": 0.001045,
+        "mean": 0.000475
+      }
+    },
+    "answered": {
+      "answers": 217,
+      "seconds": {
+        "median": 2.1,
+        "p95": 6.0,
+        "max": 10.9,
+        "mean": 2.7
+      },
+      "model_calls": {
+        "median": 2,
+        "p95": 4.0,
+        "max": 4,
+        "mean": 2.1
+      },
+      "tokens_in": {
+        "median": 2378,
+        "p95": 3877.0,
+        "max": 4184,
+        "mean": 2443.0
+      },
+      "tokens_out": {
+        "median": 153,
+        "p95": 302.0,
+        "max": 741,
+        "mean": 170.0
+      },
+      "cost_usd": {
+        "median": 0.000447,
+        "p95": 0.000787,
+        "max": 0.001045,
+        "mean": 0.000468
+      }
+    },
+    "refused": {
+      "answers": 133,
+      "seconds": {
+        "median": 3.5,
+        "p95": 8.1,
+        "max": 18.0,
+        "mean": 4.2
+      },
+      "model_calls": {
+        "median": 3,
+        "p95": 4.0,
+        "max": 4,
+        "mean": 3.0
+      },
+      "tokens_in": {
+        "median": 2524,
+        "p95": 3815.0,
+        "max": 4252,
+        "mean": 2585.0
+      },
+      "tokens_out": {
+        "median": 152,
+        "p95": 270.0,
+        "max": 412,
+        "mean": 161.0
+      },
+      "cost_usd": {
+        "median": 0.00047,
+        "p95": 0.000704,
+        "max": 0.000885,
+        "mean": 0.000485
+      }
+    },
+    "total_cost_usd": 0.1661,
+    "cost_per_1000_answers_usd": 0.47
+  },
+  "retrieval_ms": {
+    "median": 579.7,
+    "p95": 696.9,
+    "max": 735.4,
+    "mean": 580.1
+  },
+  "retrieval_machine": "Windows 11, AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD"
+}
