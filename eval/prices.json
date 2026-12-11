@@ -1,0 +1,8 @@
+{
+ "model": "openai.gpt-oss-120b-1:0",
+ "host": "Amazon Bedrock, us-east-1, on demand",
+ "input_per_million": 0.15,
+ "output_per_million": 0.60,
+ "source": "a third-party price table, the same figures as the run of November 29, 2026; AWS's pricing page is the authority",
+ "read_on": "2026-12-11"
+}
