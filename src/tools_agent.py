@@ -190,15 +190,18 @@ def _json_object(text):
 def parse_answer(text):
     """The final answer as {"nct_ids", "conditions", "not_found"}, or None when the text is not that object."""
     obj = _json_object(text)
-    if obj is None or not isinstance(obj.get("nct_ids", []), list) or not isinstance(obj.get("conditions", []), list):
+    if obj is None:
         return None
-    if not {"nct_ids", "conditions", "not_found"} & set(obj):
-        return None
-    flag = obj.get("not_found", False)
-    if isinstance(flag, str):
+    for key in ("nct_ids", "conditions"):
+        if not isinstance(obj.get(key), list) or not all(isinstance(v, str) for v in obj[key]):
+            return None
+    flag = obj.get("not_found")
+    if isinstance(flag, str) and flag.strip().lower() in ("true", "false"):
         flag = flag.strip().lower() == "true"
-    return {"nct_ids": [str(x).strip().upper() for x in obj.get("nct_ids", [])],
-            "conditions": [str(x).strip() for x in obj.get("conditions", [])], "not_found": bool(flag)}
+    if not isinstance(flag, bool):
+        return None
+    return {"nct_ids": [x.strip().upper() for x in obj["nct_ids"]],
+            "conditions": [x.strip() for x in obj["conditions"]], "not_found": flag}
 
 
 def parse_check(text):
