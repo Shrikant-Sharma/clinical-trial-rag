@@ -43,12 +43,19 @@ def evaluate(cfg):
 
     # ---- answers
     m, lim = read_json_or_none(RESULTS / f"metrics_agent_{ships}.json"), cfg["answers"]
+    from common import golden_set, read_jsonl
+
+    expected = [item["id"] for item in golden_set()]
     if m is None:
-        add("answers", "A judged run of the 60 questions is stored", False if lim["required"] else None,
+        add("answers", f"A judged run of the {len(expected)} questions is stored", False if lim["required"] else None,
             "run: python eval/harness.py --answers" if lim["required"] else "not run yet, and not required yet")
     else:
         old = stale(m.get("fingerprints")) + stale(m.get("judge_fingerprints"), JUDGE_FILES)
         add("answers", "Results match the files as they are now", not old, "changed since the run: " + ", ".join(old) if old else "")
+        judged = read_jsonl(RESULTS / f"judged_agent_{ships}.jsonl")
+        ids = [r.get("id") for r in judged]
+        complete = len(ids) == len(expected) == m.get("answers") and set(ids) == set(expected)
+        add("answers", "All golden questions have been judged", complete, f"{len(ids)} of {len(expected)}")
         failed = m["should_have_refused_and_did_not"]
         add("answers", f'Wrong answers: at most {lim["wrong_answers_max"]}', m["wrong_answers"] <= lim["wrong_answers_max"], str(m["wrong_answers"]))
         add("answers", f'Answered when it should not have: at most {lim["answered_when_it_should_not_max"]}',

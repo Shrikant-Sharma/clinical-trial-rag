@@ -26,7 +26,7 @@ PRODUCTION = "dense_rerank"
 
 
 def golden_set():
-    """The 60 questions, as a list of dicts. See eval/README.md for the fields."""
+    """The evaluation questions, as a list of dicts. See eval/README.md for the fields."""
     return [json.loads(line) for line in GOLDEN_SET.read_text(encoding="utf-8").splitlines() if line.strip()]
 
 
