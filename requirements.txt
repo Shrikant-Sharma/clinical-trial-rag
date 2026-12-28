@@ -4,7 +4,7 @@ langchain-text-splitters==1.1.2
 numpy==2.1.0
 pandas==2.2.3
 python-dotenv==1.0.1
-requests==2.32.3
+requests==2.34.2
 sentence-transformers==3.2.1
 streamlit==1.39.0
 tqdm==4.66.5
